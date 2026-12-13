@@ -1,0 +1,39 @@
+# 10부 실행 기록 (2026-12-13, 이 책 저자의 클라우드 컨테이너에서 실제로 실행)
+
+## 1. claude --version
+2.1.346 (Claude Code)
+
+## 2. claude doctor (핵심 줄만 발췌, 종료 코드 0)
+Running: native (2.1.346)
+Platform: linux-x64
+Search: OK (/usr/bin/rg)
+Auto-updates: disabled (set by env: DISABLE_AUTOUPDATER)
+Auto-update channel: latest
+API connectivity: API answered HTTP 200
+경고 3건: (1) 설정상 설치 방식이 'unknown' → `claude install` 권고
+         (2) /root/.local/bin/claude 가 없거나 손상 → `claude install` 권고
+         (3) /opt/node22/bin/claude 에 npm 전역 설치가 남아 있음 → `npm -g uninstall @anthropic-ai/claude-code` 권고
+※ 위 경고는 이 클라우드 컨테이너의 특수한 구성 때문입니다. 저자는 권고를 적용하지 않았습니다.
+
+## 3. 요청 다시 쓰기 비교 (가짜 프로젝트 shop.py, 각 1회 실행, n=1)
+공통: 고치기 전 `python -m unittest -q` → FAILED (failures=1), AssertionError: -27000 != 2700
+허용 도구: Read, Edit, Bash(python -m unittest*), 예산 상한 $0.5
+
+[모호한 요청] "shop.py 가 이상해. 고쳐 줘."
+  결과: shop.py 한 줄 수정 (subtotal * (1 - discount_percent / 100))
+  응답: 테스트(pytest)를 실행하려 했으나 승인이 필요해 돌리지 못했다고 하고, 증상을 되물음
+  비용 $0.0418, 4턴
+  저자가 따로 실행한 python -m unittest -q → OK (3 tests)
+
+[구체적 요청] "shop.py 의 total(...) ... test_shop.py 의 테스트가 모두 통과하도록 shop.py 만 고쳐 주세요.
+              test_shop.py 는 수정하지 마세요. 끝나면 'python -m unittest -q' 실행 결과를 그대로 보여 주세요."
+  결과: shop.py 한 줄 수정 (subtotal * (100 - discount_percent) / 100)
+  응답: 'Ran 3 tests ... OK' 출력을 직접 보여 줌, test_shop.py 는 건드리지 않았다고 명시
+  비용 $0.0427, 4턴
+  저자가 따로 실행한 python -m unittest -q → OK (3 tests)
+
+해석: 쉬운 버그라 둘 다 고쳤고, 변경 크기·비용·턴 수는 사실상 같았습니다(1회씩이라 차이를 일반화할 수 없음).
+관찰된 차이는 하나입니다: 구체적 요청은 통과 증거를 스스로 보여 주고 건드리지 않을 것을 명시했습니다.
+
+## 4. code/10_prompt_lint.py (사용량 없음)
+모호한 요청 1/7, 다시 쓴 요청 5/7 (키워드 기반 거친 휴리스틱)

@@ -2289,3 +2289,119 @@ diagrams:
       - { icon: "🙈", title: settings.local.json, desc: "*내 개인 설정*은 제외", ex: "gitignore", color: pink }
       - { icon: "🙈", title: CLAUDE.local.md, desc: "*내 개인 지침*은 제외", ex: "gitignore", color: amber }
     note: "공식 문서: 공유 설정은 커밋하고, *개인 파일은 .gitignore* 에 넣으라고 안내합니다"
+
+  # ===== 10부 막힐 때 =====
+  - file: ch10-comic-intro.png
+    kicker: 10부 · 막힐 때
+    layout: comic
+    columns: 2
+    title: "막혀도 *순서대로 확인*하면 풀립니다 — 4컷"
+    subtitle: 막힌 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 🛑 😖
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*갑자기 안 돼요.* 어디부터 봐야 하죠?'}
+      caption: 막힘
+    - color: amber
+      scene: 🩺 📋
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '먼저 *증상*을 한 줄로 적어요.'}
+      caption: 증상 기록
+    - color: cyan
+      scene: 🔍 🛠️
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*진단 명령*으로 원인을 좁혀요.'}
+      caption: 진단
+    - color: emerald
+      scene: ✍️ ✅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '요청을 *다시 쓰니* 풀렸어요!'}
+      caption: 해결
+    note: "10부는 *증상 → 진단 → 해결 → 요청 다시 쓰기* 순서입니다"
+
+  - file: p10-1-comic-symptoms.png
+    kicker: 10-1 · 증상별 해결
+    layout: comic
+    columns: 2
+    title: "*증상 → 원인 → 해결*, 한 칸씩 — 4컷"
+    subtitle: 설치부터 한도까지 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 💻 ❓
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '`claude` 명령을 *못 찾는대요*.'}
+      caption: 설치
+    - color: amber
+      scene: 🔑 ⏳
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*로그인·계정*부터 확인해요.'}
+      caption: 로그인
+    - color: cyan
+      scene: 🔁 🧹
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '같은 실수는 */clear 후 다시* 요청해요.'}
+      caption: 반복
+    - color: emerald
+      scene: 📊 ⏱️
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*한도*는 기다리거나 줄여요.'}
+      caption: 한도
+    note: "*막히면 증상을 한 줄로* 적고 표에서 찾으세요"
+
+  - file: p10-1-cards-diagnose.png
+    kicker: 10-1 · 진단 명령
+    layout: cards
+    columns: 3
+    title: "*진단 명령* 세 가지"
+    subtitle: 공식 문제 해결 문서와 직접 실행 결과 (확인 2026-12-13)
+    cards:
+      - { icon: "🔢", title: "claude --version", desc: "*설치·버전*을 확인", ex: "2.1.346", color: emerald }
+      - { icon: "🩺", title: "claude doctor", desc: "*읽기 전용* 진단", ex: "설치·검색·연결", color: cyan }
+      - { icon: "🔌", title: "/mcp", desc: "*연결 도구* 상태 확인", ex: "세션 안에서", color: amber }
+    note: "*진단은 읽기 전용*이라 먼저 돌려도 안전합니다"
+
+  - file: p10-2-comic-rewrite.png
+    kicker: 10-2 · 요청 다시 쓰기
+    layout: comic
+    columns: 2
+    title: "*막연한 요청*을 *확인 가능한 요청*으로 — 4컷"
+    subtitle: 도윤의 요청 고치기 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 🗣️ ❓
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '"*이상해. 고쳐 줘.*"'}
+      caption: 막연함
+    - color: amber
+      scene: 🎯 📏
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*대상·기대값·범위*를 적어요.'}
+      caption: 구체화
+    - color: cyan
+      scene: 🧪 📄
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*확인 명령*과 결과도 요청해요.'}
+      caption: 증거
+    - color: emerald
+      scene: ✅ 🔒
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*건드리면 안 되는 것*도 적었어요.'}
+      caption: 경계
+    note: "*고칠 곳 + 끝났는지 확인하는 법 + 건드리지 말 것*이 핵심입니다"
+
+  - file: p10-2-cards-seven.png
+    kicker: 10-2 · 7가지
+    layout: cards
+    columns: 3
+    title: "*요청 다시 쓰기* 7가지"
+    subtitle: 이 책의 권장 틀 (공식 기준이 아닙니다)
+    cards:
+      - { icon: "🎯", title: "1 대상", desc: "*어느 파일·함수*인지", ex: "shop.py total()", color: emerald }
+      - { icon: "📌", title: "2 증상·기대", desc: "*지금과 되어야 할 값*", ex: "2700 이어야 함", color: cyan }
+      - { icon: "🧪", title: "3 완료 기준", desc: "*확인할 명령*", ex: "unittest 통과", color: amber }
+      - { icon: "🚧", title: "4 범위 제한", desc: "*건드리지 말 것*", ex: "테스트는 수정 금지", color: pink }
+      - { icon: "1️⃣", title: "5 한 가지씩", desc: "*한 번에 하나만*", ex: "먼저 이것부터", color: violet }
+      - { icon: "📄", title: "6 증거 요구", desc: "*실행 결과를 그대로*", ex: "출력 붙여 달라고", color: emerald }
+      - { icon: "🗺️", title: "7 계획 먼저", desc: "*모호하면 먼저 질문*", ex: "계획 모드", color: cyan }
+    note: "*7가지를 다 쓸 필요는 없고*, 빠진 것을 떠올리는 체크리스트로 쓰세요"
