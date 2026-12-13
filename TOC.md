@@ -59,3 +59,5 @@
 - [10. 막힐 때](pages/10-stuck.md)
   - [10-1. 🟢 증상별 해결: 설치 안 됨, 같은 실수 반복, 한도 초과](pages/10-1-symptoms.md)
   - [10-2. 🟢 요청 다시 쓰기 7가지와 하면 안 되는 것](pages/10-2-rewrite.md)
+- [11. 최신 동향](pages/11-trends.md)
+  - [11-1. 기능·가격·한도·스킬 업데이트 노트](pages/11-1-updates.md)

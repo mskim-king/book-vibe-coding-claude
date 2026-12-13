@@ -16,3 +16,4 @@
 - 2026-12-13 — 08부 나만의 AI 에이전트 만들기(08-1~08-6, 부 페이지, 그림 13개, 예제 code/08_*.py·agent_design·blog_demo·doc_demo·logs_demo·08_run_result.txt) 작성, 블로그 공식 API(워드프레스·블로거·티스토리) 확인, 네이버·위키독스는 확인하지 못함 표기, claude -p 로 주간 보고 다듬기 실행 (08부)
 - 2026-12-13 — 09부 큰 프로젝트와 팀(09-1~09-3, 부 페이지, 그림 7개, 예제 code/09_project_audit.py·team_demo·09_run_result.txt) 작성, 설정·메모리·워크플로·GitHub Actions·보안 공식 문서 확인, 계획 모드·worktree·deny 규칙 실제 실행, 저장소 .gitignore 추가와 __pycache__ 추적 제거 (09부)
 - 2026-12-13 — 10부 막힐 때(10-1~10-2, 부 페이지, 그림 5개, 예제 code/10_prompt_lint.py·10_run_result.txt) 작성, 설치·로그인·한도·성능·초기화 공식 문서 확인(인증·MCP 문제 해결 페이지는 확인하지 못함), claude --version·doctor 실행과 막연한/구체적 요청 비교 실행(각 1회) (10부)
+- 2026-12-13 — 11부 최신 동향(11-1, 부 페이지, 그림 3개) 작성, 변경 이력(2.1.346~2.1.337)·모델 가격·요금제·스킬/플러그인/MCP 공식 문서 확인(일부 요약·미열람 구간 표기), claude --version·--help·mcp --help 실행 (11부)
