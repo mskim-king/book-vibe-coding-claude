@@ -1,0 +1,10 @@
+# 비밀 정보·개인 설정(공유하지 않음)
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+CLAUDE.local.md
+
+# 파이썬 부산물
+__pycache__/
+*.pyc
