@@ -339,3 +339,201 @@ diagrams:
       - { icon: "🔁", title: "Yes, don't ask again", desc: "같은 종류를\n*계속 허용*(규칙 저장)", ex: "익숙해진 뒤에", color: amber }
       - { icon: "⛔", title: "No", desc: "*거절*하고\n이유를 알려 줄 수 있음", ex: "이상하면 바로", color: pink }
     note: "*Yes, don't ask again*은 규칙으로 저장됩니다. 저장하기 전에 *무엇이 허용되는지* 읽어 보세요"
+
+  # ───────────── 02부 ─────────────
+  - file: ch02-comic-intro.png
+    kicker: 02부 · 기본기
+    layout: comic
+    columns: 2
+    title: "*기본기*는 세 가지면 됩니다 — 4컷"
+    subtitle: 두 번째 단계를 시작하는 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 🗣️ 📝
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '같은 말을 해도 *결과가 달라요*. 왜죠?'}
+      caption: 요청의 차이
+    - color: amber
+      scene: 🔁 👀
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*확인하고 조금씩* 고치면 훨씬 빨라요.'}
+      caption: 수정 반복
+    - color: cyan
+      scene: 💾 ↩️
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*저장해 두면* 언제든 되돌릴 수 있어요.'}
+      caption: Git 안전망
+    - color: emerald
+      scene: ☁️ 🤝
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*GitHub*에 올리면 함께 일할 수도 있겠네요.'}
+      caption: 협업
+    note: "2부는 *요청 → 수정 반복 → 저장(Git) → 협업(GitHub)* 순서로 기본기를 익힙니다"
+
+  - file: p02-1-comic-request.png
+    kicker: 02-1 · 좋은 요청 쓰기
+    layout: comic
+    columns: 2
+    title: "같은 부탁, *다른 결과* — 4컷"
+    subtitle: 요청을 고쳐 쓰는 도윤과 AI 도우미 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 🙋 ❓
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*로그인 고쳐 줘*라고만 했더니 엉뚱하게 바뀌었어요.'}
+      caption: 막연한 요청
+    - color: amber
+      scene: 📂 🐞
+      bubbles:
+      - {who: 🤖, side: right, text: '*어느 파일*에서 *어떤 증상*인지 알려 주세요.'}
+      caption: 파일과 증상
+    - color: cyan
+      scene: 🎯 ✅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*고쳐졌다*는 건 이런 모습이에요. 이 방법으로 확인해 줘요.'}
+      caption: 확인 방법
+    - color: emerald
+      scene: 🎉 🔁
+      bubbles:
+      - {who: 🤖, side: right, text: '이제 *한 번에* 맞게 고칠 수 있어요.'}
+      caption: 한 번에
+    note: "*파일·증상·고친 모습*을 처음부터 말하면 *고치는 횟수*가 줄어듭니다"
+
+  - file: p02-1-cards-ingredients.png
+    kicker: 02-1 · 요청의 네 재료
+    layout: cards
+    columns: 2
+    title: "요청에 넣을 *네 가지 재료*"
+    subtitle: 한 번에 다 못 써도 됩니다. 빠진 것은 다음 요청에서 더하면 됩니다
+    cards:
+      - { icon: "🎯", title: 목표, desc: "*무엇을* 만들고 싶은지\n한 문장으로", ex: "내 소개 웹페이지 한 장", color: violet }
+      - { icon: "📏", title: 조건, desc: "*꼭 지킬 것*과\n하지 말 것", ex: "한 화면, 새 도구 설치 없이", color: amber }
+      - { icon: "🧩", title: 예시·참고, desc: "*닮았으면* 하는 것이나\n참고할 파일", ex: "기존 파일 이름 알려 주기", color: cyan }
+      - { icon: "✅", title: 확인 방법, desc: "*됐다*고 말할 기준과\n눈으로 확인할 방법", ex: "열었을 때 보일 세 가지", color: emerald }
+    note: "네 재료는 *이 책의 정리*이고, 공식 문서의 *구체적으로 쓰기·확인 방법 주기* 조언에 바탕을 둡니다"
+
+  - file: p02-2-comic-iterate.png
+    kicker: 02-2 · 결과 확인과 수정 반복
+    layout: comic
+    columns: 2
+    title: "*조금씩* 고치면 빨라요 — 4컷"
+    subtitle: 수정 요청을 연습하는 도윤과 AI 도우미 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 👀 😕
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '결과가 *마음에 안 들어요*. 전부 다시 말할까요?'}
+      caption: 아쉬운 결과
+    - color: amber
+      scene: 🎯 ✏️
+      bubbles:
+      - {who: 🤖, side: right, text: '*한 가지*만 짚어 주세요. 제목 글자를 두 배로, 처럼요.'}
+      caption: 하나씩
+    - color: cyan
+      scene: ⏹️ ↩️
+      bubbles:
+      - {who: 👩‍💼, side: left, text: '엉뚱하게 가면 *Esc*, 되돌리려면 *Esc 두 번*이에요.'}
+      caption: 멈추고 되돌리기
+    - color: emerald
+      scene: 🧹 ✍️
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '두 번 고쳐도 안 되면 *새로 시작*하고 요청을 다시 써요.'}
+      caption: 새로 시작
+    note: "*한 번에 하나만* 고치고, *두 번 실패하면* 요청을 새로 쓰는 것이 공식 문서의 조언입니다"
+
+  - file: p02-2-cards-tools.png
+    kicker: 02-2 · 수정할 때 쓰는 도구
+    layout: cards
+    columns: 3
+    title: "멈추기·되돌리기·새로 시작, *세 가지 손잡이*"
+    subtitle: 공식 문서에서 확인한 방법입니다 (2026-12-13)
+    cards:
+      - { icon: "⏹️", title: 멈추기, desc: "*Esc* 한 번\n지금까지 한 일은 유지", ex: "엉뚱하게 갈 때", color: amber }
+      - { icon: "↩️", title: 되돌리기, desc: "*/rewind* 또는 Esc 두 번\n코드·대화를 이전 시점으로", ex: "마음에 안 드는 변경", color: cyan }
+      - { icon: "🧹", title: 새로 시작, desc: "*/clear* 한 뒤\n배운 것을 담아 다시 요청", ex: "두 번 고쳐도 안 될 때", color: violet }
+    note: "되돌리기는 *클로드가 편집한 파일*만 다룹니다. 영구 기록은 *Git*이 맡습니다 (02-3)"
+
+  - file: p02-3-comic-git.png
+    kicker: 02-3 · Git 기초
+    layout: comic
+    columns: 2
+    title: "*저장해 두면* 겁나지 않아요 — 4컷"
+    subtitle: Git을 처음 만난 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 😨 💥
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '고치다가 *망치면* 어떡하죠?'}
+      caption: 걱정
+    - color: amber
+      scene: 💾 📸
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '잘 되는 상태를 *commit*으로 저장해 두면 돼요.'}
+      caption: 저장
+    - color: cyan
+      scene: 🔍 ➕➖
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*diff*로 무엇이 바뀌었는지 먼저 봐요.'}
+      caption: 변경 확인
+    - color: emerald
+      scene: ↩️ ✅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '마음에 안 들면 *restore*로 저장한 상태로 돌아가요!'}
+      caption: 되돌리기
+    note: "*저장 → 변경 확인 → 되돌리기*가 Git 기본 흐름입니다. *저장하지 않은 변경*은 되돌리면 사라집니다"
+
+  - file: p02-3-cards-git.png
+    kicker: 02-3 · Git 명령 다섯 개
+    layout: cards
+    columns: 3
+    title: "처음엔 *명령 다섯 개*면 충분합니다"
+    subtitle: 이 책의 데모에서 실제로 실행한 명령입니다
+    cards:
+      - { icon: "🆕", title: git init, desc: "이 폴더를 *Git으로 관리*하기 시작", ex: "처음 한 번", color: violet }
+      - { icon: "💾", title: git add·commit, desc: "변경을 *저장*(기록)함", ex: "잘 될 때마다", color: emerald }
+      - { icon: "🔍", title: git status·diff, desc: "*무엇이 바뀌었나* 확인", ex: "저장하기 전에", color: cyan }
+      - { icon: "↩️", title: git restore, desc: "*저장하지 않은 변경*을 버림", ex: "되돌릴 때 (주의)", color: pink }
+      - { icon: "📜", title: git log, desc: "*저장 기록*을 봄", ex: "언제 무엇을 했나", color: amber }
+    note: "restore는 *저장하지 않은 변경을 지웁니다*. 실행 전에 diff로 *버려도 되는지* 확인하세요"
+
+  - file: p02-4-comic-github.png
+    kicker: 02-4 · GitHub 협업
+    layout: comic
+    columns: 2
+    title: "*내 컴퓨터*에서 *GitHub*으로 — 4컷"
+    subtitle: GitHub에 처음 올려 보는 도윤과 AI 도우미 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 💻 ☁️
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '내 폴더를 *인터넷에 올리면* 뭐가 좋아요?'}
+      caption: 왜 올릴까
+    - color: amber
+      scene: 🌿 ✏️
+      bubbles:
+      - {who: 🤖, side: right, text: '*새 가지(branch)*에서 고치면 원래 것은 안전해요.'}
+      caption: 브랜치
+    - color: cyan
+      scene: 📬 👀
+      bubbles:
+      - {who: 👩‍💼, side: left, text: '*Pull request*로 고친 내용을 보내고 검토받아요.'}
+      caption: PR
+    - color: emerald
+      scene: ✅ 🔀
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '확인한 뒤에 *Merge*로 합치면 끝이에요.'}
+      caption: 합치기
+    note: "*가지 만들기 → 고치기 → PR → 확인 → 합치기*가 협업의 기본 순서입니다"
+
+  - file: p02-4-cards-flow.png
+    kicker: 02-4 · GitHub 용어
+    layout: cards
+    columns: 2
+    title: "GitHub *네 가지 용어*"
+    subtitle: GitHub 공식 문서의 설명을 바탕으로 정리했습니다 (2026-12-13)
+    cards:
+      - { icon: "🗄️", title: 저장소(repository), desc: "프로젝트를 *클라우드에 보관*하는 곳", ex: "Public 또는 Private", color: violet }
+      - { icon: "🌿", title: 브랜치(branch), desc: "한 저장소의 *여러 버전*을 동시에", ex: "기본은 main", color: emerald }
+      - { icon: "📬", title: Pull request, desc: "고친 내용을 *검토해 달라*고 제안", ex: "base ← compare", color: cyan }
+      - { icon: "🔀", title: Merge, desc: "검토된 변경을 *대상 브랜치에 합침*", ex: "충돌이 있으면 먼저 해결", color: amber }
+    note: "Pull request는 *서로 다른 두 브랜치* 사이에서만 열 수 있습니다"
