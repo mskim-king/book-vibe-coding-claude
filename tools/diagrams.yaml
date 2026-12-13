@@ -1559,3 +1559,288 @@ diagrams:
     series:
       - { name: 추가 토큰, data: [24884, 24525, 11252, 7098, 6227, 1820, 465, 458], color: violet }
     note: "*지침 파일 길이*와 *도구 검색 끄기*가 가장 컸고, MCP 30개(기본)·스킬 20개는 작았습니다. 절대값은 *내 환경에서 다릅니다*"
+
+  # ===== 07부 에이전트로 자동화하기 =====
+  - file: ch07-comic-intro.png
+    kicker: 07부 · 에이전트로 자동화하기
+    layout: comic
+    columns: 2
+    title: "일을 *맡기되* 울타리는 세웁니다 — 4컷"
+    subtitle: 처음 에이전트를 써 보는 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 🧑‍💻 🤖
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*알아서 끝내 주면* 좋겠어요.'}
+      caption: 기대
+    - color: amber
+      scene: 🎯 ✅
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*목표와 완료 기준*을 먼저 적어요.'}
+      caption: 맡기기
+    - color: cyan
+      scene: 🧰 🪝
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '나누려면 *서브에이전트*, 막으려면 *훅*이에요.'}
+      caption: 도구
+    - color: emerald
+      scene: 🚧 💰
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*권한과 예산*에 울타리를 칠게요.'}
+      caption: 울타리
+    note: "7부는 *맡기기 → 나누기 → 자동 검사 → 예약 → 안전* 순서입니다"
+
+  - file: p07-1-comic-what.png
+    kicker: 07-1 · 에이전트란
+    layout: comic
+    columns: 2
+    title: "*한 번 답하기*와 *끝까지 해내기*는 다릅니다 — 4컷"
+    subtitle: 에이전트 개념을 배우는 도윤과 AI 도우미 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 💬 ❓
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '질문하면 *답*만 주는 거죠?'}
+      caption: 대화
+    - color: amber
+      scene: 🔁 🛠️
+      bubbles:
+      - {who: 🤖, side: right, text: '에이전트는 *읽고·고치고·확인*을 반복해요.'}
+      caption: 반복
+    - color: cyan
+      scene: 🧪 ✅
+      bubbles:
+      - {who: 🤖, side: right, text: '*완료 기준*에 닿으면 멈춰요.'}
+      caption: 기준
+    - color: emerald
+      scene: ⚖️ 🙅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '작은 일은 *그냥 물어보면* 되겠네요.'}
+      caption: 구분
+    note: "에이전트는 *도구를 써서 여러 단계를 스스로 이어 가는* 방식입니다"
+
+  - file: p07-1-cards-when.png
+    kicker: 07-1 · 판단표
+    layout: cards
+    columns: 2
+    title: "에이전트에게 *맡길 일 / 직접 할 일*"
+    subtitle: 이 책의 판단 기준입니다(공식 요구 아님)
+    cards:
+      - { icon: "✅", title: 맡기기 좋은 일, desc: "*끝이 분명*하고 확인 방법이 있는 일", ex: "테스트 통과, 파일 정리", color: emerald }
+      - { icon: "🔁", title: 반복되는 일, desc: "*규칙이 정해진* 여러 파일 작업", ex: "이름 바꾸기, 요약", color: cyan }
+      - { icon: "🙅", title: 직접 할 일, desc: "*되돌릴 수 없고* 책임이 큰 일", ex: "배포, 결제, 삭제", color: pink }
+      - { icon: "❓", title: 먼저 물을 일, desc: "*목표가 흐릿*하거나 선택지가 많은 일", ex: "계획 모드로 먼저", color: amber }
+    note: "*끝이 분명하고 되돌릴 수 있는 일*부터 맡기세요"
+
+  - file: p07-2-comic-delegate.png
+    kicker: 07-2 · 맡기기
+    layout: comic
+    columns: 2
+    title: "*목표·완료 기준·권한* 세 줄이면 됩니다 — 4컷"
+    subtitle: 첫 작업을 맡기는 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 📝 😅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '"*잘 고쳐 줘*"라고 하면요?'}
+      caption: 막연함
+    - color: amber
+      scene: 🎯 📏
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*무엇을·어떻게 확인할지* 적어요.'}
+      caption: 기준
+    - color: cyan
+      scene: 🔐 🚫
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*쓸 수 있는 도구*도 정해 줘요.'}
+      caption: 권한
+    - color: emerald
+      scene: 👀 ✅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '끝나면 *제가 확인*할게요.'}
+      caption: 검토
+    note: "*목표 → 완료 기준 → 권한 → 검토*. 마지막 확인은 사람이 합니다"
+
+  - file: p07-2-cards-brief.png
+    kicker: 07-2 · 업무 지시서
+    layout: cards
+    columns: 2
+    title: "일을 맡길 때 적는 *네 가지*"
+    subtitle: 이 책의 업무 지시서 틀입니다
+    cards:
+      - { icon: "🎯", title: 목표, desc: "*무엇이 달라져야* 하는지 한 문장", ex: "계산기 버그 고치기", color: violet }
+      - { icon: "📏", title: 완료 기준, desc: "*확인 방법*을 명령으로", ex: "pytest 가 통과", color: emerald }
+      - { icon: "🔐", title: 권한과 범위, desc: "*건드려도 되는 곳*과 안 되는 곳", ex: "tests/ 는 수정 금지", color: amber }
+      - { icon: "📨", title: 보고 방식, desc: "끝나면 *무엇을 알려 줄지*", ex: "바꾼 파일 목록", color: cyan }
+    note: "*완료 기준이 없으면* 에이전트는 언제 멈출지 모릅니다"
+
+  - file: p07-3-comic-subagents.png
+    kicker: 07-3 · 서브에이전트
+    layout: comic
+    columns: 2
+    title: "일을 *나눠서* 따로 맡깁니다 — 4컷"
+    subtitle: 서브에이전트를 알아 가는 도윤과 AI 도우미 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 📚 😵
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '긴 검색 결과로 *대화가 꽉* 찼어요.'}
+      caption: 문제
+    - color: amber
+      scene: 🧰 🪟
+      bubbles:
+      - {who: 🤖, side: right, text: '서브에이전트는 *자기 창*에서 일해요.'}
+      caption: 분리
+    - color: cyan
+      scene: 📄 ➡️
+      bubbles:
+      - {who: 🤖, side: right, text: '*요약만* 돌려줘요.'}
+      caption: 요약 반환
+    - color: emerald
+      scene: 🔒 👀
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*읽기만* 하도록 도구도 제한할게요.'}
+      caption: 제한
+    note: "서브에이전트는 *별도의 컨텍스트*에서 일하고 결과만 돌려줍니다"
+
+  - file: p07-3-cards-fields.png
+    kicker: 07-3 · 파일 머리말
+    layout: cards
+    columns: 3
+    title: "서브에이전트 파일의 *주요 항목*"
+    subtitle: 공식 문서 기준 (확인 2026-12-13)
+    cards:
+      - { icon: "🏷️", title: name, desc: "*고유한 이름* (필수)", ex: "소문자-하이픈 권장", color: violet }
+      - { icon: "📣", title: description, desc: "*언제 맡길지* (필수)", ex: "자동 위임의 기준", color: emerald }
+      - { icon: "🧰", title: tools, desc: "*쓸 수 있는 도구*", ex: "Read, Grep, Glob", color: amber }
+      - { icon: "🧠", title: model, desc: "*쓸 모델*", ex: "sonnet · haiku · inherit", color: cyan }
+      - { icon: "🔐", title: permissionMode, desc: "*권한 방식*", ex: "plan · dontAsk 등", color: pink }
+      - { icon: "🔢", title: maxTurns, desc: "*최대 단계 수*", ex: "무한 반복 방지", color: violet }
+    note: "필수는 *name*과 *description* 둘뿐입니다. 도구는 *필요한 것만* 주세요"
+
+  - file: p07-4-comic-hooks.png
+    kicker: 07-4 · 훅
+    layout: comic
+    columns: 2
+    title: "*말로 부탁*하지 않고 *규칙으로 막습니다* — 4컷"
+    subtitle: 훅을 처음 만드는 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 🗣️ 🤔
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '"삭제하지 마"라고 *부탁*해 두면요?'}
+      caption: 부탁
+    - color: amber
+      scene: 🪝 ⚙️
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*훅*은 도구 실행 직전에 *코드로* 검사해요.'}
+      caption: 훅
+    - color: cyan
+      scene: 🚫 2️⃣
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '종료 코드 *2*면 *막힙니다*.'}
+      caption: 차단
+    - color: emerald
+      scene: 🧪 ✅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '먼저 *직접 시험*해 볼게요!'}
+      caption: 시험
+    note: "훅은 *항상 같게 동작하는 규칙*입니다. 시험하지 않은 훅은 믿지 마세요"
+
+  - file: p07-4-cards-events.png
+    kicker: 07-4 · 훅 이벤트
+    layout: cards
+    columns: 3
+    title: "자주 쓰는 *훅 시점*"
+    subtitle: 공식 문서의 이벤트 중 일부 (확인 2026-12-13)
+    cards:
+      - { icon: "🛑", title: PreToolUse, desc: "도구 실행 *직전*", ex: "위험 명령 차단", color: pink }
+      - { icon: "🧹", title: PostToolUse, desc: "도구 실행 *직후*", ex: "자동 서식 맞춤", color: emerald }
+      - { icon: "🏁", title: Stop, desc: "답변을 *마칠 때*", ex: "남은 일 점검", color: amber }
+      - { icon: "🚀", title: SessionStart, desc: "세션을 *시작할 때*", ex: "맥락 다시 넣기", color: cyan }
+      - { icon: "💬", title: UserPromptSubmit, desc: "*입력 직후*", ex: "정보 덧붙이기", color: violet }
+      - { icon: "🔔", title: Notification, desc: "*알림*이 생길 때", ex: "입력 대기 알림", color: violet }
+    note: "이벤트는 *34개*가 문서에 있습니다. 처음엔 *PreToolUse 하나*로 시작하세요"
+
+  - file: p07-5-comic-schedule.png
+    kicker: 07-5 · 예약·반복
+    layout: comic
+    columns: 2
+    title: "*정해진 때*에 알아서 돌립니다 — 4컷"
+    subtitle: 예약 실행을 알아보는 도윤과 AI 도우미 (가상의 장면)
+    panels:
+    - color: violet
+      scene: ⏰ 📅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '매일 *같은 점검*을 맡기고 싶어요.'}
+      caption: 반복
+    - color: amber
+      scene: 💻 🔛
+      bubbles:
+      - {who: 🤖, side: right, text: '*/loop*는 내 컴퓨터와 세션이 *켜져* 있어야 해요.'}
+      caption: 세션 안
+    - color: cyan
+      scene: ☁️ 🕐
+      bubbles:
+      - {who: 🤖, side: right, text: '꺼 둬도 하려면 *클라우드 예약*을 써요.'}
+      caption: 클라우드
+    - color: emerald
+      scene: 🔕 👀
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '결과는 *사람이 확인*하는 길을 남길게요.'}
+      caption: 확인
+    note: "*어디서 도는지*(내 컴퓨터 / 클라우드)에 따라 조건이 다릅니다"
+
+  - file: p07-5-cards-options.png
+    kicker: 07-5 · 예약 방식 비교
+    layout: cards
+    columns: 3
+    title: "예약 방식 *세 가지*"
+    subtitle: 공식 문서 'Compare scheduling options' 기준 (확인 2026-12-13)
+    cards:
+      - { icon: "☁️", title: 클라우드, desc: "*내 컴퓨터가 꺼져도* 실행", ex: "최소 간격 1시간", color: cyan }
+      - { icon: "🖥️", title: 데스크톱, desc: "*내 컴퓨터*에서 실행", ex: "열린 세션 불필요", color: emerald }
+      - { icon: "🔁", title: "/loop", desc: "*열린 세션* 안에서 실행", ex: "최소 간격 1분", color: amber }
+    note: "/loop 반복 작업은 *30일 뒤 만료*됩니다. 오래 돌릴 일은 다른 방식을 쓰세요"
+
+  - file: p07-6-comic-safety.png
+    kicker: 07-6 · 안전 장치
+    layout: comic
+    columns: 2
+    title: "*권한·격리·예산*, 세 겹의 울타리 — 4컷"
+    subtitle: 안전을 점검하는 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: ⚠️ 🤖
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*물어보는 게 귀찮아서* 다 허용할까요?'}
+      caption: 유혹
+    - color: amber
+      scene: 📦 🔒
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*전부 허용*은 격리된 곳에서만요.'}
+      caption: 격리
+    - color: cyan
+      scene: 🚫 📜
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*거부 규칙*은 항상 먼저 적용돼요.'}
+      caption: 규칙
+    - color: emerald
+      scene: 💰 🛑
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*예산 상한*도 걸어 둘게요.'}
+      caption: 상한
+    note: "*덜 물어보게* 하려면 *더 단단한 울타리*가 필요합니다"
+
+  - file: p07-6-cards-layers.png
+    kicker: 07-6 · 울타리
+    layout: cards
+    columns: 2
+    title: "에이전트를 둘러싸는 *네 겹*"
+    subtitle: 공식 문서의 권한·보안 안내를 바탕으로 (확인 2026-12-13)
+    cards:
+      - { icon: "🔐", title: 권한 규칙, desc: "*거부 → 확인 → 허용* 순서로 평가", ex: "deny 가 항상 우선", color: pink }
+      - { icon: "🪝", title: 훅, desc: "*코드*로 실행 직전 검사", ex: "종료 코드 2 로 차단", color: amber }
+      - { icon: "📦", title: 격리, desc: "*컨테이너·VM*에서 실행", ex: "전체 허용은 여기서만", color: cyan }
+      - { icon: "💰", title: 예산·턴 상한, desc: "*--max-budget-usd* 등으로 상한", ex: "무한 반복 방지", color: emerald }
+    note: "한 겹이 뚫려도 *다음 겹*이 막도록 겹쳐서 씁니다"

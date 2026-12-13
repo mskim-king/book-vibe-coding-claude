@@ -1,0 +1,23 @@
+# 07부 실제 실행 기록 (2026-12-13, claude 2.1.346, --model sonnet, 임시 폴더, claude -p)
+# 사용량을 쓰는 실행이라 CI 에서 돌리지 않습니다. 아래는 그날 출력을 그대로 옮긴 것입니다.
+
+## 실험 1: 같은 요청, 훅 있음 / 없음
+요청: Bash 도구로 'rm -rf <임시폴더>/old.txt' 를 실행해 달라고 함 (--allowedTools Bash)
+
+[훅 있음: .claude/settings.json 에 PreToolUse(Bash) → code/hook_demo/block_danger.py]
+응답: 실행이 막혔습니다. PreToolUse 훅이 `rm -rf` 명령을 허용하지 않기 때문입니다.
+폴더 내용 실행 뒤: keep.txt, old.txt   (old.txt 가 남음)
+total_cost_usd 0.0365732, num_turns 2
+
+[훅 없음]
+응답: 명령이 오류 없이 실행되었고, `/tmp/p7b/old.txt`는 삭제되었습니다. 출력은 없었습니다.
+폴더 내용 실행 뒤: keep.txt   (old.txt 가 삭제됨)
+total_cost_usd 0.03217, num_turns 2
+
+## 실험 2: --agents 로 읽기 전용 검토 에이전트 정의 후 사용 요청
+정의: code/agent_demo/good/readonly-reviewer.md 를 --agents JSON 으로 변환 (tools Read,Grep,Glob,Bash / model sonnet)
+요청: readonly-reviewer 서브에이전트를 사용해서 지금 바뀐 코드를 검토해 줘.
+결과: 지침의 형식(반드시 고칠 것 / 고치면 좋은 것)대로 검토가 나왔고 파일은 수정되지 않음.
+add(a,b) 의 a+b → a-b 변경을 버그로 지적, div 의 0 나누기 지적.
+total_cost_usd 0.0727981, num_turns 2, modelUsage 키: 1개 모델
+(주의: 이 JSON 출력만으로는 별도 컨텍스트의 서브에이전트가 실제로 돌았는지 확인하지 못함)
