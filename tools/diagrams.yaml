@@ -1844,3 +1844,290 @@ diagrams:
       - { icon: "📦", title: 격리, desc: "*컨테이너·VM*에서 실행", ex: "전체 허용은 여기서만", color: cyan }
       - { icon: "💰", title: 예산·턴 상한, desc: "*--max-budget-usd* 등으로 상한", ex: "무한 반복 방지", color: emerald }
     note: "한 겹이 뚫려도 *다음 겹*이 막도록 겹쳐서 씁니다"
+
+  # ===== 08부 나만의 AI 에이전트 만들기 =====
+  - file: ch08-comic-intro.png
+    kicker: 08부 · 나만의 AI 에이전트 만들기
+    layout: comic
+    columns: 2
+    title: "*설계하고 → 맡기고 → 점검*합니다 — 4컷"
+    subtitle: 나만의 에이전트를 만드는 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 📝 🧩
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '블로그를 *알아서* 써 주는 에이전트가 갖고 싶어요.'}
+      caption: 바람
+    - color: amber
+      scene: 📐 🛑
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '먼저 *역할·권한·멈춤 규칙*부터 설계해요.'}
+      caption: 설계
+    - color: cyan
+      scene: 🧑‍⚖️ ✅
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '발행 전에는 *사람 승인*을 꼭 끼워요.'}
+      caption: 승인
+    - color: emerald
+      scene: 📒 🔍
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*기록*을 남기고 *평가 세트*로 점검할게요.'}
+      caption: 운영
+    note: "8부는 *설계 → 초안 → 운영 → 책 → 문서 → 점검* 순서입니다"
+
+  - file: p08-1-comic-design.png
+    kicker: 08-1 · 설계
+    layout: comic
+    columns: 2
+    title: "*코드 전에 설계 카드*부터 씁니다 — 4컷"
+    subtitle: 에이전트 설계를 배우는 도윤과 AI 도우미 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 🎯 ❓
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*목표*를 한 문장으로 쓰라고요?'}
+      caption: 목표
+    - color: amber
+      scene: 🔐 🧰
+      bubbles:
+      - {who: 🤖, side: right, text: '*쓸 도구와 금지*도 적어요.'}
+      caption: 권한
+    - color: cyan
+      scene: 🧑‍⚖️ 🚪
+      bubbles:
+      - {who: 🤖, side: right, text: '*승인이 필요한 지점*을 표시해요.'}
+      caption: 승인
+    - color: emerald
+      scene: 🛑 💰
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*멈춤 규칙과 예산*도 적었어요!'}
+      caption: 멈춤
+    note: "설계 카드는 *코드가 없어도* 점검할 수 있습니다"
+
+  - file: p08-1-cards-card.png
+    kicker: 08-1 · 설계 카드
+    layout: cards
+    columns: 3
+    title: "에이전트 설계 카드 *열 가지 칸*"
+    subtitle: 이 책의 권장 틀입니다(공식 규격 아님)
+    cards:
+      - { icon: "🎯", title: 목표, desc: "*확인 가능한* 한 문장", ex: "초안을 drafts/ 에 저장", color: violet }
+      - { icon: "🎭", title: 역할, desc: "*하는 일과 안 하는 일*", ex: "발행하지 않는다", color: emerald }
+      - { icon: "🧰", title: 도구, desc: "*범위를 준* 도구만", ex: "Write(drafts/**)", color: amber }
+      - { icon: "🚫", title: 금지, desc: "*절대 하면 안 되는 것*", ex: "네트워크 전송", color: pink }
+      - { icon: "🧑‍⚖️", title: 승인, desc: "*누가·언제·무엇으로*", ex: "해시가 든 승인 기록", color: cyan }
+      - { icon: "🛑", title: 멈춤 규칙, desc: "*언제 스스로 멈출지*", ex: "점검 3회 실패", color: violet }
+      - { icon: "💰", title: 예산, desc: "*비용 상한*", ex: "0.5달러", color: emerald }
+      - { icon: "📒", title: 기록, desc: "*무엇을 남길지*", ex: "JSONL 로그", color: amber }
+      - { icon: "✅", title: 성공 확인, desc: "*기계로 확인*하는 방법", ex: "점검기 통과", color: cyan }
+    note: "*멈춤 규칙·승인·성공 확인*이 비어 있으면 아직 맡길 수 없습니다"
+
+  - file: p08-2-comic-draft.png
+    kicker: 08-2 · 블로그 초안 에이전트
+    layout: comic
+    columns: 2
+    title: "*초안 → 점검 → 사람 승인* — 4컷"
+    subtitle: 블로그 초안 흐름을 만드는 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: ✍️ 📄
+      bubbles:
+      - {who: 🤖, side: right, text: '메모로 *초안*을 만들었어요.'}
+      caption: 초안
+    - color: amber
+      scene: 🔎 🧪
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*점검기*가 빠진 곳을 먼저 잡아요.'}
+      caption: 점검
+    - color: cyan
+      scene: 🧑‍⚖️ 🔏
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '제가 읽고 *승인*할게요.'}
+      caption: 승인
+    - color: emerald
+      scene: ✏️ ⛔
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*승인 뒤에 고치면* 다시 승인해야 해요.'}
+      caption: 해시
+    note: "승인은 *초안의 해시*에 묶입니다. 한 글자만 바뀌어도 *발행 준비가 거부*됩니다"
+
+  - file: p08-2-cards-check.png
+    kicker: 08-2 · 점검 규칙
+    layout: cards
+    columns: 2
+    title: "초안 점검기가 *잡는 것*"
+    subtitle: code/08_draft_check.py 의 규칙입니다(이 책의 권장)
+    cards:
+      - { icon: "📑", title: 구조, desc: "제목·요약·본문·출처 *구역*", ex: "하나라도 없으면 실패", color: violet }
+      - { icon: "🔗", title: 출처, desc: "*https 링크* 1개 이상", ex: "http 는 실패", color: emerald }
+      - { icon: "🧹", title: 자리표시자, desc: "*TODO·XXX* 남았는지", ex: "발행 전 제거", color: amber }
+      - { icon: "🔑", title: 비밀 정보, desc: "*키·토큰* 모양 문자열", ex: "ghp_·sk- 등", color: pink }
+    note: "점검기가 *통과해도* 의미까지 맞다는 뜻은 아닙니다. *사람이 읽습니다*"
+
+  - file: p08-3-comic-ops.png
+    kicker: 08-3 · 블로그 운영 자동화
+    layout: comic
+    columns: 2
+    title: "*공식 API가 있는 곳*만 자동화합니다 — 4컷"
+    subtitle: 블로그 자동화를 고민하는 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 🌐 🤔
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*아무 블로그*나 자동으로 올려도 되죠?'}
+      caption: 질문
+    - color: amber
+      scene: 📚 🔍
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '먼저 *공식 API와 약관*을 확인해요.'}
+      caption: 확인
+    - color: cyan
+      scene: 🚫 🕸️
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*화면을 흉내 내는 우회*는 하지 않아요.'}
+      caption: 금지
+    - color: emerald
+      scene: 📝 🧑‍⚖️
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*초안 저장*까지만, 발행은 제가 눌러요.'}
+      caption: 사람 승인
+    note: "*공식 API → 초안(draft) 상태로 저장 → 사람이 발행*"
+
+  - file: p08-3-cards-platforms.png
+    kicker: 08-3 · 플랫폼 확인표
+    layout: cards
+    columns: 2
+    title: "블로그 플랫폼 *공식 API 확인 결과*"
+    subtitle: 공식 문서를 2026-12-13 에 읽은 결과입니다
+    cards:
+      - { icon: "🅦", title: 워드프레스, desc: "REST API 로 *글 생성*, status 에 draft", ex: "응용 프로그램 비밀번호", color: emerald }
+      - { icon: "🅱️", title: 블로거, desc: "posts.insert 에 *isDraft* 매개변수", ex: "OAuth 2.0 필요", color: cyan }
+      - { icon: "⛔", title: 티스토리, desc: "공식 안내가 *Open API 종료*를 알림", ex: "2024년 2월까지 순차", color: pink }
+      - { icon: "❓", title: 네이버 블로그, desc: "*글쓰기 API 여부*를 확인하지 못함", ex: "문서 접근 실패", color: amber }
+    note: "확인하지 못한 곳은 *쓰지 않습니다*. 우회 도구로 대신하지 않습니다"
+
+  - file: p08-4-comic-wikidocs.png
+    kicker: 08-4 · 위키독스 책 에이전트
+    layout: comic
+    columns: 2
+    title: "*원고 저장소*를 기계로 점검합니다 — 4컷"
+    subtitle: 책을 쓰는 도윤과 AI 도우미 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 📚 🗂️
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '원고는 *폴더 규칙*대로 두어야 해요.'}
+      caption: 규칙
+    - color: amber
+      scene: 🧪 🔍
+      bubbles:
+      - {who: 🤖, side: right, text: '*점검 스크립트*가 어긴 곳을 찾아요.'}
+      caption: 점검
+    - color: cyan
+      scene: 🌿 📬
+      bubbles:
+      - {who: 🤖, side: right, text: '*초안 브랜치*에서 쓰고 PR 로 올려요.'}
+      caption: PR
+    - color: emerald
+      scene: 🧑‍⚖️ 🚀
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*머지*는 제가 확인하고 눌러요.'}
+      caption: 승인
+    note: "*초안 브랜치 → 점검 → PR → 사람이 머지*. 이 책이 만들어진 방식입니다"
+
+  - file: p08-4-cards-repo.png
+    kicker: 08-4 · 저장소 규칙
+    layout: cards
+    columns: 2
+    title: "원고 저장소의 *점검 항목*"
+    subtitle: 이 책 저장소의 CLAUDE.md 규칙입니다(위키독스 공식 문서 아님)
+    cards:
+      - { icon: "🚫", title: H1 금지, desc: "본문에 *# 제목* 쓰지 않기", ex: "제목은 TOC 에서", color: violet }
+      - { icon: "🏷️", title: 메타 주석, desc: "맨 위 *상태·분류·태그·작성일*", ex: "최종 확인 줄도", color: emerald }
+      - { icon: "🖼️", title: 이미지, desc: "링크한 *파일이 실제로* 있어야", ex: "../assets/…", color: amber }
+      - { icon: "📖", title: 목차, desc: "TOC 가 가리키는 *파일이 있어야*", ex: "깨진 링크 없음", color: cyan }
+    note: "규칙은 *저장소마다 다릅니다*. 위키독스 공식 규칙은 확인하지 못했습니다"
+
+  - file: p08-5-comic-docs.png
+    kicker: 08-5 · 문서·보고서 자동화
+    layout: comic
+    columns: 2
+    title: "*사실은 코드로*, *문장은 클로드로* — 4컷"
+    subtitle: 주간 보고를 만드는 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 📝 📝
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '회의록이 *여러 개*예요.'}
+      caption: 재료
+    - color: amber
+      scene: ⚙️ 📋
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '결정·할 일은 *코드로 뽑아요*.'}
+      caption: 추출
+    - color: cyan
+      scene: ✨ 📄
+      bubbles:
+      - {who: 🤖, side: right, text: '문장은 제가 *다듬을게요*.'}
+      caption: 다듬기
+    - color: emerald
+      scene: 🔍 ✅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*날짜가 바뀌면* 검증이 잡아요!'}
+      caption: 검증
+    note: "*추출(코드) → 다듬기(LLM) → 검증(코드) → 사람 확인*"
+
+  - file: p08-5-cards-flow.png
+    kicker: 08-5 · 보고서 흐름
+    layout: cards
+    columns: 2
+    title: "보고서 자동화 *네 단계*"
+    subtitle: code/08_weekly_report.py · 08_report_verify.py
+    cards:
+      - { icon: "⚙️", title: 추출, desc: "*코드*가 결정·담당·기한을 뽑음", ex: "정규식, 사용량 0", color: violet }
+      - { icon: "✨", title: 다듬기, desc: "*클로드*가 문장으로 정리", ex: "사실 외 추가 금지", color: emerald }
+      - { icon: "🔍", title: 검증, desc: "*코드*가 누락·변형을 찾음", ex: "날짜 바뀌면 실패", color: amber }
+      - { icon: "👀", title: 사람 확인, desc: "*의미*는 사람이 읽음", ex: "통과해도 읽기", color: cyan }
+    note: "검증은 *글자 일치*만 봅니다. 의미가 달라진 것은 *사람이 잡습니다*"
+
+  - file: p08-6-comic-operate.png
+    kicker: 08-6 · 점검과 운영
+    layout: comic
+    columns: 2
+    title: "*기록하고, 평가 세트로, 실패를 모읍니다* — 4컷"
+    subtitle: 에이전트를 운영하는 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 📒 🧾
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '실행마다 *한 줄씩 기록*할게요.'}
+      caption: 로그
+    - color: amber
+      scene: 🧪 📊
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*정답 있는 사례*로 규칙을 시험해요.'}
+      caption: 평가 세트
+    - color: cyan
+      scene: 😵 🗂️
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*놓친 사례*는 숨기지 말고 적어요.'}
+      caption: 실패 사례
+    - color: emerald
+      scene: 🔁 ✅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '규칙을 고치면 *다시 돌려* 확인해요.'}
+      caption: 회귀
+    note: "*로그 → 평가 세트 → 실패 사례 → 회귀 확인*의 고리입니다"
+
+  - file: p08-6-chart-eval.png
+    kicker: 08-6 · 평가 결과
+    layout: chart
+    kind: hbar
+    title: "초안 점검기 *평가 세트 7건* 결과"
+    subtitle: code/08_eval_run.py 실제 출력(2026-12-13)
+    unit: 건
+    height: 520
+    categories: ["기대대로 판정", "알려진 한계(놓침)", "예상 밖 실패"]
+    series:
+      - { name: 건수, data: [6, 1, 0], color: emerald }
+    note: "*놓친 1건*은 숨기지 않고 *알려진 한계*로 표시합니다"

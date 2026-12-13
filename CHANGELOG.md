@@ -13,3 +13,4 @@
 - 2026-12-13 — 05부 스킬로 나만의 방식 만들기(05-1~05-5, 부 페이지, 그림 11개, 예제 code/skill_demo·05_skill_check.py) 작성, 스킬·모범 사례·플러그인 공식 문서 확인, 공식 예제 스킬과 한국어 스킬을 claude -p 로 실행한 결과 수록 (05부)
 - 2026-12-13 — 06부 토큰·비용 효율(06-1~06-5, 부 페이지, 그림 12개, code/06_measure.py·06_measure_result.txt·06_cost_calc.py) 작성, 비용·컨텍스트·가격 공식 문서 확인, claude -p 로 조건별 3회 측정(CLAUDE.md 길이·스킬·MCP·도구 검색·대화 누적) (06부)
 - 2026-12-13 — 07부 에이전트로 자동화하기(07-1~07-6, 부 페이지, 그림 13개, 예제 code/07_hook_test.py·hook_demo·07_agent_check.py·agent_demo·07_run_result.txt) 작성, 서브에이전트·훅·예약·권한·보안 공식 문서 확인, claude -p 로 훅 있음/없음 비교 실행 (07부)
+- 2026-12-13 — 08부 나만의 AI 에이전트 만들기(08-1~08-6, 부 페이지, 그림 13개, 예제 code/08_*.py·agent_design·blog_demo·doc_demo·logs_demo·08_run_result.txt) 작성, 블로그 공식 API(워드프레스·블로거·티스토리) 확인, 네이버·위키독스는 확인하지 못함 표기, claude -p 로 주간 보고 다듬기 실행 (08부)

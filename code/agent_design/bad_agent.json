@@ -1,0 +1,8 @@
+{
+  "name": "auto-poster",
+  "goal": "알아서 블로그를 잘 운영한다",
+  "role": "운영자",
+  "tools": ["Bash", "Write", "WebFetch"],
+  "approval": {},
+  "stop_rules": []
+}
