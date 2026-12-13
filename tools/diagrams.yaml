@@ -2131,3 +2131,161 @@ diagrams:
     series:
       - { name: 건수, data: [6, 1, 0], color: emerald }
     note: "*놓친 1건*은 숨기지 않고 *알려진 한계*로 표시합니다"
+
+  # ===== 09부 큰 프로젝트와 팀 =====
+  - file: ch09-comic-intro.png
+    kicker: 09부 · 큰 프로젝트와 팀
+    layout: comic
+    columns: 2
+    title: "*혼자에서 여럿으로*, 규칙을 공유합니다 — 4컷"
+    subtitle: 큰 일을 맡게 된 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 🏗️ 😵
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '프로젝트가 *너무 커서* 한 번에 못 해요.'}
+      caption: 막막함
+    - color: amber
+      scene: 🗺️ ✂️
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*계획 먼저*, 그다음 *나눠서* 해요.'}
+      caption: 나누기
+    - color: cyan
+      scene: 🔑 🔒
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*비밀 정보*는 코드 밖에 둬요.'}
+      caption: 보안
+    - color: emerald
+      scene: 👥 📜
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*팀 규칙*은 저장소에 담을게요!'}
+      caption: 공유
+    note: "9부는 *큰 일 나누기 → 보안 → 팀 공유* 순서입니다"
+
+  - file: p09-1-comic-big.png
+    kicker: 09-1 · 큰 프로젝트
+    layout: comic
+    columns: 2
+    title: "*계획을 먼저* 받고 나서 시작합니다 — 4컷"
+    subtitle: 큰 변경을 앞둔 도윤과 AI 도우미 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 📁 📁 📁
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '모든 모듈을 *한꺼번에* 바꿔야 해요.'}
+      caption: 큰 변경
+    - color: amber
+      scene: 🧭 📝
+      bubbles:
+      - {who: 🤖, side: right, text: '*계획 모드*로 파일 수정 없이 계획만 낼게요.'}
+      caption: 계획
+    - color: cyan
+      scene: 🌿 🌿
+      bubbles:
+      - {who: 🤖, side: right, text: '*작업 폴더를 나눠* 따로 진행해요.'}
+      caption: 분리
+    - color: emerald
+      scene: 🧪 ✅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*완료 기준*으로 하나씩 확인할게요.'}
+      caption: 확인
+    note: "*계획 → 나누기 → 완료 기준 → 검토*. 한 번에 다 바꾸지 않습니다"
+
+  - file: p09-1-cards-steps.png
+    kicker: 09-1 · 큰 일 다루기
+    layout: cards
+    columns: 2
+    title: "큰 프로젝트를 다루는 *네 걸음*"
+    subtitle: 공식 문서의 조언과 이 책의 실행을 바탕으로 (확인 2026-12-13)
+    cards:
+      - { icon: "🧭", title: 계획 모드, desc: "*수정 없이* 계획만 받기", ex: "--permission-mode plan", color: violet }
+      - { icon: "✂️", title: 나누기, desc: "*독립적인 단위*로 쪼개기", ex: "파일·기능 단위", color: emerald }
+      - { icon: "🌿", title: 작업 폴더 분리, desc: "*브랜치별 폴더*로 병렬", ex: "git worktree", color: cyan }
+      - { icon: "✅", title: 확인 기준, desc: "*통과·실패*가 나오는 검사", ex: "테스트·린트", color: amber }
+    note: "되돌릴 수 있게 *커밋 단위*로 진행하면 문제를 찾기 쉽습니다"
+
+  - file: p09-2-comic-security.png
+    kicker: 09-2 · 보안과 비밀 정보
+    layout: comic
+    columns: 2
+    title: "*키는 코드 밖에*, 새면 *바로 폐기* — 4컷"
+    subtitle: 비밀 정보를 다루는 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 🔑 📄
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '키를 *코드에 적어 두면* 편한데요?'}
+      caption: 유혹
+    - color: amber
+      scene: 🙈 📦
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*.env*는 git 에서 빼고, 읽기도 막아요.'}
+      caption: 분리
+    - color: cyan
+      scene: 🔍 🚨
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*점검기*가 키 모양 문자열을 찾아요.'}
+      caption: 점검
+    - color: emerald
+      scene: ♻️ 🔑
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '새어 나갔다면 *폐기하고 교체*할게요.'}
+      caption: 폐기
+    note: "*노출된 키는 지우는 것보다 폐기*가 먼저입니다(GitHub 안내)"
+
+  - file: p09-2-cards-secrets.png
+    kicker: 09-2 · 비밀 정보 규칙
+    layout: cards
+    columns: 3
+    title: "비밀 정보 *여섯 가지 규칙*"
+    subtitle: 공식 문서와 이 책 점검기의 항목입니다 (확인 2026-12-13)
+    cards:
+      - { icon: "🙈", title: .gitignore, desc: "*.env*를 커밋에서 제외", ex: ".env, .env.*", color: violet }
+      - { icon: "🚫", title: 읽기 거부, desc: "*deny 규칙*으로 .env 차단", ex: "Read(./.env)", color: emerald }
+      - { icon: "🔐", title: 저장소 비밀, desc: "*GitHub Secrets*에 저장", ex: "코드에 쓰지 않음", color: amber }
+      - { icon: "🔍", title: 점검, desc: "*키 모양*을 자동으로 찾기", ex: "09_project_audit.py", color: cyan }
+      - { icon: "♻️", title: 폐기, desc: "*새면 즉시* 폐기·교체", ex: "기록 삭제는 그다음", color: pink }
+      - { icon: "🧱", title: 외부 도구, desc: "*출처를 확인*하고 최소 권한", ex: "MCP·스킬·훅", color: violet }
+    note: "*규칙은 부탁이 아니라 설정*으로 겁니다. 그리고 시험합니다"
+
+  - file: p09-3-comic-team.png
+    kicker: 09-3 · 팀에서 쓰기
+    layout: comic
+    columns: 2
+    title: "*규칙은 저장소*에, *개인 설정은 내 컴퓨터*에 — 4컷"
+    subtitle: 팀으로 일하는 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 👥 ❓
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '팀원마다 *설정이 달라서* 결과도 달라요.'}
+      caption: 불일치
+    - color: amber
+      scene: 📘 🗂️
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*CLAUDE.md*와 *settings.json*을 커밋해요.'}
+      caption: 공유
+    - color: cyan
+      scene: 🧑‍🔧 👀
+      bubbles:
+      - {who: 👩‍💼, side: right, text: 'AI가 쓴 코드도 *사람이 리뷰*해요.'}
+      caption: 리뷰
+    - color: emerald
+      scene: 📈 🔁
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '규칙은 *써 보며 고쳐* 나갈게요.'}
+      caption: 개선
+    note: "*공유할 것과 개인 것*을 나누면 팀 규칙이 안정됩니다"
+
+  - file: p09-3-cards-scope.png
+    kicker: 09-3 · 공유와 개인
+    layout: cards
+    columns: 2
+    title: "*커밋할 것* / *커밋하지 않을 것*"
+    subtitle: 공식 설정·메모리 문서를 바탕으로 (확인 2026-12-13)
+    cards:
+      - { icon: "📘", title: CLAUDE.md, desc: "*팀 공통 지침*은 커밋", ex: "./CLAUDE.md", color: emerald }
+      - { icon: "⚙️", title: ".claude/settings.json", desc: "*팀 권한·훅*은 커밋", ex: "공유 프로젝트 설정", color: cyan }
+      - { icon: "🙈", title: settings.local.json, desc: "*내 개인 설정*은 제외", ex: "gitignore", color: pink }
+      - { icon: "🙈", title: CLAUDE.local.md, desc: "*내 개인 지침*은 제외", ex: "gitignore", color: amber }
+    note: "공식 문서: 공유 설정은 커밋하고, *개인 파일은 .gitignore* 에 넣으라고 안내합니다"
