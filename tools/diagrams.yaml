@@ -1311,3 +1311,251 @@ diagrams:
       - { icon: "🧩", title: 플러그인, desc: "*/플러그인:스킬*로 호출", ex: "<플러그인>/skills/<이름>/", color: cyan }
       - { icon: "🏢", title: 조직(관리), desc: "*조직이 배포*한 스킬", ex: "관리 설정 폴더 아래", color: amber }
     note: "이름이 겹치면 *조직 → 개인 → 프로젝트* 순입니다. 플러그인은 이름 앞에 *플러그인 이름*이 붙어 겹치지 않습니다"
+
+  # ───────────── 06부 ─────────────
+  - file: ch06-comic-intro.png
+    kicker: 06부 · 토큰·비용 효율
+    layout: comic
+    columns: 2
+    title: "*재 보면* 줄일 곳이 보입니다 — 4컷"
+    subtitle: 토큰을 처음 신경 쓰는 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 📊 😟
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '한도가 *금방* 차요. 왜죠?'}
+      caption: 걱정
+    - color: amber
+      scene: 🔍 🧮
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '먼저 *어디에 쓰이는지* 봐요.'}
+      caption: 살펴보기
+    - color: cyan
+      scene: ✂️ 🧹
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*낭비를 찾아서* 하나씩 줄여요.'}
+      caption: 줄이기
+    - color: emerald
+      scene: 📏 ✅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*직접 재어* 보니 확실하네요!'}
+      caption: 측정
+    note: "6부는 *쓰이는 곳 → 낭비 → 절약 → 한도 → 직접 측정* 순서입니다"
+
+  - file: p06-1-comic-usage.png
+    kicker: 06-1 · 토큰은 어디에 쓰이는가
+    layout: comic
+    columns: 2
+    title: "*말하기 전*에 이미 올라가 있습니다 — 4컷"
+    subtitle: 컨텍스트를 들여다보는 도윤과 AI 도우미 (가상의 장면)
+    panels:
+    - color: violet
+      scene: ⌨️ 🤔
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '아직 *한마디도* 안 했는데요?'}
+      caption: 시작 전
+    - color: amber
+      scene: 📝 🧰
+      bubbles:
+      - {who: 🤖, side: right, text: '*지침·스킬 설명·도구 이름*이 먼저 올라가요.'}
+      caption: 미리 올라감
+    - color: cyan
+      scene: 💬 📈
+      bubbles:
+      - {who: 🤖, side: right, text: '대화가 길수록 *매 요청*에 같이 실려요.'}
+      caption: 누적
+    - color: emerald
+      scene: 🔎 ✅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*/context*로 확인해 볼게요.'}
+      caption: 확인
+    note: "토큰은 *입력(맥락)·출력(답변)·캐시*로 나뉘고, 요금은 종류마다 다릅니다"
+
+  - file: p06-1-cards-parts.png
+    kicker: 06-1 · 쓰이는 곳
+    layout: cards
+    columns: 3
+    title: "토큰이 쓰이는 *여섯 곳*"
+    subtitle: 공식 문서의 설명을 바탕으로 정리했습니다 (2026-12-13)
+    cards:
+      - { icon: "📝", title: 지침·메모, desc: "*CLAUDE.md*와 자동 메모", ex: "세션 시작 때 올라감", color: violet }
+      - { icon: "📘", title: 스킬 설명, desc: "*설명*은 상시, 본문은 호출 시", ex: "05-1", color: emerald }
+      - { icon: "🔌", title: 도구 이름·정의, desc: "*MCP 도구*는 기본 지연 로딩", ex: "04-5", color: cyan }
+      - { icon: "💬", title: 대화 기록, desc: "*주고받은 말*이 계속 쌓임", ex: "길수록 매번 부담", color: amber }
+      - { icon: "📄", title: 도구 결과, desc: "*읽은 파일·명령 출력*", ex: "많이 읽을수록 커짐", color: pink }
+      - { icon: "🧠", title: 생각·답변, desc: "*출력 토큰*으로 과금", ex: "생각도 출력으로 계산", color: violet }
+    note: "*보이지 않는 부분*(시작 시 올라가는 것)이 생각보다 큰 몫을 차지합니다"
+
+  - file: p06-2-comic-waste.png
+    kicker: 06-2 · 낭비 찾기
+    layout: comic
+    columns: 2
+    title: "*새는 곳*부터 막습니다 — 4컷"
+    subtitle: 낭비를 찾는 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 🧱 📚
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*긴 지침*을 통째로 넣어 뒀어요.'}
+      caption: 긴 지침
+    - color: amber
+      scene: 🔁 🗑️
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*끝난 일*의 대화가 그대로 남아 있어요.'}
+      caption: 묵은 대화
+    - color: cyan
+      scene: 🌫️ 🔎
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*막연한 요청*은 넓게 뒤져요.'}
+      caption: 막연한 요청
+    - color: emerald
+      scene: 🧹 ✅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*/clear*와 구체적 요청으로 줄일게요.'}
+      caption: 정리
+    note: "낭비는 *긴 지침·묵은 대화·막연한 요청·불필요한 연결* 네 곳에서 자주 나옵니다"
+
+  - file: p06-2-cards-waste.png
+    kicker: 06-2 · 낭비 체크
+    layout: cards
+    columns: 3
+    title: "낭비 *여섯 가지 점검*"
+    subtitle: 공식 비용 관리 문서의 조언과 이 책의 측정을 함께 봅니다
+    cards:
+      - { icon: "📏", title: 지침이 긴가, desc: "*200줄*을 넘지 않는가", ex: "06-5에서 측정", color: violet }
+      - { icon: "🧹", title: 대화가 묵었나, desc: "*다른 일*로 바꿀 때 정리", ex: "/clear", color: emerald }
+      - { icon: "🎯", title: 요청이 막연한가, desc: "*범위·파일*을 지정했나", ex: "구체적으로", color: cyan }
+      - { icon: "🔌", title: 안 쓰는 연결, desc: "*쓰지 않는 서버*는 끄기", ex: "/mcp", color: amber }
+      - { icon: "📤", title: 출력이 큰가, desc: "*긴 로그*를 그대로 넘기나", ex: "필요한 줄만", color: pink }
+      - { icon: "🧠", title: 모델이 과한가, desc: "*가벼운 일*에 큰 모델인가", ex: "/model", color: violet }
+    note: "하나씩 고치고 *다시 재어* 효과를 확인합니다"
+
+  - file: p06-3-comic-saving.png
+    kicker: 06-3 · 절약 기법
+    layout: comic
+    columns: 2
+    title: "*나누고 요약*해서 가볍게 — 4컷"
+    subtitle: 절약 기법을 익히는 도윤과 AI 도우미 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 📚 ✂️
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '지침 중 *가끔 쓰는 절차*는 어떡하죠?'}
+      caption: 지침 줄이기
+    - color: amber
+      scene: 📘 📦
+      bubbles:
+      - {who: 🤖, side: right, text: '*스킬*로 옮기면 필요할 때만 올라와요.'}
+      caption: 스킬로 이동
+    - color: cyan
+      scene: 🗜️ 📝
+      bubbles:
+      - {who: 🤖, side: right, text: '대화가 길면 */compact*로 요약해요.'}
+      caption: 요약
+    - color: emerald
+      scene: 🪟 🆕
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '다른 일이면 */clear*로 새로 시작할게요.'}
+      caption: 새로 시작
+    note: "*줄이기 → 옮기기 → 요약 → 새로 시작*. 효과는 06-5에서 재어 봅니다"
+
+  - file: p06-3-cards-techniques.png
+    kicker: 06-3 · 기법 모음
+    layout: cards
+    columns: 3
+    title: "절약 기법 *여섯 가지*"
+    subtitle: Claude Code 공식 비용 관리 문서를 바탕으로 정리했습니다 (2026-12-13)
+    cards:
+      - { icon: "🆕", title: /clear, desc: "*다른 일*로 넘어갈 때 새 대화", ex: "묵은 맥락 제거", color: violet }
+      - { icon: "🗜️", title: /compact, desc: "*요약*하며 남길 것을 지시", ex: "예: 코드 예시 중심", color: emerald }
+      - { icon: "📘", title: 스킬로 이동, desc: "긴 절차를 *필요할 때만*", ex: "지침은 200줄 이하", color: cyan }
+      - { icon: "🎯", title: 구체적 요청, desc: "*범위*를 좁혀 탐색 줄이기", ex: "파일·함수 지정", color: amber }
+      - { icon: "🧰", title: 서브에이전트, desc: "*긴 출력*은 따로 처리", ex: "7부", color: pink }
+      - { icon: "🪝", title: 훅, desc: "*출력을 줄여서* 넘기기", ex: "오류 줄만 전달", color: violet }
+    note: "기법마다 *효과 크기가 다릅니다*. 큰 것부터 하고, 직접 재어 확인하세요"
+
+  - file: p06-4-comic-limits.png
+    kicker: 06-4 · 모델·한도·비용 관리
+    layout: comic
+    columns: 2
+    title: "*한도*를 알고 계획합니다 — 4컷"
+    subtitle: 한도와 비용을 관리하는 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: ⏳ 📊
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*한도*에 걸려서 멈췄어요.'}
+      caption: 한도 도달
+    - color: amber
+      scene: 🧾 🔍
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*/usage*로 어디에 썼는지 봐요.'}
+      caption: 사용량 확인
+    - color: cyan
+      scene: 🏷️ ⚖️
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*가벼운 일*은 가벼운 모델로 해요.'}
+      caption: 모델 선택
+    - color: emerald
+      scene: 🛑 💵
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '자동 실행엔 *예산 상한*을 걸어 둘게요.'}
+      caption: 상한 설정
+    note: "구독은 *사용 한도*, API는 *금액*으로 관리합니다. 확인 화면이 서로 다릅니다"
+
+  - file: p06-4-cards-tools.png
+    kicker: 06-4 · 확인하는 곳
+    layout: cards
+    columns: 3
+    title: "사용량을 *보는 곳*"
+    subtitle: Claude Code 공식 문서 기준 (2026-12-13). 화면 모양은 이 책이 확인하지 못함
+    cards:
+      - { icon: "📊", title: /usage, desc: "*세션 사용량*과 비용 추정", ex: "/cost는 같은 화면", color: violet }
+      - { icon: "🧮", title: /context, desc: "*무엇이 공간을 쓰나* 분류", ex: "최적화 제안", color: emerald }
+      - { icon: "🏷️", title: /model, desc: "*모델*을 바꿈", ex: "새 세션 기본값 저장", color: cyan }
+      - { icon: "🎚️", title: /effort, desc: "*생각 분량* 조절", ex: "낮을수록 가벼움", color: amber }
+      - { icon: "🛑", title: --max-budget-usd, desc: "*금액 상한*(비대화형)", ex: "이 책의 측정에 사용", color: pink }
+      - { icon: "📈", title: 상태 표시줄, desc: "*컨텍스트 사용*을 계속 표시", ex: "설정 필요", color: violet }
+    note: "구독 사용자의 *비용 수치는 청구와 무관*할 수 있습니다(공식 문서)"
+
+  - file: p06-5-comic-measure.png
+    kicker: 06-5 · 직접 측정
+    layout: comic
+    columns: 2
+    title: "*같은 일*을 방식만 바꿔 비교 — 4컷"
+    subtitle: 직접 재어 보는 도윤과 AI 도우미 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 🧪 📏
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*조건 하나만* 바꿔서 재요.'}
+      caption: 한 번에 하나
+    - color: amber
+      scene: 🔁 3️⃣
+      bubbles:
+      - {who: 🤖, side: right, text: '*세 번씩* 돌려서 흔들림을 봐요.'}
+      caption: 반복
+    - color: cyan
+      scene: 📊 🧾
+      bubbles:
+      - {who: 🤖, side: right, text: '*기준과의 차이*로 비교해요.'}
+      caption: 차이로 비교
+    - color: emerald
+      scene: 🧠 ✅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*내 환경*에서 다시 재 볼게요.'}
+      caption: 내 환경에서
+    note: "측정값은 *이 책의 환경*에서 나온 것입니다. 내 환경에서는 *기준값이 다릅니다*"
+
+  - file: p06-5-chart-diff.png
+    kicker: 06-5 · 직접 측정 결과
+    layout: chart
+    kind: hbar
+    height: 520
+    unit: ""
+    title: "기준보다 *입력 토큰이 얼마나 늘었나*"
+    subtitle: 'code/06_measure.py 실행 결과 (조건별 3회, *이 책의 환경*, 한 번의 요청 기준)'
+    categories: [도구 검색 끄기(모든 도구 미리 로딩), CLAUDE.md 400줄, 긴 답변을 받은 뒤(중앙값), "MCP 30개: 도구 검색 끈 경우(추가분)", CLAUDE.md 100줄, 스킬 20개, CLAUDE.md 10줄, MCP 30개(기본 지연 로딩)]
+    series:
+      - { name: 추가 토큰, data: [24884, 24525, 11252, 7098, 6227, 1820, 465, 458], color: violet }
+    note: "*지침 파일 길이*와 *도구 검색 끄기*가 가장 컸고, MCP 30개(기본)·스킬 20개는 작았습니다. 절대값은 *내 환경에서 다릅니다*"
