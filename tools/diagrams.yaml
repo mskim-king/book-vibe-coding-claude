@@ -537,3 +537,292 @@ diagrams:
       - { icon: "📬", title: Pull request, desc: "고친 내용을 *검토해 달라*고 제안", ex: "base ← compare", color: cyan }
       - { icon: "🔀", title: Merge, desc: "검토된 변경을 *대상 브랜치에 합침*", ex: "충돌이 있으면 먼저 해결", color: amber }
     note: "Pull request는 *서로 다른 두 브랜치* 사이에서만 열 수 있습니다"
+
+  # ───────────── 03부 ─────────────
+  - file: ch03-comic-intro.png
+    kicker: 03부 · 프로젝트 세팅과 하네스
+    layout: comic
+    columns: 2
+    title: "*처음 세팅*이 나중의 고생을 줄입니다 — 4컷"
+    subtitle: 프로젝트를 세팅하는 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 📁 🌱
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '새 프로젝트를 *어디서부터* 챙겨야 하죠?'}
+      caption: 시작
+    - color: amber
+      scene: 📝 🗂️
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*지침 파일*과 *설정 파일*부터 만들어요.'}
+      caption: 지침과 설정
+    - color: cyan
+      scene: 🔒 🚦
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*비밀 파일*은 막고, 허용할 일만 열어 둬요.'}
+      caption: 권한
+    - color: emerald
+      scene: 🧩 ✅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*한 번* 세팅하면 계속 쓰겠네요.'}
+      caption: 재사용
+    note: "3부는 *세팅 → 설정 파일 → 지침 → 권한 → 전체 구조*의 순서로 갑니다"
+
+  - file: p03-1-comic-first.png
+    kicker: 03-1 · 프로젝트 첫 세팅
+    layout: comic
+    columns: 2
+    title: "처음 *5분*이면 됩니다 — 4컷"
+    subtitle: 새 폴더를 세팅하는 도윤과 AI 도우미 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 📁 ✨
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '새 폴더를 만들었어요. 바로 시작할까요?'}
+      caption: 새 폴더
+    - color: amber
+      scene: 💾 🙈
+      bubbles:
+      - {who: 🤖, side: right, text: '먼저 *Git*과 *.gitignore*로 안전하게 해 둬요.'}
+      caption: Git과 무시 목록
+    - color: cyan
+      scene: 📝 🔧
+      bubbles:
+      - {who: 🤖, side: right, text: '*CLAUDE.md*와 *설정 파일*을 만들어요.'}
+      caption: 지침과 설정
+    - color: emerald
+      scene: 🔍 ✅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*점검*해 보니 다 통과했어요!'}
+      caption: 점검
+    note: "순서는 *Git → 무시 목록 → 지침 → 설정 → 점검*입니다"
+
+  - file: p03-1-cards-checklist.png
+    kicker: 03-1 · 첫 세팅 체크리스트
+    layout: cards
+    columns: 3
+    title: "처음 5분 *여섯 가지 점검*"
+    subtitle: 이 책의 점검 스크립트(code/03_project_check.py)가 확인하는 항목입니다
+    cards:
+      - { icon: "💾", title: Git 저장소, desc: "되돌릴 *안전망*이 있는가", ex: "git init", color: violet }
+      - { icon: "📝", title: 지침 파일, desc: "*CLAUDE.md*가 있고 짧은가", ex: "200줄 이하 권장", color: emerald }
+      - { icon: "🧾", title: 설정 파일, desc: "*올바른 JSON*인가", ex: "주석·끝 쉼표 불가", color: cyan }
+      - { icon: "🙈", title: ".env 무시", desc: "비밀 파일이 *Git에 안 올라가*는가", ex: ".gitignore", color: pink }
+      - { icon: "🔒", title: 로컬 설정 무시, desc: "*개인 설정*이 공유되지 않는가", ex: settings.local.json, color: amber }
+      - { icon: "🚫", title: 읽기 차단, desc: "클로드가 *.env를 못 읽게*", ex: "deny 규칙", color: violet }
+    note: "여섯 개 모두 *한 번 해 두면* 다음 프로젝트에도 복사해 쓸 수 있습니다"
+
+  - file: p03-2-comic-files.png
+    kicker: 03-2 · 설정 파일의 구조
+    layout: comic
+    columns: 2
+    title: "설정은 *여러 층*에 있습니다 — 4컷"
+    subtitle: 설정이 왜 안 먹는지 찾는 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: ❓ ⚙️
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '분명히 바꿨는데 *적용이 안 돼요*.'}
+      caption: 안 먹는 설정
+    - color: amber
+      scene: 🧅 📚
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '설정은 *사용자·프로젝트·로컬* 층이 있어요.'}
+      caption: 여러 층
+    - color: cyan
+      scene: 🔍 📋
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*/status*로 어떤 파일이 읽혔는지 봐요.'}
+      caption: 확인
+    - color: emerald
+      scene: 🛠️ ✅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*위쪽 층*이 이기고 있었네요!'}
+      caption: 원인 발견
+    note: "*안 먹을 때*는 /status와 claude doctor로 *읽힌 파일*을 확인합니다"
+
+  - file: p03-2-cards-scopes.png
+    kicker: 03-2 · 설정 범위
+    layout: cards
+    columns: 2
+    title: "설정 파일 *네 가지 자리*"
+    subtitle: Claude Code 공식 설정 문서 기준 (2026-12-13 확인)
+    cards:
+      - { icon: "👤", title: 사용자, desc: "*모든 프로젝트*에 내 개인 설정", ex: "~/.claude/settings.json", color: violet }
+      - { icon: "👥", title: 프로젝트(공유), desc: "*팀과 함께* 쓰는 설정(커밋)", ex: ".claude/settings.json", color: emerald }
+      - { icon: "🔒", title: 프로젝트(로컬), desc: "*나만* 쓰는 설정(공유 안 함)", ex: ".claude/settings.local.json", color: cyan }
+      - { icon: "🏢", title: 관리(조직), desc: "*조직이 정한* 설정", ex: "managed-settings.json", color: amber }
+    note: "충돌하면 *관리 → 명령줄 → 로컬 → 공유 → 사용자* 순서로 앞쪽이 이깁니다"
+
+  - file: p03-3-comic-claude-md.png
+    kicker: 03-3 · 지침 파일
+    layout: comic
+    columns: 2
+    title: "*한 번 적어 두면* 매번 알아듣습니다 — 4컷"
+    subtitle: 지침 파일을 쓰는 도윤과 AI 도우미 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 🔁 😮‍💨
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*같은 설명*을 매번 반복해요.'}
+      caption: 반복
+    - color: amber
+      scene: 📝 📌
+      bubbles:
+      - {who: 🤖, side: right, text: '*CLAUDE.md*에 적어 두면 *매 세션* 읽어요.'}
+      caption: 지침 파일
+    - color: cyan
+      scene: ✂️ 📏
+      bubbles:
+      - {who: 🤖, side: right, text: '*짧고 구체적*으로 쓰는 게 좋아요.'}
+      caption: 짧게
+    - color: emerald
+      scene: 🪝 🔐
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '꼭 지켜야 하는 건 *훅과 권한*에 맡겨요.'}
+      caption: 강제는 다른 곳
+    note: "지침은 *참고 사항*이지 강제가 아닙니다. 꼭 지킬 일은 *권한·훅*으로 막습니다"
+
+  - file: p03-3-cards-write.png
+    kicker: 03-3 · 지침 쓰는 법
+    layout: cards
+    columns: 3
+    title: "지침 파일, *이렇게* 씁니다"
+    subtitle: 공식 메모리 문서의 조언을 바탕으로 정리했습니다 (2026-12-13)
+    cards:
+      - { icon: "📏", title: 짧게, desc: "파일당 *200줄 이하*를 목표로", ex: "공식 문서의 권장", color: violet }
+      - { icon: "🎯", title: 구체적으로, desc: "*확인 가능한* 문장으로", ex: "2칸 들여쓰기 사용", color: emerald }
+      - { icon: "🗂️", title: 구조 있게, desc: "*제목과 목록*으로 묶기", ex: "읽기 쉬운 형식", color: cyan }
+      - { icon: "🧩", title: 나누기, desc: "*규칙 폴더·가져오기*로 분리", ex: ".claude/rules/", color: amber }
+      - { icon: "🔁", title: 모순 없이, desc: "*충돌하는 지침*은 하나로", ex: "임의로 하나가 선택될 수 있음", color: pink }
+      - { icon: "🔐", title: 비밀은 금지, desc: "*키·토큰을 적지 않기*", ex: "이 책의 권장", color: violet }
+    note: "*적을 것*: 매번 필요한 사실. *뺄 것*: 한 영역에만 필요한 긴 절차(스킬로)"
+
+  - file: p03-4-comic-permissions.png
+    kicker: 03-4 · 권한과 승인 모드
+    layout: comic
+    columns: 2
+    title: "*허용·확인·거부*로 나눕니다 — 4컷"
+    subtitle: 권한 규칙을 정하는 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 🙋 🔁
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*같은 승인*을 계속 눌러요.'}
+      caption: 반복 승인
+    - color: amber
+      scene: ✅ 📋
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*안전한 명령*은 allow에 넣어 두세요.'}
+      caption: allow
+    - color: cyan
+      scene: 🚫 🔑
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*비밀 파일*은 deny로 막아요.'}
+      caption: deny
+    - color: emerald
+      scene: 🛡️ 🔍
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*/permissions*로 규칙을 확인하면 되네요.'}
+      caption: 확인
+    note: "평가 순서는 *거부 → 확인 → 허용*이고, 거부가 가장 먼저 적용됩니다"
+
+  - file: p03-4-cards-rules.png
+    kicker: 03-4 · 권한 규칙
+    layout: cards
+    columns: 3
+    title: "권한 규칙 *세 종류*"
+    subtitle: Claude Code 공식 권한 문서 기준 (2026-12-13 확인)
+    cards:
+      - { icon: "✅", title: allow, desc: "*묻지 않고* 실행", ex: "Bash(npm run test *)", color: emerald }
+      - { icon: "❓", title: ask, desc: "*실행 전에 물어봄*", ex: "중요한 작업", color: amber }
+      - { icon: "🚫", title: deny, desc: "*무조건 막음*", ex: "Read(./.env)", color: pink }
+    note: "*deny가 allow보다 먼저* 평가됩니다. 비밀 파일은 deny 규칙으로 막습니다"
+
+  - file: p03-5-comic-harness.png
+    kicker: 03-5 · 하네스 한눈에
+    layout: comic
+    columns: 2
+    title: "*다섯 부품*이 맞물립니다 — 4컷"
+    subtitle: 전체 구조를 그려 보는 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 🧩 ❓
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '지침, 스킬, MCP, 훅, 권한… *뭐가 뭔지* 헷갈려요.'}
+      caption: 헷갈림
+    - color: amber
+      scene: 📝 🧠
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*지침과 스킬*은 *무엇을 알려 줄지*를 정해요.'}
+      caption: 알려 주기
+    - color: cyan
+      scene: 🔌 🪝
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*MCP*는 도구를 잇고, *훅*은 정해진 때 실행해요.'}
+      caption: 잇고 실행
+    - color: emerald
+      scene: 🔒 ✅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*권한*이 맨 끝에서 지켜 주는 거군요.'}
+      caption: 지키기
+    note: "*알려 주기(지침·스킬) → 잇기(MCP) → 자동 실행(훅) → 지키기(권한)*"
+
+  - file: p03-5-cards-parts.png
+    kicker: 03-5 · 하네스의 부품
+    layout: cards
+    columns: 3
+    title: "하네스 *다섯 부품*의 역할"
+    subtitle: 각 부품은 이 책의 뒷부분에서 자세히 다룹니다
+    cards:
+      - { icon: "📝", title: 지침(CLAUDE.md), desc: "*매번 알아야 할 사실*", ex: "03-3", color: violet }
+      - { icon: "🧠", title: 스킬, desc: "*필요할 때* 불러 쓰는 절차", ex: "5부", color: emerald }
+      - { icon: "🔌", title: MCP, desc: "*외부 도구와 자료*를 연결", ex: "4부", color: cyan }
+      - { icon: "🪝", title: 훅, desc: "*정해진 시점*에 자동 실행", ex: "7부", color: amber }
+      - { icon: "🔒", title: 권한, desc: "*허용·거부*를 코드로 강제", ex: "03-4", color: pink }
+      - { icon: "🧾", title: 설정 파일, desc: "*위 부품들의 자리*를 정함", ex: "03-2", color: violet }
+    note: "*강제*가 필요하면 지침이 아니라 *권한이나 훅*에 맡깁니다"
+
+  - file: p03-6-comic-etc.png
+    kicker: 03-6 · 기타 설정 모음
+    layout: comic
+    columns: 2
+    title: "*자주 만지는 설정*만 알아 둡니다 — 4컷"
+    subtitle: 기타 설정을 살펴보는 도윤과 AI 도우미 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 🤖 🔀
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*모델*은 어떻게 바꾸죠?'}
+      caption: 모델
+    - color: amber
+      scene: ⌨️ 🏷️
+      bubbles:
+      - {who: 🤖, side: right, text: '*/model*이나 *--model*로 정해요.'}
+      caption: 정하는 법
+    - color: cyan
+      scene: 🔄 🩺
+      bubbles:
+      - {who: 🤖, side: right, text: '*claude doctor*로 상태를 점검해요.'}
+      caption: 점검
+    - color: emerald
+      scene: 📖 ✅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*모르는 건* 공식 문서에서 확인할게요.'}
+      caption: 확인
+    note: "설정 이름은 *바뀔 수 있으니* 공식 문서와 /config로 확인합니다"
+
+  - file: p03-6-cards-flags.png
+    kicker: 03-6 · 자주 쓰는 실행 옵션
+    layout: cards
+    columns: 3
+    title: "실행할 때 쓰는 *옵션 여섯 개*"
+    subtitle: 이 책이 claude --help로 직접 확인한 옵션입니다 (2026-12-13)
+    cards:
+      - { icon: "🏷️", title: "--model", desc: "이번 세션의 *모델* 지정", ex: "별칭 또는 전체 이름", color: violet }
+      - { icon: "🎚️", title: "--effort", desc: "이번 세션의 *노력 수준*", ex: "수준 값은 도움말 참고", color: emerald }
+      - { icon: "🚦", title: "--permission-mode", desc: "시작 *승인 모드*", ex: "01-4 참고", color: cyan }
+      - { icon: "📂", title: "--add-dir", desc: "*접근할 폴더* 추가", ex: "여러 개 가능", color: amber }
+      - { icon: "↩️", title: "-c / -r", desc: "이전 *대화 이어 하기*", ex: "continue · resume", color: pink }
+      - { icon: "🧾", title: "--settings", desc: "*한 번만* 쓸 설정 지정", ex: "파일 또는 JSON", color: violet }
+    note: "옵션은 *버전마다 달라질 수 있으니* claude --help로 확인하세요"
