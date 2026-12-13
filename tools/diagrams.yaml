@@ -1,0 +1,156 @@
+# 「말로 만드는 프로그램: 클로드 바이브코딩 시작 가이드」 설명 이미지 정의 — 수정 후 python tools/build_diagrams.py
+# 그림 규칙: _관리/이미지_수식_표준안.md 맨 앞 '이 책의 그림 규칙'
+theme:
+  book: "말로 만드는 프로그램: 클로드 바이브코딩 시작 가이드"
+  primary: violet
+  secondary: amber
+  style: fun
+
+diagrams:
+
+  # ───────────── 책 소개 ─────────────
+  - file: intro-comic.png
+    kicker: 이 책 미리 보기
+    layout: comic
+    columns: 2
+    title: 코드를 몰라도 *말로 만든다* — 4컷
+    subtitle: 도윤과 AI 도우미, 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 😵 ⌨️
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '코딩은 *하나도 모르는데* 프로그램을 만들 수 있을까요?'}
+      caption: 막막한 시작
+    - color: amber
+      scene: 💬 🤖
+      bubbles:
+      - {who: 🤖, side: right, text: '*하고 싶은 일을 말로* 해 주세요. 제가 만들어 볼게요.'}
+      caption: 말로 만들기
+    - color: cyan
+      scene: 🧩 🪙
+      bubbles:
+      - {who: 👩‍💼, side: left, text: '연결하고, 절약하고, *알아서 돌게* 하는 법도 있어요.'}
+      caption: 자동화와 효율
+    - color: emerald
+      scene: 📈 ✅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*0에서 100까지* 한 권으로, 막히면 다시 찾아오면 되겠네요.'}
+      caption: 초급에서 고급까지
+    note: "이 책의 예제는 *가상 자료*이고, 실행 결과는 *직접 실행한 것*만 싣습니다"
+
+  # ───────────── 00부 ─────────────
+  - file: ch00-comic-intro.png
+    kicker: 00부 · 이 책 활용법
+    layout: comic
+    columns: 2
+    title: 나는 *어디부터* 읽을까 — 4컷
+    subtitle: 책을 펼친 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 📚 ❓
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '목차가 *엄청 길어요*. 다 읽어야 하나요?'}
+      caption: 긴 목차
+    - color: amber
+      scene: 🧭 🗺️
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '아니요. *나에게 맞는 길*만 따라가면 돼요.'}
+      caption: 나만의 길
+    - color: cyan
+      scene: 🟢 🟡 🔴
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '제목 앞의 *색깔*이 난이도예요.'}
+      caption: 난이도 표시
+    - color: emerald
+      scene: 🔁 🔎
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '막히면 *부록*에서 다시 찾으면 되겠네요.'}
+      caption: 다시 찾아오기
+    note: "이 부는 *읽는 법*만 알려 드립니다. 본문은 1부부터 시작합니다"
+
+  - file: p00-1-comic-promise.png
+    kicker: 00-1 · 이 책의 약속과 읽는 법
+    layout: comic
+    columns: 2
+    title: 이 책은 *이렇게 약속*합니다 — 4컷
+    subtitle: 책의 약속을 확인하는 도윤과 AI 도우미 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 📄 🔍
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '도구 설명이 *요즘 것*이 맞나요?'}
+      caption: 믿어도 될까
+    - color: amber
+      scene: 📅 ✅
+      bubbles:
+      - {who: 🤖, side: right, text: '공식 문서로 확인하고 *확인 날짜*를 적어요.'}
+      caption: 날짜를 남김
+    - color: cyan
+      scene: 🧪 📊
+      bubbles:
+      - {who: 🤖, side: right, text: '결과와 숫자는 *직접 실행한 것*만 실어요.'}
+      caption: 실행한 것만
+    - color: emerald
+      scene: 🙋 🛑
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '중요한 일은 *제가 확인*하고 승인할게요.'}
+      caption: 사람이 확인
+    note: "확인하지 못한 내용은 *쓰지 않거나* '확인하지 못함'이라고 적습니다"
+
+  - file: p00-1-cards-corners.png
+    kicker: 00-1 · 난이도와 세 코너
+    layout: cards
+    columns: 3
+    title: 난이도 *세 가지*, 코너 *세 가지*
+    subtitle: 제목 앞의 색깔과, 장마다 나오는 코너를 한눈에 봅니다
+    cards:
+      - { icon: "🟢", title: 초급, desc: "처음이어도 *따라 하면* 됩니다\n설명이 가장 자세함", ex: "1부 · 2부 앞쪽", color: emerald }
+      - { icon: "🟡", title: 중급, desc: "기본을 알고 있다면\n*설정과 자동화*로 넓힘", ex: "3~6부", color: amber }
+      - { icon: "🔴", title: 고급, desc: "만들고 운영하는 사람\n*설계·측정·안전*", ex: "7~9부", color: pink }
+      - { icon: "👣", title: 따라 하기, desc: "순서대로 *그대로 따라* 해 봅니다\n결과를 직접 확인", ex: "모든 장", color: cyan }
+      - { icon: "🆘", title: 막힐 때, desc: "자주 막히는 곳과\n*바로 해 볼 해결*", ex: "모든 장", color: violet }
+      - { icon: "➡️", title: 다음 단계로, desc: "다음에 읽을 곳과\n*한 단계 더* 나아가기", ex: "모든 장", color: indigo }
+    note: "색깔은 *읽는 사람의 수준*이 아니라 *내용의 난이도*입니다. 🔴도 천천히 따라 하면 됩니다"
+
+  - file: p00-2-comic-readers.png
+    kicker: 00-2 · 독자별 활용법
+    layout: comic
+    columns: 2
+    title: "*다섯 가지 길* 중에 고르기 — 4컷"
+    subtitle: 길을 고르는 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 🌱 🛤️
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '저는 *처음*인데, 어느 길이에요?'}
+      caption: 처음이라면
+    - color: amber
+      scene: 💼 ⚙️
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*반복 업무*를 줄이고 싶다면 이 길이에요.'}
+      caption: 업무 자동화
+    - color: cyan
+      scene: 🧰 🔧
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '이미 쓰고 있다면 *설정부터* 정리해 봐요.'}
+      caption: 써 본 사람
+    - color: emerald
+      scene: 🔁 📌
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '나중엔 *부록만* 찾아와도 되겠어요.'}
+      caption: 다시 찾아오기
+    note: "길은 *바꿔도* 됩니다. 읽다가 막히면 *앞 부*로 돌아가세요"
+
+  - file: p00-2-cards-readers.png
+    kicker: 00-2 · 독자별 활용법
+    layout: cards
+    columns: 3
+    title: 독자 *다섯 유형*과 첫 길
+    subtitle: 자세한 순서와 첫 행동은 아래 카드에 있습니다
+    cards:
+      - { icon: "🌱", title: 완전 처음, desc: "코딩도 클로드도 처음\n*1부부터* 차근차근", ex: "01 → 02 → 10", color: emerald }
+      - { icon: "💼", title: 업무 자동화, desc: "반복 업무 하나를\n*줄이고* 싶음", ex: "01 → 02 → 04 → 05", color: amber }
+      - { icon: "🧰", title: 써 본 사람, desc: "설정·비용·자동화를\n*체계화*", ex: "03 → 04 → 05 → 06", color: cyan }
+      - { icon: "🚀", title: 매일 쓰는 사람, desc: "스킬·훅·에이전트·팀\n*운영*까지", ex: "03-5 → 05 → 07 → 08", color: pink }
+      - { icon: "🔁", title: 다시 찾는 사람, desc: "필요한 것만\n*바로 찾기*", ex: "부록 A~J · 11부", color: violet }
+    note: "한 유형에 *딱 맞지 않아도* 괜찮습니다. 가까운 길을 고르고 필요할 때 *섞어* 읽으세요"

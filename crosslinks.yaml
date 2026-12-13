@@ -1,0 +1,6 @@
+# 시리즈 교차 링크 — 이 파일을 고치고 python generate.py 실행
+# 이 책에는 아직 교차 링크가 없습니다. 다른 책으로 가는 링크가 필요하면 아래 형식으로 추가합니다.
+#   pages:
+#     03-1-first-setup:
+#       - to: [{ book: ai, id: 496195, chapter: '05', why: 이유 }]
+pages: {}
