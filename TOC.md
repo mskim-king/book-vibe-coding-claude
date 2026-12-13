@@ -8,3 +8,8 @@
   - [01-2. 🟢 준비하기: 계정·설치·첫 설정](pages/01-2-prepare.md)
   - [01-3. 🟢 첫 프로그램을 말로 만들기](pages/01-3-first.md)
   - [01-4. 🟢 화면 읽는 법: 클로드가 하는 일, 내가 확인할 것, 승인](pages/01-4-screen.md)
+- [02. 기본기](pages/02-basics.md)
+  - [02-1. 🟢 좋은 요청 쓰기: 목표·조건·예시](pages/02-1-request.md)
+  - [02-2. 🟢 결과 확인과 수정 반복](pages/02-2-iterate.md)
+  - [02-3. 🟡 파일·폴더·Git 기초: 되돌리는 안전망](pages/02-3-git.md)
+  - [02-4. 🟡 GitHub에 올리고 협업하기](pages/02-4-github.md)
