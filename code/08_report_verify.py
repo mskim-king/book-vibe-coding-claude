@@ -35,8 +35,8 @@ def verify(report: str, folder: Path = weekly.DEFAULT_DIR):
 
 def main(argv):
     if len(argv) < 2:
-        print("사용법: python code/08_report_verify.py 보고서.md")
-        return 2
+        print("사용법: python code/08_report_verify.py 보고서.md  (인자 없이 실행하면 안내만 출력)")
+        return 0
     missing = verify(Path(argv[1]).read_text(encoding="utf-8"))
     for m in missing:
         print("❌", m)

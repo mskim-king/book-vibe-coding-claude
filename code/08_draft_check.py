@@ -52,8 +52,8 @@ def check(text: str):
 def main(argv):
     paths = [Path(a) for a in argv[1:]]
     if not paths:
-        print("사용법: python code/08_draft_check.py 초안.md [...]")
-        return 2
+        print("사용법: python code/08_draft_check.py 초안.md [...]  (인자 없이 실행하면 안내만 출력)")
+        return 0
     bad = 0
     for p in paths:
         errors, warns = check(p.read_text(encoding="utf-8"))

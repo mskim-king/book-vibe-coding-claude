@@ -71,6 +71,9 @@ def cmd_prepare(draft: Path) -> int:
 
 
 def main(argv):
+    if not argv:
+        print("사용법: python code/08_approve_publish.py {check|approve|prepare} 초안.md [--by 이름]  (시험은 08_flow_test.py)")
+        return 0
     ap = argparse.ArgumentParser()
     ap.add_argument("command", choices=["check", "approve", "prepare"])
     ap.add_argument("draft", type=Path)
