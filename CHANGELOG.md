@@ -9,3 +9,4 @@
 - 2026-12-13 — 01부 시작하기(01-1~01-4, 부 페이지, 그림 8개·실행 화면 1개·예시 코드 code/sample_first, 01_sample_shot.js) 작성, 클로드 코드 설치·승인·권한 모드를 공식 문서로 확인 (01부)
 - 2026-12-13 — 02부 기본기(02-1 좋은 요청 쓰기, 02-2 수정 반복, 02-3 Git 기초, 02-4 GitHub 협업, 부 페이지, 그림 9개, 예제 code/02_git_demo.py) 작성, 모범 사례·체크포인트·GitHub 문서 확인 (02부)
 - 2026-12-13 — 03부 프로젝트 세팅과 하네스(03-1~03-6, 부 페이지, 그림 13개, 예제 code/03_project_check.py) 작성, 설정·메모리·권한·훅·모델 설정 문서와 claude --help 확인 (03부)
+- 2026-12-13 — 04부 MCP로 반복 작업 줄이기(04-1~04-5, 부 페이지, 그림 11개, 예제 code/mcp_demo·04_mcp_client_test.py) 작성, MCP 공식 문서·Claude Code MCP 문서 확인, claude mcp add/list/get/remove 와 claude -p 실행 결과 수록 (04부)
