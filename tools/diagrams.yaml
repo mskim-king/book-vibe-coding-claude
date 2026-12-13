@@ -2479,3 +2479,324 @@ diagrams:
       - { icon: "🧩", title: 스킬·플러그인, desc: "*공식 스킬 문서*", ex: "명령과 통합", color: violet }
       - { icon: "🔌", title: MCP, desc: "*claude mcp --help*", ex: "HTTP 권장", color: emerald }
     note: "*돈이 걸린 정보*는 항상 원본에서 다시 확인하세요"
+
+  # ===== 부록 =====
+  - file: ch90-comic-intro.png
+    kicker: "부록"
+    layout: comic
+    columns: 2
+    title: "*필요할 때 찾아보는* 부록 — 4컷"
+    subtitle: "도윤과 서연 선배 (가상의 장면)"
+    panels:
+    - color: violet
+      scene: 📚 ❓
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*명령이 기억* 안 나요.'}
+      caption: 찾기
+    - color: amber
+      scene: 📋 ✅
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*치트시트*를 열어 봐요.'}
+      caption: 요약
+    - color: cyan
+      scene: 🆘 🔍
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '막히면 *막힘 사전*이에요.'}
+      caption: 사전
+    - color: emerald
+      scene: 🔄 😊
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*자주 와서* 쓸게요!'}
+      caption: 습관
+    note: "*본문에서 확인한 것만* 다시 모았습니다"
+
+  - file: p90-1-comic-cheat.png
+    kicker: "A · 치트시트"
+    layout: comic
+    columns: 2
+    title: "*명령 · 단축키 · 요청 틀* — 4컷"
+    subtitle: "한눈에 보기 (가상의 장면)"
+    panels:
+    - color: violet
+      scene: ⌨️ ❓
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '`/clear`가 뭐였죠?'}
+      caption: 명령
+    - color: amber
+      scene: 📋 ⚡
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '표에서 *찾으면 끝*이에요.'}
+      caption: 찾기
+    - color: cyan
+      scene: ⏹️ ↩️
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*Esc → 되돌리기 → 새로*.'}
+      caption: 순서
+    - color: emerald
+      scene: 📝 ✅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '요청은 *목표·조건·확인*!'}
+      caption: 틀
+    note: "*헷갈리면 Esc 먼저*, 그다음 되돌리기"
+
+  - file: p90-2-comic-prompts.png
+    kicker: "B · 요청 레시피"
+    layout: comic
+    columns: 2
+    title: "*복사해서 고쳐 쓰는* 요청 — 4컷"
+    subtitle: "목적별 틀 (가상의 장면)"
+    panels:
+    - color: violet
+      scene: 🗣️ ❓
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '뭐라고 *말해야* 할지 몰라요.'}
+      caption: 막막
+    - color: amber
+      scene: 📄 ✂️
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*틀을 복사*해서 빈칸만 채워요.'}
+      caption: 복사
+    - color: cyan
+      scene: 🧪 📄
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*확인 명령*을 꼭 넣어요.'}
+      caption: 확인
+    - color: emerald
+      scene: 🚧 ✅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*건드리면 안 되는 것*도요!'}
+      caption: 경계
+    note: "*대상 + 기대 + 확인 방법*이 뼈대입니다"
+
+  - file: p90-3-comic-dict.png
+    kicker: "C · 막힘 사전"
+    layout: comic
+    columns: 2
+    title: "*오류 문구로 바로 찾기* — 4컷"
+    subtitle: "증상에서 해결로 (가상의 장면)"
+    panels:
+    - color: violet
+      scene: 🛑 😖
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '오류가 났는데 *뭔지 몰라요*.'}
+      caption: 막힘
+    - color: amber
+      scene: 📖 🔎
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*문구를 그대로* 검색해요.'}
+      caption: 검색
+    - color: cyan
+      scene: 🛠️ 1️⃣
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '해결은 *하나씩만* 해요.'}
+      caption: 하나씩
+    - color: emerald
+      scene: ✅ 😊
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*풀렸어요!* 번호 본문도 읽을게요.'}
+      caption: 해결
+    note: "*안 풀리면 claude doctor*부터 다시 봅니다"
+
+  - file: p90-4-comic-checklists.png
+    kicker: "D · 체크리스트"
+    layout: comic
+    columns: 2
+    title: "*시작하기 전에 훑어요* — 4컷"
+    subtitle: "다섯 가지 목록 (가상의 장면)"
+    panels:
+    - color: violet
+      scene: 🚀 📋
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '바로 *시작*할래요!'}
+      caption: 성급
+    - color: amber
+      scene: ☑️ 🔎
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*체크리스트*부터 봐요.'}
+      caption: 점검
+    - color: cyan
+      scene: 🔒 💵
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*보안·비용*도 확인해요.'}
+      caption: 핵심
+    - color: emerald
+      scene: 🙋 ✅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*사람이 승인*하고 시작!'}
+      caption: 승인
+    note: "*확인할 방법이 없으면* 맡기지 않습니다"
+
+  - file: p90-5-comic-skills.png
+    kicker: "E · 스킬 레시피"
+    layout: comic
+    columns: 2
+    title: "*틀을 가져다* 스킬 만들기 — 4컷"
+    subtitle: "회의록 스킬 (가상의 장면)"
+    panels:
+    - color: violet
+      scene: 📝 ❓
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '스킬을 *처음부터* 쓰나요?'}
+      caption: 막막
+    - color: amber
+      scene: 🧩 📋
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*기본 틀*에서 시작해요.'}
+      caption: 틀
+    - color: cyan
+      scene: 🎯 🕒
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*언제 쓰는지*를 적어요.'}
+      caption: 설명
+    - color: emerald
+      scene: 🧪 ✅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*세 번 시험*해 볼게요.'}
+      caption: 시험
+    note: "*description에 무엇과 언제*를 함께 씁니다"
+
+  - file: p90-6-comic-agents.png
+    kicker: "F · 에이전트 샘플"
+    layout: comic
+    columns: 2
+    title: "*카드를 채우고* 맡기기 — 4컷"
+    subtitle: "설계 카드 (가상의 장면)"
+    panels:
+    - color: violet
+      scene: 🤖 ❓
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '에이전트에게 *뭘 적죠*?'}
+      caption: 막막
+    - color: amber
+      scene: 🗂️ ✍️
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*목표·금지·승인*을 채워요.'}
+      caption: 카드
+    - color: cyan
+      scene: 🛑 💵
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*멈춤 규칙과 예산*도요.'}
+      caption: 한계
+    - color: emerald
+      scene: 🙋 ✅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*성공 확인*이 있어야 맡겨요.'}
+      caption: 확인
+    note: "*멈춤·승인·성공 확인*이 비면 맡기지 않습니다"
+
+  - file: p90-7-comic-glossary.png
+    kicker: "G · 용어집"
+    layout: comic
+    columns: 2
+    title: "*낯선 말을* 풀어 읽기 — 4컷"
+    subtitle: "용어 찾기 (가상의 장면)"
+    panels:
+    - color: violet
+      scene: 🔤 ❓
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*하네스*가 뭐예요?'}
+      caption: 낯선 말
+    - color: amber
+      scene: 📖 🔎
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*이 책의 용어*예요. 표에서 봐요.'}
+      caption: 찾기
+    - color: cyan
+      scene: 🧩 🔌
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*지침·스킬·MCP·훅*을 나눠요.'}
+      caption: 구분
+    - color: emerald
+      scene: 😊 ✅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '이제 *헷갈리지 않아요*!'}
+      caption: 이해
+    note: "*공식 용어와 이 책의 용어*를 구분해 읽으세요"
+
+  - file: p90-8-comic-tokens.png
+    kicker: "H · 토큰 계산표"
+    layout: comic
+    columns: 2
+    title: "*재 본 숫자*로 줄이기 — 4컷"
+    subtitle: "측정값 (가상의 장면)"
+    panels:
+    - color: violet
+      scene: 🪙 😮
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*토큰*이 이렇게 많아요?'}
+      caption: 놀람
+    - color: amber
+      scene: 📏 📊
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*지침 길이*가 제일 컸어요.'}
+      caption: 측정
+    - color: cyan
+      scene: 🧮 💵
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*토큰 × 가격*으로 계산해요.'}
+      caption: 계산
+    - color: emerald
+      scene: ✂️ ✅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*지침부터* 줄일게요!'}
+      caption: 절약
+    note: "*내 환경에서는 수치가 다를 수* 있습니다"
+
+  - file: p90-9-comic-templates.png
+    kicker: "I · 시작 템플릿"
+    layout: comic
+    columns: 2
+    title: "*복사해서* 바로 시작 — 4컷"
+    subtitle: "새 프로젝트 (가상의 장면)"
+    panels:
+    - color: violet
+      scene: 📂 ✨
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '새 프로젝트를 *시작해요*!'}
+      caption: 시작
+    - color: amber
+      scene: 📋 📁
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*세 파일*부터 복사해요.'}
+      caption: 복사
+    - color: cyan
+      scene: 🙈 🔑
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*비밀 파일*은 올리지 않아요.'}
+      caption: 보안
+    - color: emerald
+      scene: ✅ 😊
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*점검까지* 끝났어요!'}
+      caption: 점검
+    note: "*.gitignore + CLAUDE.md + settings.json*이 최소 구성"
+
+  - file: p90-10-comic-list.png
+    kicker: "J · 스킬 목록"
+    layout: comic
+    columns: 2
+    title: "*확인한 것만* 올립니다 — 4컷"
+    subtitle: "스킬 고르기 (가상의 장면)"
+    panels:
+    - color: violet
+      scene: 🧩 🤔
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '좋은 스킬 *많이* 알려 주세요!'}
+      caption: 기대
+    - color: amber
+      scene: 🔎 📄
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*확인한 것만* 적을게요.'}
+      caption: 확인
+    - color: cyan
+      scene: ⚠️ 🔒
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '설치 전에 *코드를 읽어요*.'}
+      caption: 점검
+    - color: emerald
+      scene: 🛠️ ✅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '없으면 *직접 만들게요*.'}
+      caption: 직접
+    note: "*읽지 못한 것은 올리지 않습니다*"
+
