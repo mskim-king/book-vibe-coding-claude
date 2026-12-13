@@ -826,3 +826,244 @@ diagrams:
       - { icon: "↩️", title: "-c / -r", desc: "이전 *대화 이어 하기*", ex: "continue · resume", color: pink }
       - { icon: "🧾", title: "--settings", desc: "*한 번만* 쓸 설정 지정", ex: "파일 또는 JSON", color: violet }
     note: "옵션은 *버전마다 달라질 수 있으니* claude --help로 확인하세요"
+
+  # ───────────── 04부 ─────────────
+  - file: ch04-comic-intro.png
+    kicker: 04부 · MCP로 반복 작업 줄이기
+    layout: comic
+    columns: 2
+    title: "*도구를 연결*하면 반복이 줄어듭니다 — 4컷"
+    subtitle: MCP를 처음 만나는 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 📋 🔁
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '매주 *같은 정리*를 손으로 해요.'}
+      caption: 반복 작업
+    - color: amber
+      scene: 🔌 🧰
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*MCP*로 도구를 연결하면 클로드가 대신해요.'}
+      caption: 도구 연결
+    - color: cyan
+      scene: 🔒 👀
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '단, *믿을 수 있는 서버*만 연결해야 해요.'}
+      caption: 안전
+    - color: emerald
+      scene: 🛠️ ✅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*직접 만들*어 볼 수도 있겠네요.'}
+      caption: 만들기
+    note: "4부는 *개념 → 연결 → 레시피 → 직접 만들기 → 고르는 기준* 순서입니다"
+
+  - file: p04-1-comic-what.png
+    kicker: 04-1 · MCP란
+    layout: comic
+    columns: 2
+    title: "*USB 포트*처럼 도구를 꽂습니다 — 4컷"
+    subtitle: MCP를 이해하는 도윤과 AI 도우미 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 🤖 ❓
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '클로드가 *제 폴더 밖*의 일도 할 수 있나요?'}
+      caption: 질문
+    - color: amber
+      scene: 🔌 📚
+      bubbles:
+      - {who: 🤖, side: right, text: '*MCP 서버*가 도구와 자료를 *내어 주면* 가능해요.'}
+      caption: 서버
+    - color: cyan
+      scene: 🧰 📄 💬
+      bubbles:
+      - {who: 🤖, side: right, text: '서버는 *도구·자료·프롬프트* 세 가지를 줄 수 있어요.'}
+      caption: 세 가지
+    - color: emerald
+      scene: 🛡️ ✅
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '연결 전에 *믿을 수 있는지* 꼭 확인해요.'}
+      caption: 신뢰
+    note: "MCP는 *AI 앱을 외부 시스템에 연결하는 열린 표준*입니다 (MCP 공식 소개)"
+
+  - file: p04-1-cards-primitives.png
+    kicker: 04-1 · 서버가 주는 세 가지
+    layout: cards
+    columns: 3
+    title: "MCP 서버가 내어 주는 *세 가지*"
+    subtitle: MCP 공식 문서의 정의를 바탕으로 정리했습니다 (2026-12-13)
+    cards:
+      - { icon: "🧰", title: 도구(tools), desc: "AI가 *실행*할 수 있는 기능", ex: "파일 목록 보기, API 호출", color: violet }
+      - { icon: "📄", title: 자료(resources), desc: "*맥락*이 되는 데이터", ex: "파일 내용, 문서", color: emerald }
+      - { icon: "💬", title: 프롬프트(prompts), desc: "*다시 쓰는* 요청 틀", ex: "주간 정리 틀", color: cyan }
+    note: "이 책의 예제 서버(04-4)도 *도구 2개·자료 1개·프롬프트 1개*를 갖고 있습니다"
+
+  - file: p04-2-comic-connect.png
+    kicker: 04-2 · MCP 연결 실습
+    layout: comic
+    columns: 2
+    title: "*한 줄*로 연결합니다 — 4컷"
+    subtitle: 서버를 연결하는 도윤과 AI 도우미 (가상의 장면)
+    panels:
+    - color: violet
+      scene: ⌨️ 🔌
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*claude mcp add*로 추가하면 되나요?'}
+      caption: 추가
+    - color: amber
+      scene: 🗂️ 📍
+      bubbles:
+      - {who: 🤖, side: right, text: '*어느 범위*에 둘지 정해요. 기본은 *local*이에요.'}
+      caption: 범위
+    - color: cyan
+      scene: ⏸️ 👍
+      bubbles:
+      - {who: 🤖, side: right, text: '*프로젝트 서버*는 처음에 *승인*이 필요해요.'}
+      caption: 승인
+    - color: emerald
+      scene: 📋 ✅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*claude mcp list*로 연결 상태를 봐요.'}
+      caption: 확인
+    note: "순서는 *추가 → 범위 선택 → 승인 → 상태 확인*입니다"
+
+  - file: p04-2-cards-scopes.png
+    kicker: 04-2 · MCP 범위
+    layout: cards
+    columns: 3
+    title: "MCP 서버 *세 가지 범위*"
+    subtitle: Claude Code 공식 MCP 문서 기준 (2026-12-13 확인)
+    cards:
+      - { icon: "🔒", title: local(기본), desc: "*이 프로젝트에서 나만*", ex: "~/.claude.json", color: violet }
+      - { icon: "👥", title: project, desc: "*팀과 공유*(버전 관리)", ex: ".mcp.json", color: emerald }
+      - { icon: "👤", title: user, desc: "*내 모든 프로젝트*에서", ex: "~/.claude.json", color: cyan }
+    note: "같은 이름이면 *local → project → user* 순으로 *하나가 통째로* 쓰입니다(필드를 합치지 않음)"
+
+  - file: p04-3-comic-recipes.png
+    kicker: 04-3 · 반복 작업 레시피
+    layout: comic
+    columns: 2
+    title: "*읽기만* 하는 일부터 맡깁니다 — 4컷"
+    subtitle: 반복 작업을 맡겨 보는 도윤과 AI 도우미 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 📁 🔢
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '폴더의 *파일 현황*을 매주 세요.'}
+      caption: 반복 작업
+    - color: amber
+      scene: 🧰 🔒
+      bubbles:
+      - {who: 🤖, side: right, text: '*읽기 도구만* 허용하고 맡겨 볼게요.'}
+      caption: 읽기만 허용
+    - color: cyan
+      scene: 💬 ✅
+      bubbles:
+      - {who: 🤖, side: right, text: '*md 3개, csv 1개, txt 1개*예요.'}
+      caption: 결과
+    - color: emerald
+      scene: 👀 🛑
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*쓰기·삭제*는 사람이 확인한 뒤에 해요.'}
+      caption: 사람 확인
+    note: "*읽기 → 요약 → (사람 확인) → 쓰기* 순서로 권한을 넓힙니다"
+
+  - file: p04-3-cards-recipes.png
+    kicker: 04-3 · 레시피 세 가지
+    layout: cards
+    columns: 3
+    title: "반복 작업 *레시피 세 가지*"
+    subtitle: 위험이 낮은 것부터 시작합니다
+    cards:
+      - { icon: "🔢", title: 현황 세기, desc: "폴더·파일을 *세어 보고*", ex: "읽기 전용 · 이 책이 실행함", color: emerald }
+      - { icon: "📝", title: 주간 정리, desc: "MCP *프롬프트 틀*로 요청", ex: "읽기 전용 · 실행 안 함", color: amber }
+      - { icon: "⏰", title: 정기 실행, desc: "*일정*에 맞춰 자동으로", ex: "7부에서 다룸", color: violet }
+    note: "처음에는 *읽기 전용*으로 두고, 쓰기는 *사람 승인*을 거칩니다"
+
+  - file: p04-4-comic-build.png
+    kicker: 04-4 · 나만의 MCP 도구 만들기
+    layout: comic
+    columns: 2
+    title: "*작은 서버* 하나 만들어 봅니다 — 4컷"
+    subtitle: 서버를 만드는 도윤과 AI 도우미 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 🛠️ 🐍
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*파이썬 함수* 하나가 도구가 되나요?'}
+      caption: 함수가 도구로
+    - color: amber
+      scene: 🏷️ 📖
+      bubbles:
+      - {who: 🤖, side: right, text: '*데코레이터*와 *설명 글*이 도구 정의가 돼요.'}
+      caption: 정의
+    - color: cyan
+      scene: 🚧 📁
+      bubbles:
+      - {who: 🤖, side: right, text: '*허용 폴더 바깥*은 거부하게 만들었어요.'}
+      caption: 안전장치
+    - color: emerald
+      scene: 🧪 ✅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*시험 클라이언트*로 먼저 확인해요.'}
+      caption: 시험
+    note: "stdio 서버는 *표준 출력에 아무것도 찍으면 안 됩니다*. 로그는 stderr로 보냅니다"
+
+  - file: p04-4-cards-steps.png
+    kicker: 04-4 · 만드는 순서
+    layout: cards
+    columns: 3
+    title: "서버 만들기 *여섯 단계*"
+    subtitle: 이 책의 예제(code/mcp_demo)를 만든 순서입니다
+    cards:
+      - { icon: "📦", title: SDK 설치, desc: "*mcp* 패키지(2.0 이상)", ex: "Python 3.10 이상", color: violet }
+      - { icon: "🏷️", title: 서버 만들기, desc: "*MCPServer* 객체 생성", ex: "이름 지정", color: emerald }
+      - { icon: "🧰", title: 도구 달기, desc: "*@mcp.tool()* 함수", ex: "설명 글이 곧 안내문", color: cyan }
+      - { icon: "🚧", title: 안전장치, desc: "*허용 범위*를 코드로 제한", ex: "폴더 바깥 거부", color: pink }
+      - { icon: "🧪", title: 시험, desc: "*클라이언트*로 호출", ex: "04_mcp_client_test.py", color: amber }
+      - { icon: "🔌", title: 연결, desc: "*claude mcp add*", ex: "04-2 참고", color: violet }
+    note: "서버 코드는 *읽기 전용*으로 시작하고, 쓰기 기능은 나중에 *신중히* 더합니다"
+
+  - file: p04-5-comic-choose.png
+    kicker: 04-5 · 연결 도구 고르기
+    layout: comic
+    columns: 2
+    title: "*연결하기 전*에 따져 봅니다 — 4컷"
+    subtitle: 도구를 고르는 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 🧰 ✨
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '쓸 만한 서버가 *많아서* 고르기 어려워요.'}
+      caption: 고민
+    - color: amber
+      scene: 🏢 🔍
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*누가 만들었는지*, 무엇을 *보내는지* 봐요.'}
+      caption: 출처
+    - color: cyan
+      scene: 🔑 📖
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*읽기 전용 계정*으로 연결하면 안전해요.'}
+      caption: 최소 권한
+    - color: emerald
+      scene: 🧾 ✅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*기준표*에 점수를 매겨 보면 되겠네요.'}
+      caption: 기준표
+    note: "*출처 → 권한 → 보내는 데이터 → 비용* 순서로 점검합니다"
+
+  - file: p04-5-cards-criteria.png
+    kicker: 04-5 · 점검 기준
+    layout: cards
+    columns: 3
+    title: "연결 전 *여섯 가지 질문*"
+    subtitle: 공식 MCP 문서의 주의사항과 이 책의 권장을 합쳤습니다
+    cards:
+      - { icon: "🏢", title: 누가 만들었나, desc: "*출처*를 확인할 수 있는가", ex: "공식·검증된 곳", color: violet }
+      - { icon: "🔑", title: 어떤 권한인가, desc: "*읽기 전용*으로 줄일 수 있는가", ex: "읽기 전용 계정", color: emerald }
+      - { icon: "📤", title: 무엇을 보내나, desc: "내 *데이터가 어디로* 가는가", ex: "외부 전송 여부", color: cyan }
+      - { icon: "🌐", title: 외부 글을 읽나, desc: "*프롬프트 주입* 위험이 있는가", ex: "웹·메일·이슈", color: pink }
+      - { icon: "💸", title: 비용은, desc: "*토큰·요금*이 늘어나는가", ex: "6부에서 측정", color: amber }
+      - { icon: "🧹", title: 끌 수 있나, desc: "*필요 없으면* 바로 제거 가능", ex: "claude mcp remove", color: violet }
+    note: "하나라도 *모르겠다*면 연결하지 않고 *공식 문서*부터 읽습니다"
