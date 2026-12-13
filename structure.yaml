@@ -1,0 +1,153 @@
+# 「말로 만드는 프로그램: 클로드 바이브코딩 시작 가이드」 구조 정의 — 이 파일을 고치고 python generate.py 실행
+# 번호 규칙: 위키독스 번호는 '부-순번'(예: 03-2)입니다. 기획안의 '장'은 각 페이지 제목 앞에 붙은 부 안의 페이지입니다.
+# 난이도 표시: 🟢 초급 · 🟡 중급 · 🔴 고급 (페이지 제목 앞)
+book:
+  title: "말로 만드는 프로그램: 클로드 바이브코딩 시작 가이드"
+  subtitle: "설정부터 MCP 자동화·토큰 절약까지, 막히는 곳 없이 0에서 100으로"
+  author: 저자명
+  audience: 코딩을 처음 해 보는 사람, 업무를 자동화하고 싶은 직장인, 클로드를 써 보았지만 설정과 비용이 막막한 사람, 스킬·MCP·에이전트로 더 깊이 쓰고 싶은 개발자
+  description: >
+    클로드로 말만 해서 프로그램을 만드는 바이브코딩을 처음 설치와 프로젝트 설정부터 시작해,
+    MCP로 반복 작업 줄이기, 스킬 만들기, 토큰 절약, 에이전트 자동화, 나만의 AI 에이전트
+    (블로그 초안·위키독스 책 만들기·문서 자동화)까지 초급부터 고급까지 단계별로 익힙니다.
+    막힐 때 찾아보는 증상별 해결, 치트시트, 레시피, 체크리스트도 함께 담았습니다.
+  review_days: 45          # 도구·가격·기능이 빠르게 바뀌므로 짧게 확인
+  show_drafts: false
+
+chapters:
+  - id: "00"
+    slug: guide
+    title: 이 책 활용법
+    summary: 이 책의 약속, 독자 유형별 읽는 순서, 난이도 표시와 장마다 나오는 세 코너를 안내합니다.
+    pages:
+      - { slug: promise,  title: "이 책의 약속과 읽는 법: 난이도 표시·세 코너", tags: [안내] }
+      - { slug: readers,  title: "독자별 활용법: 나는 어디부터 읽을까", tags: [안내] }
+
+  - id: "01"
+    slug: start
+    title: 시작하기
+    summary: 바이브코딩이 무엇인지 알아보고, 준비와 설치를 마친 뒤 첫 프로그램을 말로 만들어 봅니다.
+    pages:
+      - { slug: what,    title: "🟢 바이브코딩이란: 할 수 있는 일, 못 하는 일", tags: [기초] }
+      - { slug: prepare, title: "🟢 준비하기: 계정·설치·첫 설정", tags: [기초, 설치] }
+      - { slug: first,   title: "🟢 첫 프로그램을 말로 만들기", tags: [기초, 실습], template: code }
+      - { slug: screen,  title: "🟢 화면 읽는 법: 클로드가 하는 일, 내가 확인할 것, 승인", tags: [기초] }
+
+  - id: "02"
+    slug: basics
+    title: 기본기
+    summary: 좋은 요청 쓰기, 수정 반복, 파일·폴더·Git, GitHub 협업의 기본을 익힙니다.
+    pages:
+      - { slug: request, title: "🟢 좋은 요청 쓰기: 목표·조건·예시", tags: [기본기] }
+      - { slug: iterate, title: "🟢 결과 확인과 수정 반복", tags: [기본기] }
+      - { slug: git,     title: "🟡 파일·폴더·Git 기초: 되돌리는 안전망", tags: [기본기, Git] }
+      - { slug: github,  title: "🟡 GitHub에 올리고 협업하기", tags: [기본기, GitHub] }
+
+  - id: "03"
+    slug: setup
+    title: 프로젝트 세팅과 하네스
+    summary: 처음 프로젝트를 올바르게 세팅하고, 설정 파일·지침·권한·기타 설정이 어떻게 맞물리는지 익힙니다.
+    pages:
+      - { slug: first-setup, title: "🟢 프로젝트 첫 세팅: 처음 5분 체크리스트", tags: [설정] }
+      - { slug: files,       title: "🟡 설정 파일의 구조: 범위와 우선순위", tags: [설정] }
+      - { slug: claude-md,   title: "🟡 지침 파일과 코드·작성 표준", tags: [설정, 표준] }
+      - { slug: permissions, title: "🟡 권한과 승인 모드", tags: [설정, 안전] }
+      - { slug: harness,     title: "🔴 하네스 한눈에: 지침·스킬·MCP·훅·권한의 맞물림", tags: [설정, 하네스] }
+      - { slug: etc,         title: "🟡 기타 설정 모음", tags: [설정] }
+
+  - id: "04"
+    slug: mcp
+    title: MCP로 반복 작업 줄이기
+    summary: MCP로 클로드에 도구를 연결하고, 반복 작업을 레시피로 만들고, 나만의 도구까지 만들어 봅니다.
+    pages:
+      - { slug: what,    title: "🟡 MCP란: 클로드에게 도구를 연결하는 방식", tags: [MCP] }
+      - { slug: connect, title: "🟡 MCP 연결 실습: 파일·문서·외부 서비스", tags: [MCP, 실습], template: code }
+      - { slug: recipes, title: "🟡 반복 작업 레시피: 파일 정리·보고서·정기 작업", tags: [MCP, 자동화], template: code }
+      - { slug: build,   title: "🔴 나만의 MCP 도구 만들기", tags: [MCP, 개발], template: code }
+      - { slug: choose,  title: "🟡 연결 도구 고르기: 편의·위험·비용 기준표", tags: [MCP, 안전] }
+
+  - id: "05"
+    slug: skills
+    title: 스킬로 나만의 방식 만들기
+    summary: 스킬이 무엇이고 어떻게 설정하는지, 용도별로 어떤 스킬을 쓸지, 좋은 스킬을 설계하고 관리하는 법을 익힙니다.
+    pages:
+      - { slug: what,      title: "🟢 스킬이란: 지침 파일·MCP와의 차이", tags: [스킬] }
+      - { slug: first,     title: "🟡 스킬 설정과 첫 스킬 만들기", tags: [스킬, 실습], template: code }
+      - { slug: by-use,    title: "🟡 용도별로 스킬 고르기", tags: [스킬, 선택] }
+      - { slug: design,    title: "🔴 좋은 스킬 설계: 설명 문구·범위·스크립트·자료", tags: [스킬, 설계], template: code }
+      - { slug: manage,    title: "🔴 스킬 관리와 공유: 개인·프로젝트·팀, 점검·보안", tags: [스킬, 운영] }
+
+  - id: "06"
+    slug: tokens
+    title: 토큰·비용 효율
+    summary: 토큰이 어디에 쓰이는지 알고, 낭비를 찾아 줄이고, 같은 일을 방식만 바꿔 직접 비교해 봅니다.
+    pages:
+      - { slug: usage,    title: "🟡 토큰은 어디에 쓰이는가", tags: [토큰] }
+      - { slug: waste,    title: "🟡 낭비 찾기", tags: [토큰] }
+      - { slug: saving,   title: "🟡 절약 기법: 지침·범위·대화 나누기·요약", tags: [토큰] }
+      - { slug: limits,   title: "🟡 모델·한도·비용 관리", tags: [토큰, 비용] }
+      - { slug: measure,  title: "🔴 직접 측정: 같은 일을 방식만 바꿔 비교", tags: [토큰, 측정], template: code }
+
+  - id: "07"
+    slug: agents
+    title: 에이전트로 자동화하기
+    summary: 에이전트에게 일을 맡기는 법, 서브에이전트·훅·예약 실행, 안전 장치와 비용 관리를 익힙니다.
+    pages:
+      - { slug: what,       title: "🟡 에이전트란: 언제 쓰고 언제 쓰지 말지", tags: [에이전트] }
+      - { slug: delegate,   title: "🟡 첫 에이전트 작업 맡기기: 목표·완료 기준·권한", tags: [에이전트, 실습] }
+      - { slug: subagents,  title: "🔴 서브에이전트: 일을 나눠 병렬로", tags: [에이전트] }
+      - { slug: hooks,      title: "🔴 훅과 자동 검사", tags: [에이전트, 훅], template: code }
+      - { slug: schedule,   title: "🔴 정해진 시간에 돌리기: 예약·반복·알림", tags: [에이전트, 자동화] }
+      - { slug: safety,     title: "🔴 에이전트 안전 장치와 비용", tags: [에이전트, 안전] }
+
+  - id: "08"
+    slug: build-agent
+    title: 나만의 AI 에이전트 만들기
+    summary: 설계부터 블로그 초안·블로그 운영·위키독스 책 만들기·문서 자동화·점검까지 실전 에이전트를 만듭니다.
+    pages:
+      - { slug: design,    title: "🔴 내 에이전트 설계하기: 목표·역할·권한·승인·멈춤 규칙", tags: [실전, 설계] }
+      - { slug: blog-draft, title: "🔴 블로그 글 초안 에이전트: 초안 → 점검 → 사람 승인", tags: [실전, 블로그] }
+      - { slug: blog-ops,  title: "🔴 블로그 운영 자동화: 공식 API가 있는 곳만", tags: [실전, 블로그] }
+      - { slug: wikidocs,  title: "🔴 위키독스 책 만들기 에이전트", tags: [실전, 책] }
+      - { slug: docs,      title: "🔴 문서·보고서 자동화: 회의록·주간 보고·요약", tags: [실전, 문서] }
+      - { slug: operate,   title: "🔴 내 에이전트 점검과 운영: 로그·평가 세트·실패 사례", tags: [실전, 운영] }
+
+  - id: "09"
+    slug: scale
+    title: 큰 프로젝트와 팀
+    summary: 큰 프로젝트를 나눠 진행하고, 보안과 비밀 정보를 관리하고, 팀에서 함께 쓰는 법을 익힙니다.
+    pages:
+      - { slug: big,       title: "🔴 큰 프로젝트 다루기: 계획 먼저, 나눠서 진행, 검토", tags: [프로젝트] }
+      - { slug: security,  title: "🔴 보안과 비밀 정보: 키 관리, 외부 도구 신뢰", tags: [보안] }
+      - { slug: team,      title: "🔴 팀에서 쓰기: 규칙 공유·코드 리뷰·운영", tags: [팀] }
+
+  - id: "10"
+    slug: stuck
+    title: 막힐 때
+    summary: 증상별로 원인과 해결을 찾고, 막힌 요청을 고쳐 쓰는 법과 하지 말아야 할 것을 정리합니다.
+    pages:
+      - { slug: symptoms, title: "🟢 증상별 해결: 설치 안 됨, 같은 실수 반복, 한도 초과", tags: [해결] }
+      - { slug: rewrite,  title: "🟢 요청 다시 쓰기 7가지와 하면 안 되는 것", tags: [해결] }
+
+  - id: "11"
+    slug: trends
+    title: 최신 동향
+    summary: 빠르게 바뀌는 기능·가격·한도·설치 방법의 변화를 직접 확인한 것만 날짜와 함께 기록합니다.
+    pages:
+      - { slug: updates, title: "기능·가격·한도·스킬 업데이트 노트", tags: [동향] }
+
+  - id: "90"
+    slug: appendix
+    title: 부록
+    summary: 다시 찾아오는 곳. 치트시트, 레시피, 막힘 사전, 체크리스트, 용어집, 시작 템플릿, 스킬 목록을 모았습니다.
+    pages:
+      - { slug: cheatsheet,  title: "A. 치트시트: 명령·단축키·요청 틀", tags: [부록] }
+      - { slug: prompts,     title: "B. 요청 레시피 모음(목적별)", tags: [부록, 레시피] }
+      - { slug: stuck-dict,  title: "C. 막힘 사전: 증상·오류 → 원인 → 해결", tags: [부록] }
+      - { slug: checklists,  title: "D. 체크리스트: 시작·발행·비용·보안·에이전트", tags: [부록] }
+      - { slug: skill-recipes, title: "E. 스킬 레시피 모음", tags: [부록, 스킬] }
+      - { slug: agent-samples, title: "F. 에이전트 설계 샘플 모음", tags: [부록, 에이전트] }
+      - { slug: glossary,    title: "G. 용어집", tags: [부록] }
+      - { slug: token-table, title: "H. 토큰 계산표", tags: [부록, 토큰] }
+      - { slug: templates,   title: "I. 시작 템플릿 모음", tags: [부록, 설정] }
+      - { slug: skill-list,  title: "J. 유용한 스킬 목록(확인한 것만)", tags: [부록, 스킬] }

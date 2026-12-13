@@ -1,0 +1,9 @@
+# 「말로 만드는 프로그램: 클로드 바이브코딩 시작 가이드」 설명 이미지 정의 — 수정 후 python tools/build_diagrams.py
+# 그림 규칙: _관리/이미지_수식_표준안.md 맨 앞 '이 책의 그림 규칙'
+theme:
+  book: "말로 만드는 프로그램: 클로드 바이브코딩 시작 가이드"
+  primary: violet
+  secondary: amber
+  style: fun
+
+diagrams: []
