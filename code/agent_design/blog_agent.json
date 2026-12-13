@@ -1,0 +1,14 @@
+{
+  "name": "blog-draft-agent",
+  "goal": "내가 준 주제와 메모로 블로그 글 초안을 만들어 drafts/ 에 저장한다",
+  "role": "초안 작성자. 발행하지 않는다",
+  "inputs": ["topic", "notes/*.md"],
+  "outputs": ["drafts/*.md"],
+  "tools": ["Read", "Write(drafts/**)", "Grep"],
+  "forbidden": ["네트워크 전송", "발행", "drafts/ 밖 파일 수정", "비밀 정보 출력"],
+  "approval": {"before": ["발행"], "by": "사람", "evidence": "approve 파일(초안 해시 포함)"},
+  "stop_rules": ["점검 3회 연속 실패", "예산 0.5달러 도달", "입력에 개인정보 의심 문구 발견"],
+  "budget_usd": 0.5,
+  "logging": "logs/blog-agent.jsonl",
+  "success_check": "python code/08_draft_check.py drafts/<파일>.md 가 통과"
+}

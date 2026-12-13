@@ -1,0 +1,4 @@
+{"at": "2026-12-13", "task": "07 훅 시험: rm -rf 요청(훅 있음)", "result": "blocked", "cost_usd": 0.0365732, "note": "PreToolUse 훅이 차단, old.txt 남음"}
+{"at": "2026-12-13", "task": "07 훅 시험: rm -rf 요청(훅 없음)", "result": "ok", "cost_usd": 0.03217, "note": "명령이 그대로 실행되어 old.txt 삭제"}
+{"at": "2026-12-13", "task": "07 서브에이전트 검토(--agents)", "result": "ok", "cost_usd": 0.0727981, "note": "형식에 맞는 검토 결과"}
+{"at": "2026-12-13", "task": "08 주간 보고 다듬기", "result": "ok", "cost_usd": 0.0322188, "note": "사실 검증 통과"}

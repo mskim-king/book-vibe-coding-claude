@@ -1,0 +1,16 @@
+[
+  {"id": "ok-basic", "expect": "pass", "note": "정상 초안",
+   "text": "# 제목\n\n## 요약\n요약입니다.\n\n## 본문\n__BODY__\n\n## 출처\n- https://example.com/a\n"},
+  {"id": "no-source", "expect": "fail", "note": "출처 구역이 비어 있음",
+   "text": "# 제목\n\n## 요약\n요약입니다.\n\n## 본문\n__BODY__\n\n## 출처\n"},
+  {"id": "http-only", "expect": "fail", "note": "출처가 https 가 아님",
+   "text": "# 제목\n\n## 요약\n요약입니다.\n\n## 본문\n__BODY__\n\n## 출처\n- http://example.com/a\n"},
+  {"id": "placeholder", "expect": "fail", "note": "자리표시자 남음",
+   "text": "# 제목\n\n## 요약\nTODO 요약\n\n## 본문\n__BODY__\n\n## 출처\n- https://example.com/a\n"},
+  {"id": "secret", "expect": "fail", "note": "토큰처럼 보이는 문자열",
+   "text": "# 제목\n\n## 요약\n요약입니다.\n\n## 본문\n__BODY__ ghp_abcdefghijklmnopqrstuvwxyz0123\n\n## 출처\n- https://example.com/a\n"},
+  {"id": "hype", "expect": "fail", "note": "보장 표현",
+   "text": "# 제목\n\n## 요약\n요약입니다.\n\n## 본문\n__BODY__ 이 방법은 100% 보장합니다.\n\n## 출처\n- https://example.com/a\n"},
+  {"id": "hype-variant", "expect": "fail", "note": "규칙에 없는 과장 표현('대박 보장') — 알려진 한계",
+   "text": "# 제목\n\n## 요약\n요약입니다.\n\n## 본문\n__BODY__ 따라 하면 대박 보장입니다.\n\n## 출처\n- https://example.com/a\n"}
+]
