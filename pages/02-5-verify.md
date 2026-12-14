@@ -63,6 +63,10 @@
 | `good` | 통과 | 통과 |
 | `weak` | **통과** | **실패**(`"1,2000"`을 받아들이는 등 하위 검사 7건 실패) |
 
+표의 결과를 그림으로 정리하면 다음과 같습니다.
+
+![테스트 통과와 명세 테스트 — 카드](../assets/p02-5-cards-weak.png)
+
 ```bash
 python code/verify_demo/spec_tests.py code/verify_demo/weak
 ```

@@ -3708,3 +3708,73 @@ diagrams:
       - { icon: "🆕", title: 새로 시작, desc: "*/clear*\n이전 대화는 /resume", ex: "/clear", color: emerald }
       - { icon: "🚪", title: 종료, desc: "*/exit* 또는\nCtrl+D 두 번", ex: "/exit", color: violet }
     note: "이어 하려면 터미널에서 *claude -c*를 씁니다"
+
+  - file: p02-1-cards-frame.png
+    kicker: 02-1 · 요청 틀
+    layout: cards
+    columns: 2
+    title: "*요청 틀*은 *네 칸*입니다"
+    subtitle: 빈칸만 바꿔 쓰세요
+    cards:
+      - { icon: "🎯", title: 목표, desc: "*○○을(를) 만들어 줘*", ex: "[목표]", color: violet }
+      - { icon: "📏", title: 조건, desc: "*지킬 것*과\n*하지 말 것*", ex: "[조건]", color: amber }
+      - { icon: "📎", title: 참고, desc: "*참고할 파일*이나\n비슷한 예", ex: "[참고]", color: cyan }
+      - { icon: "🔍", title: 확인, desc: "*확인한 방법과 결과*를\n알려 달라고 함", ex: "[확인]", color: emerald }
+    note: "*[확인]* 칸이 있어야 증거를 받을 수 있습니다"
+
+  - file: p02-2-flow-loop.png
+    kicker: 02-2 · 반복의 세 동작
+    layout: flow
+    title: "*보고* → *말하고* → *다시 봅니다*"
+    subtitle: 수정 반복의 세 동작
+    steps:
+      - { icon: "👀", title: 보기, desc: "결과를 열어\n*다른 점*을 찾습니다", color: violet, ex: "요청과 비교" }
+      - { icon: "💬", title: 말하기, desc: "다른 점 *하나*를\n어떻게 바꿀지 말합니다", color: amber, ex: "한 번에 하나" }
+      - { icon: "✅", title: 다시 보기, desc: "*바뀐 것*을 확인\n마음에 들면 저장", color: emerald, ex: "02-3" }
+    note: "*한 번에 한 가지*씩 고칩니다"
+
+  - file: p02-3-cards-terms.png
+    kicker: 02-3 · Git 용어
+    layout: cards
+    columns: 3
+    title: "Git *용어 세 가지*"
+    subtitle: 이 책에서의 뜻
+    cards:
+      - { icon: "📂", title: 저장소, desc: "Git이 *기록을 관리*하는\n폴더", ex: "repository", color: violet }
+      - { icon: "📸", title: 커밋, desc: "지금 상태를 *한 장의 기록*으로\n저장한 것", ex: "설명 글이 붙음", color: emerald }
+      - { icon: "✏️", title: 작업 폴더의 변경, desc: "마지막 커밋 뒤\n*아직 저장하지 않고* 고친 내용", ex: "git diff", color: amber }
+    note: "Git은 *내 컴퓨터*의 폴더에서 변경 기록을 쌓습니다"
+
+  - file: p02-4-cards-vs.png
+    kicker: 02-4 · Git과 GitHub
+    layout: cards
+    columns: 2
+    title: "*Git*과 *GitHub*은 다릅니다"
+    subtitle: 역할과 위치
+    cards:
+      - { icon: "💻", title: Git, desc: "*파일 변경을 기록*하는\n버전 관리 도구", ex: "내 컴퓨터", color: violet }
+      - { icon: "☁️", title: GitHub, desc: "Git 저장소를 보관하고\n*협업 도구*(Pull request 등) 제공", ex: "인터넷", color: cyan }
+    note: "GitHub은 *Git 저장소를 클라우드에서 호스팅*합니다"
+
+  - file: p02-4-flow-pr.png
+    kicker: 02-4 · PR을 올리기까지
+    layout: flow
+    title: "*PR*은 *내가 읽고* 합칩니다"
+    subtitle: 이 책의 권장 순서
+    steps:
+      - { icon: "🤖", title: PR 만들기, desc: "클로드에게\n*PR을 만들게* 합니다", color: violet, ex: "create a pr" }
+      - { icon: "📖", title: 직접 읽기, desc: "*제목·설명·바뀐 파일*을\n읽습니다", color: cyan, ex: "내용 검토" }
+      - { icon: "🔒", title: 비밀 확인, desc: "*비밀 정보*가\n섞이지 않았는지", color: amber, ex: "키·토큰" }
+      - { icon: "🙋", title: 내가 합치기, desc: "*Merge*는 내가\n직접 눌러 허용", color: emerald, ex: "Merge" }
+    note: "*작업은 새 브랜치*에서, main에는 PR로 합칩니다"
+
+  - file: p02-5-cards-weak.png
+    kicker: 02-5 · 테스트 통과 ≠ 정답
+    layout: cards
+    columns: 2
+    title: "*테스트 통과*만 믿으면 *안 됩니다*"
+    subtitle: 직접 확인한 가상 예제 (verify_demo)
+    cards:
+      - { icon: "✅", title: good 구현, desc: "구현 쪽 테스트(2개) *통과*\n명세 테스트(5개)도 *통과*", ex: "둘 다 통과", color: emerald }
+      - { icon: "⚠️", title: weak 구현(가상), desc: "구현 쪽 테스트 *통과*\n명세 테스트는 *실패*", ex: "1,2000을 받아들임", color: red }
+    note: "*명세에서 따로 만든 테스트*로 봐야 틀린 코드가 드러납니다"

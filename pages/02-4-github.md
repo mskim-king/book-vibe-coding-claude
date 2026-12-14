@@ -24,6 +24,10 @@ GitHub 공식 문서의 설명입니다.
 
 > "GitHub builds on Git by hosting your Git projects, called repositories, in the cloud, as well as adding planning and collaboration tools."
 
+둘의 차이를 그림으로 정리하면 다음과 같습니다.
+
+![Git과 GitHub — 카드](../assets/p02-4-cards-vs.png)
+
 | 구분 | 역할 | 위치 |
 |---|---|---|
 | Git | 파일 변경을 기록하는 버전 관리 도구 | 내 컴퓨터 |
@@ -87,6 +91,10 @@ GitHub 공식 'Hello World' 안내의 순서입니다. 화면 문구는 바뀔 �
 공식 '자주 쓰는 작업' 문서는 Pull request를 말로 요청하는 방법을 소개합니다.
 
 > "You can create pull requests by asking Claude directly ("create a pr for my changes"), or guide Claude through it step-by-step."
+
+이 책의 권장 순서를 그림으로 정리하면 다음과 같습니다.
+
+![PR을 올리기까지 — 흐름](../assets/p02-4-flow-pr.png)
 
 - 같은 문서에 따르면 클로드가 `gh pr create`로 PR을 만들면 세션이 그 PR과 연결됩니다. `gh`는 이 문장에만 나오며, 설정 방법은 그 페이지에 없습니다.
 - 문서의 주의 사항: **"클로드가 만든 PR을 올리기 전에 검토하고, 위험하거나 고려할 점을 짚어 달라고 요청하라."**
