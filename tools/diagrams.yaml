@@ -3020,3 +3020,18 @@ diagrams:
       - { icon: "🔑", title: .env, desc: "*비밀 값(가상)*\nGit 무시 + 읽기 거부", ex: "점검 4·6", color: red }
       - { icon: "🙋", title: ".claude/settings.local.json", desc: "*나만의 설정*\nGit 무시", ex: "점검 5", color: blue }
     note: "*비밀 파일*은 Git에도, 클로드에게도 보이지 않게 막아 둡니다"
+
+  - file: p03-4-cards-folders.png
+    kicker: 03-4 · 폴더·명령별 권한
+    layout: cards
+    columns: 3
+    title: "*폴더와 명령*마다 *허용·확인·거부*"
+    subtitle: 프로젝트 하나에 규칙을 입힌 예 (이 책의 권장 예시)
+    cards:
+      - { icon: "🔑", title: .env, desc: "*읽기 거부*\n비밀 값(가상)", ex: "deny Read(./.env)", color: red }
+      - { icon: "🗝️", title: secrets/, desc: "*읽기 거부*\n비밀 폴더", ex: "deny Read(./secrets/**)", color: red }
+      - { icon: "🚀", title: git push, desc: "*밖으로 나가는 일*\n막아 둠", ex: "deny Bash(git push *)", color: red }
+      - { icon: "🧪", title: 테스트·빌드, desc: "*되돌릴 수 있는 명령*\n묻지 않고 실행", ex: "allow Bash(npm run *)", color: emerald }
+      - { icon: "📦", title: 삭제·설치·배포, desc: "*실행 전에 한 번 묻기*", ex: "ask", color: amber }
+      - { icon: "🙋", title: ".claude/settings.local.json", desc: "*'다시 묻지 않기'*를\n고르면 저장되는 곳", ex: "나만, Git 무시", color: blue }
+    note: "*deny가 항상 이깁니다.* 다만 deny만 믿지 말고 비밀은 저장소 밖에 두세요"
