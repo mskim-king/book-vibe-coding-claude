@@ -3373,3 +3373,58 @@ diagrams:
       - { icon: "🔄", title: 문서·약관, desc: "*바뀌지 않았나*\n확인 날짜 갱신", ex: "11부", color: blue }
       - { icon: "🙋", title: 사람 승인, desc: "*발행 앞* 승인이\n지켜지나", ex: "외부 영향 단계", color: red }
     note: "*울타리가 한 번도 작동하지 않는* 것도 이상 신호일 수 있습니다"
+
+  - file: p09-1-flow-human.png
+    kicker: 09-1 · 큰 일에서 사람이 할 일
+    layout: flow
+    title: "*계획*부터 *마지막*까지 사람이 확인합니다"
+    subtitle: 단계별로 사람이 하는 일
+    steps:
+      - { icon: "🗺️", title: 계획, desc: "*위험한 점*과\n*완료 기준*을 읽고 고침", color: violet, ex: "계획 모드" }
+      - { icon: "🧩", title: 단위 작업, desc: "*완료 기준 명령*을\n직접 실행", color: amber, ex: "통과·실패 검사" }
+      - { icon: "💾", title: 단위 커밋, desc: "*git diff*로 변경\n범위 확인", color: cyan, ex: "작게 나눠서" }
+      - { icon: "🧪", title: 마지막, desc: "*전체 테스트*와\n코드 리뷰", color: emerald, ex: "09-3" }
+    note: "*프로젝트 파일은 바꾸지 않고* 계획부터 받습니다 — 계획 모드의 이점"
+
+  - file: p09-2-flow-leak.png
+    kicker: 09-2 · 키가 새어 나갔을 때
+    layout: flow
+    title: "*먼저 폐기*하고, *나머지*는 그다음입니다"
+    subtitle: 키가 새어 나갔을 때의 순서
+    steps:
+      - { icon: "🗑️", title: 폐기·교체, desc: "*키를 폐기*하고\n새 키 발급", color: red, ex: "가장 먼저" }
+      - { icon: "🔐", title: 새 키 보관, desc: "*환경 변수나*\n비밀 저장소", color: violet, ex: "코드에 쓰지 않음" }
+      - { icon: "🔎", title: 사용 기록, desc: "*어디서 쓰였는지*\n서비스에서 확인", color: amber, ex: "서비스 화면" }
+      - { icon: "🧹", title: 기록 정리, desc: "*필요하면* 저장소\n기록을 정리", color: cyan, ex: "선택 사항" }
+      - { icon: "🛡️", title: 재발 방지, desc: "*점검기·.gitignore*\ndeny 규칙 보강", color: emerald, ex: "09-2 점검기" }
+    note: "*이미 폐기했다면* 기록을 지우는 일은 대개 불필요합니다"
+
+  - file: p09-3-cards-ops.png
+    kicker: 09-3 · 규칙 운영
+    layout: cards
+    columns: 3
+    title: "*규칙*도 *코드처럼* 운영합니다"
+    subtitle: 규칙 운영 여섯 가지 (이 책의 권장)
+    cards:
+      - { icon: "🔀", title: 변경도 PR로, desc: "*CLAUDE.md·settings*도\n같은 리뷰", ex: "소유자를 정해 둠", color: violet }
+      - { icon: "✂️", title: 짧게 유지, desc: "지침은 *200줄 이하*\n낡은 줄은 삭제", ex: "06부", color: cyan }
+      - { icon: "📏", title: 효과 확인, desc: "같은 요청의 *결과가\n나아졌나* 봄", ex: "08-6 평가 세트", color: amber }
+      - { icon: "🚑", title: 사고는 규칙으로, desc: "원인에 맞는 *권한·훅·\n점검기*를 추가", ex: "추가하고 시험", color: red }
+      - { icon: "👋", title: 온보딩, desc: "새 팀원이 *적용 중인\n설정*을 먼저 확인", ex: "/status·/permissions", color: emerald }
+      - { icon: "💵", title: 비용 점검, desc: "*06부의 방법*으로\n사용량을 봄", ex: "조직 평균은 목표 아님", color: blue }
+    note: "*시험하지 않은 규칙*은 믿지 않습니다"
+
+  - file: p09-4-cards-levels.png
+    kicker: 09-4 · 위험에 따른 검증 수준
+    layout: cards
+    columns: 3
+    title: "*위험이 클수록* 검증을 *더 쌓습니다*"
+    subtitle: 일의 위험에 따른 검증 수준
+    cards:
+      - { icon: "🧪", title: 개인 스크립트·실험, desc: "*① 기준 한 줄 + ② 자체\n테스트* + 실행", ex: "더할 겹: ④ git diff", color: violet }
+      - { icon: "📑", title: 업무 자동화, desc: "*①②③, ④*", ex: "더할 겹: 사람 승인(⑦)", color: cyan }
+      - { icon: "🔢", title: 데이터 변환·계산, desc: "*①②③ 예·반례, ④*", ex: "더할 겹: ⑤ 다른 눈", color: amber }
+      - { icon: "📤", title: 외부에 영향, desc: "*①~⑤ + ⑦ 사람 승인*", ex: "되돌릴 수 없으면 직접", color: red }
+      - { icon: "👥", title: 팀·서비스 코드, desc: "*①~⑦ 모두*", ex: "필수 검사로 관문 강제", color: emerald }
+      - { icon: "🔒", title: 보안 관련, desc: "*①~⑦ + 전문가 검토*", ex: "보안 보증은 안 함", color: blue }
+    note: "*모든 겹을 한꺼번에* 들이지 않고 위험에 맞춰 단계적으로 늘립니다"

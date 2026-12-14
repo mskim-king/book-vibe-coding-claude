@@ -112,6 +112,10 @@ GitHub의 비밀 스캔 문서는 알림을 받으면 **영향받은 자격 증�
 4. 필요하면 저장소 기록을 정리합니다(폐기가 먼저, 선택 사항).
 5. 같은 일이 반복되지 않게 점검기·`.gitignore`·`deny` 규칙을 보강합니다.
 
+키가 새어 나갔을 때의 순서를 그림으로 정리하면 다음과 같습니다.
+
+![키가 새어 나갔을 때 — 흐름](../assets/p09-2-flow-leak.png)
+
 ## 5. GitHub Actions에서 클로드를 쓸 때
 
 공식 문서(Claude Code GitHub Actions)는 `anthropics/claude-code-action`을 쓰고, 인증 정보를 **저장소의 GitHub Secrets**에 두어 워크플로에서 `${{ secrets.ANTHROPIC_API_KEY }}`처럼 참조하라고 합니다. 원문 경고: **"Never commit API keys or OAuth tokens directly to your repository."** 그리고 "워크플로에 **필요한 권한만** 주고, 병합 전에 클로드의 변경을 검토하라"고 합니다. GitHub의 Actions 비밀 문서는 포크에서 시작된 워크플로에는 `GITHUB_TOKEN`을 제외한 비밀이 **전달되지 않고**, **로그에 출력된 비밀은 자동으로 가려지지 않는 경우가 있으니**(큰 비밀 등) 출력하지 말라고 안내합니다.
