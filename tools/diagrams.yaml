@@ -3289,3 +3289,87 @@ diagrams:
       - { icon: "🚫", title: dontAsk, desc: "질문이 필요한 호출을\n*모두 자동 거부*", ex: "미리 허용된 도구는 실행", color: blue }
       - { icon: "⚡", title: bypassPermissions, desc: "*질문을 건너뜀*\n격리된 환경에서만", ex: "컨테이너·VM", color: red }
     note: "*모드 이름과 동작*은 버전에 따라 바뀝니다 — 최신 문서로 확인하세요"
+
+  - file: p08-1-cards-map.png
+    kicker: 08-1 · 카드를 설정으로
+    layout: cards
+    columns: 3
+    title: "*설계 카드*의 칸을 *설정*으로 옮깁니다"
+    subtitle: 카드 칸과 클로드 코드 설정의 짝
+    cards:
+      - { icon: "🧭", title: 역할·지침, desc: "서브에이전트 *본문*\n또는 CLAUDE.md", ex: "07-3", color: violet }
+      - { icon: "🧰", title: 도구, desc: "*tools*, --allowedTools\n권한 규칙", ex: "07-3, 07-6", color: cyan }
+      - { icon: "⛔", title: 금지, desc: "*deny* 권한 규칙\nPreToolUse 훅", ex: "07-4, 07-6", color: red }
+      - { icon: "🙋", title: 승인, desc: "*사람이 하는 단계*\n승인 파일을 요구", ex: "08-2", color: amber }
+      - { icon: "🛑", title: 멈춤·예산, desc: "*--max-budget-usd*\nmaxTurns, 점검 실패 횟수", ex: "07-5, 07-6", color: emerald }
+      - { icon: "📒", title: 기록, desc: "*JSONL 로그*", ex: "08-6", color: blue }
+    note: "*빈칸이 없도록* 채웁니다 — 멈춤 규칙이 안 떠오르면 아직 맡길 일이 아닙니다"
+
+  - file: p08-2-flow-approve.png
+    kicker: 08-2 · 초안에서 발행까지
+    layout: flow
+    title: "*클로드*는 초안, *발행*은 사람입니다"
+    subtitle: 블로그 초안 점검·승인 흐름
+    steps:
+      - { icon: "✍️", title: 초안 쓰기, desc: "*클로드*가 메모로\n초안을 씀", color: violet, ex: "drafts/*.md" }
+      - { icon: "🔍", title: 코드 점검, desc: "*실패하면* 되돌림\n3회 실패 시 멈춤", color: amber, ex: "draft_check" }
+      - { icon: "🙋", title: 사람 승인, desc: "*초안의 SHA-256*\n승인자·시각 기록", color: cyan, ex: "approve --by 이름" }
+      - { icon: "🔐", title: prepare, desc: "*해시가 지금 초안과*\n같을 때만", color: emerald, ex: "바뀌면 막힘" }
+      - { icon: "👤", title: 직접 발행, desc: "*플랫폼 화면*에서\n사람이 확인·발행", color: blue, ex: "전송 코드는 없음" }
+    note: "*승인한 뒤 초안이 바뀌면* 해시가 달라져 발행 준비가 막힙니다"
+
+  - file: p08-3-cards-scope.png
+    kicker: 08-3 · 운영 자동화의 범위
+    layout: cards
+    columns: 3
+    title: "*어디까지* 자동으로, *어디부터* 사람이"
+    subtitle: 운영 자동화의 범위 (이 책의 권장)
+    cards:
+      - { icon: "🗂️", title: 주제·메모 정리, desc: "*자동화 가능*", ex: "사람: 방향 결정", color: violet }
+      - { icon: "📝", title: 초안 작성·점검, desc: "*자동화 가능*\n(08-2)", ex: "사람: 읽고 수정", color: cyan }
+      - { icon: "💾", title: 초안 저장, desc: "*공식 API가 확인된 곳*\n자동화 가능", ex: "사람: 첫 몇 번 지켜보기", color: emerald }
+      - { icon: "🚀", title: 발행, desc: "*자동화하지 않음*", ex: "사람: 승인 후 직접", color: red }
+      - { icon: "💬", title: 댓글 답변·삭제, desc: "*자동화하지 않음*\n이 책은 다루지 않음", ex: "사람: 직접", color: amber }
+      - { icon: "📈", title: 성과 요약, desc: "*공식 도구가 제공*하는\n범위", ex: "사람: 해석", color: blue }
+    note: "*발행 단계 앞*에서 반드시 멈추게 설계합니다"
+
+  - file: p08-4-flow-work.png
+    kicker: 08-4 · 에이전트에게 맡기는 흐름
+    layout: flow
+    title: "*브랜치*에서 쓰고 *사람이* 머지합니다"
+    subtitle: 이 책이 쓴 작업 흐름
+    steps:
+      - { icon: "🌿", title: 초안 브랜치, desc: "*기본 브랜치*에\n바로 쓰지 않음", color: violet, ex: "draft/ 브랜치" }
+      - { icon: "📜", title: 규칙대로, desc: "*CLAUDE.md* 규칙\n기존 내용은 안 지움", ex: "지침 파일" }
+      - { icon: "🧪", title: 생성·점검, desc: "*generate와 점검*\n오류 0건 확인", color: cyan, ex: "generate" }
+      - { icon: "📤", title: 커밋·PR, desc: "*PR 본문*에 확인하지\n못한 항목", color: emerald, ex: "푸시 후 PR" }
+      - { icon: "🚦", title: CI 확인, desc: "*구조 자동 생성*\n코드 검사 통과", color: blue, ex: "통과해야 다음" }
+      - { icon: "🙋", title: 사람이 머지, desc: "*머지 요청* 뒤에만\n머지", color: red, ex: "즉시 반영" }
+    note: "*머지하면 즉시 공개*되므로 사람 승인 뒤에만 합니다"
+
+  - file: p08-5-cards-limits.png
+    kicker: 08-5 · 검증의 한계
+    layout: cards
+    columns: 3
+    title: "*검증이 못 보는 것*은 *사람이* 읽습니다"
+    subtitle: 보고서 검증의 한계
+    cards:
+      - { icon: "🔀", title: 의미의 변형, desc: "날짜·이름은 그대로인데\n*서술이 바뀐* 경우", ex: "못 잡을 수 있음", color: amber }
+      - { icon: "➕", title: 없는 내용의 추가, desc: "사실 목록에 없는\n*문장이 붙는* 경우", ex: "이 검증은 안 잡음", color: red }
+      - { icon: "📄", title: 회의록 자체의 오류, desc: "*입력이 틀리면*\n보고서도 틀림", ex: "입력부터 확인", color: violet }
+    note: "*마지막 단계*는 사람이 읽고 확인합니다"
+
+  - file: p08-6-cards-check.png
+    kicker: 08-6 · 운영 점검표
+    layout: cards
+    columns: 3
+    title: "*주기적으로* 이 *여섯 가지*를 봅니다"
+    subtitle: 운영 점검표
+    cards:
+      - { icon: "📒", title: 로그, desc: "*fail·blocked*가\n늘었나", ex: "원인은?", color: violet }
+      - { icon: "💵", title: 비용, desc: "*갑자기 늘지*\n않았나", ex: "예산 상한 적절한가", color: amber }
+      - { icon: "🧪", title: 평가 세트, desc: "*돌렸나*\n예상 밖 실패는 0인가", ex: "새 실패는 추가", color: cyan }
+      - { icon: "📚", title: 실패 사례, desc: "*새로 발견한 실패*를\n기록했나", ex: "평가 세트에도", color: emerald }
+      - { icon: "🔄", title: 문서·약관, desc: "*바뀌지 않았나*\n확인 날짜 갱신", ex: "11부", color: blue }
+      - { icon: "🙋", title: 사람 승인, desc: "*발행 앞* 승인이\n지켜지나", ex: "외부 영향 단계", color: red }
+    note: "*울타리가 한 번도 작동하지 않는* 것도 이상 신호일 수 있습니다"
