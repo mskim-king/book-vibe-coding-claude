@@ -2993,3 +2993,15 @@ diagrams:
       - { icon: "⏱️", title: "자동으로?", desc: "*정해진 시점*에\n자동 실행", color: amber, ex: "훅" }
       - { icon: "🔒", title: "막아야 하나?", desc: "*허용·거부*를\n강제", color: emerald, ex: "권한(deny)" }
     note: "*절대 하지 마*는 권한(deny), *항상 해*는 훅, *이렇게 해 줘*는 지침입니다"
+
+  - file: p03-2-cards-folders.png
+    kicker: 03-2 · 설정 파일은 어느 폴더에
+    layout: cards
+    columns: 3
+    title: "*설정 파일*은 *폴더마다* 자리가 있습니다"
+    subtitle: 어디에 두느냐에 따라 적용 대상이 달라집니다
+    cards:
+      - { icon: "🏠", title: "내 홈 폴더 ~/.claude/", desc: "*나의 모든 프로젝트*\n공유 안 함", ex: "settings.json", color: violet }
+      - { icon: "📁", title: "프로젝트 .claude/", desc: "*이 프로젝트의 모두*\n커밋해서 공유", ex: "settings.json", color: cyan }
+      - { icon: "🙋", title: "프로젝트 .claude/ (로컬)", desc: "*나만*, 이 프로젝트에서\n공유 안 함", ex: "settings.local.json", color: amber }
+    note: "*관리(조직) 설정*의 폴더 위치는 확인하지 못했습니다 — 조직 관리자가 아니면 신경 쓰지 않아도 됩니다"
