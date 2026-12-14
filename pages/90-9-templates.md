@@ -83,6 +83,7 @@ CLAUDE.local.md
 - 스킬: E(스킬 레시피)의 기본 틀 또는 `code/skill_demo/good/meeting-notes/SKILL.md`
 - 서브에이전트: F의 `readonly-reviewer.md`(`tools`를 필요한 것만)
 - 에이전트 설계 카드: F의 `blog_agent.json`
+- 유형별 시작 뼈대(지도·지침·설정·스킬 2개): `python code/03_scaffold.py --type web|python|writing --out ./내폴더`(03-7)
 
 ## 6. MCP 서버 연결(04-2)
 
@@ -125,3 +126,4 @@ claude mcp add notes --scope project --env NOTES_ROOT=./notes -- python code/mcp
 - 03-1. 🟢 프로젝트 첫 세팅: 처음 5분 체크리스트
 - 09-3. 🔴 팀에서 쓰기: 규칙 공유·코드 리뷰·운영
 - 07-4. 🔴 훅과 자동 검사
+- 03-7. 🟡 프로젝트 구성 만들기: 유형별 폴더·지침·스킬 한 번에 세팅
