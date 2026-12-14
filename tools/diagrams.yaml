@@ -3005,3 +3005,18 @@ diagrams:
       - { icon: "📁", title: "프로젝트 .claude/", desc: "*이 프로젝트의 모두*\n커밋해서 공유", ex: "settings.json", color: cyan }
       - { icon: "🙋", title: "프로젝트 .claude/ (로컬)", desc: "*나만*, 이 프로젝트에서\n공유 안 함", ex: "settings.local.json", color: amber }
     note: "*관리(조직) 설정*의 폴더 위치는 확인하지 못했습니다 — 조직 관리자가 아니면 신경 쓰지 않아도 됩니다"
+
+  - file: p03-1-cards-folder.png
+    kicker: 03-1 · 세팅 뒤의 폴더
+    layout: cards
+    columns: 3
+    title: "*세팅이 끝난* 프로젝트 폴더의 모습"
+    subtitle: 여섯 가지 점검 항목이 폴더에서는 이렇게 보입니다
+    cards:
+      - { icon: "🗂️", title: ".git/", desc: "*되돌릴 안전망*\ngit init", ex: "점검 1", color: violet }
+      - { icon: "📄", title: CLAUDE.md, desc: "*매 세션 읽는 안내*\n200줄 이하 권장", ex: "점검 2", color: cyan }
+      - { icon: "⚙️", title: ".claude/settings.json", desc: "*올바른 JSON*\n+ deny 규칙", ex: "점검 3·6", color: amber }
+      - { icon: "🙈", title: .gitignore, desc: "*Git이 무시할 목록*", ex: "점검 4·5", color: emerald }
+      - { icon: "🔑", title: .env, desc: "*비밀 값(가상)*\nGit 무시 + 읽기 거부", ex: "점검 4·6", color: red }
+      - { icon: "🙋", title: ".claude/settings.local.json", desc: "*나만의 설정*\nGit 무시", ex: "점검 5", color: blue }
+    note: "*비밀 파일*은 Git에도, 클로드에게도 보이지 않게 막아 둡니다"
