@@ -3080,3 +3080,71 @@ diagrams:
       - { icon: "🌐", title: 브라우저·웹 가져오기, desc: "*위험 높음*\n웹 글이 지시로 작용할 수 있음", ex: "프롬프트 주입", color: red }
       - { icon: "🧹", title: 쓰지 않는 서버, desc: "*끄거나 지우기*", ex: "claude mcp remove", color: blue }
     note: "*모르는 항목이 하나라도 있으면* 연결하지 말고 공식 문서부터 읽습니다"
+
+  - file: p05-1-flow-path.png
+    kicker: 05-1 · 스킬이 쓰이는 길
+    layout: flow
+    title: "*설명*은 항상, *본문*은 부를 때만"
+    subtitle: 스킬이 컨텍스트에 올라가는 순서 (공식 스킬 문서 기준)
+    steps:
+      - { icon: "📋", title: 설명 목록, desc: "*설명*은 항상\n목록에 올라 있음", color: violet, ex: "예산: 창의 1% 규모" }
+      - { icon: "🎯", title: 부르기, desc: "*요청이 설명과 맞으면*\n자동, 또는 직접", color: amber, ex: "/스킬이름" }
+      - { icon: "📖", title: 본문 올라감, desc: "*호출될 때*\n본문이 올라감", color: cyan, ex: "SKILL.md 본문" }
+      - { icon: "📌", title: 이후에도 남음, desc: "*다음 턴에도*\n본문이 남음", color: emerald, ex: "압축 시 최근 호출분 재첨부" }
+    note: "그래서 *설명은 짧고 분명하게*, 본문은 필요한 만큼만 씁니다"
+
+  - file: p05-2-cards-folders.png
+    kicker: 05-2 · 스킬 폴더의 모습
+    layout: cards
+    columns: 3
+    title: "*스킬 하나*는 *폴더 하나*입니다"
+    subtitle: 첫 스킬 meeting-notes 의 폴더와 파일
+    cards:
+      - { icon: "📁", title: ".claude/skills/", desc: "*프로젝트 스킬의 자리*\n커밋해서 팀과 공유", ex: "05-5에서 자세히", color: violet }
+      - { icon: "📂", title: meeting-notes/, desc: "*폴더 이름*이\n기본 스킬 이름(name 생략 시)", ex: "/meeting-notes", color: cyan }
+      - { icon: "📄", title: SKILL.md, desc: "*필수 파일*\n머리말은 첫 줄 ---에서 시작", ex: "머리말 + 본문", color: amber }
+      - { icon: "🏷️", title: description, desc: "*무엇을 하고*\n*언제 쓰는지*", ex: "권장 항목", color: emerald }
+      - { icon: "🙋", title: "disable-model-invocation", desc: "true면 *사람이*\n/이름으로만 호출", ex: "기본 false", color: blue }
+      - { icon: "🔧", title: allowed-tools, desc: "호출된 동안\n*묻지 않고 쓸 도구*", ex: "05-5의 위험 참고", color: red }
+    note: "*SKILL.md 하나*만 있으면 스킬이 됩니다"
+
+  - file: p05-3-flow-order.png
+    kicker: 05-3 · 스킬 고르는 순서
+    layout: flow
+    title: "*내 일*에서 시작해 *스킬*을 고릅니다"
+    subtitle: 다섯 걸음 (이 책의 권장 순서)
+    steps:
+      - { icon: "✍️", title: 내 일 적기, desc: "*한 문장*으로\n적어 보기", color: violet, ex: "매주 회의 메모 정리" }
+      - { icon: "🤔", title: 스킬이 맞나, desc: "연결은 *MCP*\n자동 실행은 *훅*", color: amber, ex: "05-1의 표" }
+      - { icon: "🔎", title: 후보 찾기, desc: "*직접 만들기* → 공식 저장소\n→ 그 밖의 출처", color: cyan, ex: "신뢰도 순서" }
+      - { icon: "📖", title: 읽고 시험, desc: "*내용을 읽고*\n시험 폴더에서 실행", color: emerald, ex: "중요 파일 없는 폴더" }
+      - { icon: "🗒️", title: 기록하기, desc: "*어디서·언제*\n확인했는지", color: blue, ex: "05-5 참고" }
+    note: "*읽어 보지 않은 스킬*은 쓰지 않습니다"
+
+  - file: p05-4-cards-layout.png
+    kicker: 05-4 · 스킬 파일 나누기
+    layout: cards
+    columns: 3
+    title: "*본문은 짧게*, 나머지는 *파일로 나눕니다*"
+    subtitle: pdf/ 스킬 폴더의 예 (공식 모범 사례의 배치)
+    cards:
+      - { icon: "📄", title: SKILL.md, desc: "*개요와 길 안내*\n본문 500줄 이하", ex: "넘기면 파일 나누기", color: violet }
+      - { icon: "📝", title: FORMS.md, desc: "*양식 작업* 안내", ex: "SKILL.md에서 연결", color: cyan }
+      - { icon: "📚", title: reference.md, desc: "*상세 참고*\nSKILL.md에서 한 단계 깊이", ex: "100줄 넘으면 목차", color: amber }
+      - { icon: "🧩", title: examples.md, desc: "*구체적인 예시*", ex: "추상적이지 않게", color: emerald }
+      - { icon: "⚙️", title: scripts/, desc: "*실행 스크립트*\n깨지기 쉬운 일은 정해진 스크립트", ex: "문제를 직접 해결", color: blue }
+      - { icon: "🏷️", title: 이름 규칙, desc: "*64자 이하*\n소문자·숫자·하이픈", ex: "claude·anthropic 불가", color: red }
+    note: "*본문은 호출 후 계속 남으므로* 짧게 씁니다"
+
+  - file: p05-5-flow-check.png
+    kicker: 05-5 · 가져오기 전 점검
+    layout: flow
+    title: "*외부 스킬*은 *읽고 시험한 뒤* 씁니다"
+    subtitle: 외부 스킬·플러그인 점검 순서 (공식 안내와 이 책의 권장)
+    steps:
+      - { icon: "🔍", title: 출처 확인, desc: "*만든 사람·저장소*\n라이선스", color: violet, ex: "신뢰할 수 있는가" }
+      - { icon: "📖", title: 내용 읽기, desc: "*SKILL.md*와\n스크립트 전체", color: cyan, ex: "플러그인: hooks.json 등" }
+      - { icon: "🔧", title: 권한 확인, desc: "*allowed-tools*\n동적 주입·hooks", color: amber, ex: "묻지 않고 실행되는 것" }
+      - { icon: "🧪", title: 시험 폴더, desc: "*중요한 파일이 없는*\n폴더에서 실행", color: emerald, ex: "먼저 써 보기" }
+      - { icon: "🗒️", title: 기록·정리, desc: "*출처·날짜* 기록\n안 쓰면 제거", color: blue, ex: "claude plugin uninstall" }
+    note: "*플러그인은 코드를 실행할 수 있습니다* — 설치 전에 믿을 수 있는지 확인하세요"
