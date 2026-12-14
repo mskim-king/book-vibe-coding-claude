@@ -29,6 +29,10 @@
 | `.claude/skills/<이름>/SKILL.md` | 되풀이하는 일의 절차 | 유형별 2개로 시작 |
 | `.gitignore` | `.env`, `settings.local.json` 제외 | 비밀 정보 보호 |
 
+뼈대가 갖춰지면 클로드는 아래 순서로 일합니다(이 책이 정리한 흐름이며, 실제 동작은 요청과 설정에 따라 달라질 수 있습니다).
+
+![구조가 일하는 순서 — 흐름](../assets/p03-7-flow-structure.png)
+
 ## 2. 유형별로 어떤 스킬을 만들까
 
 ![유형별 뼈대 — 카드](../assets/p03-7-cards-types.png)

@@ -2969,3 +2969,15 @@ diagrams:
     series:
       - { name: 총 입력 토큰, data: [143940, 35947], color: violet }
     note: "*같은 질문*의 총 입력 토큰입니다. 값은 *내 환경에서 다릅니다*"
+
+  - file: p03-7-flow-structure.png
+    kicker: 03-7 · 구조가 일하는 순서
+    layout: flow
+    title: "*한 번 적어 두면* 이렇게 흘러갑니다"
+    subtitle: 프로젝트 구조가 일하는 순서 (파이썬 프로젝트 예시)
+    steps:
+      - { icon: "🗺️", title: 지도 읽기, desc: "*CLAUDE.md*를\n먼저 읽음", color: violet, ex: "폴더·테스트 명령" }
+      - { icon: "🧩", title: 스킬 고르기, desc: "*설명 문구*로\n알맞은 스킬", color: amber, ex: "run-tests" }
+      - { icon: "🛠️", title: 작업하기, desc: "*코드 폴더* 안에서\n수정", color: cyan, ex: "app/ledger.py" }
+      - { icon: "✅", title: 확인하기, desc: "*테스트 실행*\n결과 보고", color: emerald, ex: "python -m unittest" }
+    note: "지도에 적힌 내용은 *매번 다시 찾지 않습니다*"
