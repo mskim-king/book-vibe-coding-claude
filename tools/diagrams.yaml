@@ -2981,3 +2981,15 @@ diagrams:
       - { icon: "🛠️", title: 작업하기, desc: "*코드 폴더* 안에서\n수정", color: cyan, ex: "app/ledger.py" }
       - { icon: "✅", title: 확인하기, desc: "*테스트 실행*\n결과 보고", color: emerald, ex: "python -m unittest" }
     note: "지도에 적힌 내용은 *매번 다시 찾지 않습니다*"
+
+  - file: p03-5-flow-roles.png
+    kicker: 03-5 · 부품 고르는 순서
+    layout: flow
+    title: "*하고 싶은 일*에 따라 *부품*을 고릅니다"
+    subtitle: 왼쪽부터 차례로 물어보면 알맞은 부품이 보입니다 (이 책의 정리)
+    steps:
+      - { icon: "📖", title: "알려 줄 일?", desc: "*사실·절차*를\n알려 주기", color: violet, ex: "지침·스킬" }
+      - { icon: "🔌", title: "연결할 일?", desc: "*외부 도구·자료*를\n연결", color: cyan, ex: "MCP" }
+      - { icon: "⏱️", title: "자동으로?", desc: "*정해진 시점*에\n자동 실행", color: amber, ex: "훅" }
+      - { icon: "🔒", title: "막아야 하나?", desc: "*허용·거부*를\n강제", color: emerald, ex: "권한(deny)" }
+    note: "*절대 하지 마*는 권한(deny), *항상 해*는 훅, *이렇게 해 줘*는 지침입니다"
