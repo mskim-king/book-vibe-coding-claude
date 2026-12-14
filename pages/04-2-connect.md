@@ -30,6 +30,10 @@
 | 환경 변수 | `-e KEY=값` 또는 `--env KEY=값` |
 | 범위 | `-s` 또는 `--scope` (`local`·`user`·`project`, 기본 `local`) |
 
+추가 명령의 형식을 그림으로 정리하면 다음과 같습니다.
+
+![서버 추가 명령 — 카드](../assets/p04-2-cards-add.png)
+
 - `--` 앞은 클로드의 옵션, 뒤는 서버를 실행하는 명령입니다.
 - SSE(`--transport sse`)는 deprecated이며 가능하면 HTTP를 씁니다(공식 문서).
 - JSON으로 한 번에 넣는 `claude mcp add-json`과, Claude Desktop 설정을 가져오는 `claude mcp add-from-claude-desktop`도 있습니다(`claude mcp --help` 확인).
