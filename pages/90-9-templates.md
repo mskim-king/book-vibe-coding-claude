@@ -18,6 +18,10 @@
 
 [TOC]
 
+최소 구성을 그림으로 정리하면 다음과 같습니다.
+
+![템플릿 최소 구성 — 카드](../assets/p90-9-cards-min.png)
+
 ## 1. `.gitignore`(`code/team_demo/good/.gitignore`)
 
 ```text
