@@ -3428,3 +3428,52 @@ diagrams:
       - { icon: "👥", title: 팀·서비스 코드, desc: "*①~⑦ 모두*", ex: "필수 검사로 관문 강제", color: emerald }
       - { icon: "🔒", title: 보안 관련, desc: "*①~⑦ + 전문가 검토*", ex: "보안 보증은 안 함", color: blue }
     note: "*모든 겹을 한꺼번에* 들이지 않고 위험에 맞춰 단계적으로 늘립니다"
+
+  - file: p10-1-cards-repeat.png
+    kicker: 10-1 · 같은 실수가 반복될 때
+    layout: cards
+    columns: 2
+    title: "*같은 실수*가 *반복*되는 네 가지 이유"
+    subtitle: 원인과 해법
+    cards:
+      - { icon: "💬", title: 규칙이 대화에만 있음, desc: "반복되는 규칙은\n*CLAUDE.md에 한 줄로*", ex: "03부", color: violet }
+      - { icon: "🗑️", title: 틀린 시도가 쌓임, desc: "두 번 고쳐도 안 되면\n*/clear 후 다시 쓰기*", ex: "10-2", color: cyan }
+      - { icon: "⛔", title: 말로만 부탁함, desc: "*권한 deny 규칙이나\n훅*으로 막기", ex: "07-4, 09-2", color: red }
+      - { icon: "📦", title: 한 번에 너무 많이, desc: "*한 가지씩*\n계획 먼저", ex: "09-1", color: amber }
+    note: "*어기면 안 되는 것*은 말이 아니라 도구가 막게 합니다"
+
+  - file: p10-1-cards-reset.png
+    kicker: 10-1 · 마지막 수단
+    layout: cards
+    columns: 3
+    title: "*초기화* 전에 *무엇이 사라지는지* 봅니다"
+    subtitle: 초기화 세 가지 (공식 문서가 안내하는 명령)
+    cards:
+      - { icon: "🔑", title: 로그인 초기화, desc: "*/logout*", ex: "사라짐: 로그인 정보", color: emerald }
+      - { icon: "📁", title: 프로젝트 설정, desc: "*rm -rf .claude*\nrm -f .mcp.json", ex: "사라짐: 설정·훅·연결", color: amber }
+      - { icon: "🏠", title: 내 전체 설정, desc: "*rm -rf ~/.claude*\nrm ~/.claude.json", ex: "사라짐: 대화 기록까지", color: red }
+    note: "*지우기 전에 백업*하고, 진단과 --safe-mode를 먼저 시도합니다"
+
+  - file: p10-2-flow-rewrite.png
+    kicker: 10-2 · 막혔을 때의 재작성
+    layout: flow
+    title: "*틀린 점*을 적고 *새 대화*에서 다시 요청합니다"
+    subtitle: 막혔을 때의 재작성 절차
+    steps:
+      - { icon: "✍️", title: 틀린 점 적기, desc: "*지금까지 틀린 점*을\n한 줄로", color: violet, ex: "테스트를 건드렸다" }
+      - { icon: "🧹", title: /clear, desc: "*새 대화*로 시작\n잡음을 지움", color: amber, ex: "이전 시도 삭제" }
+      - { icon: "🔁", title: 다시 요청, desc: "*건드리지 말 것*에 넣고\n빠진 것을 채움", color: cyan, ex: "7가지 중 빠진 것" }
+      - { icon: "🧾", title: 증거로 확인, desc: "*명령 출력*으로\n결과 확인", color: emerald, ex: "말이 아니라 출력" }
+    note: "*길이가 아니라 빠진 요소*를 채웁니다"
+
+  - file: p11-1-flow-trust.png
+    kicker: 11-1 · 계속 믿을 수 있게
+    layout: flow
+    title: "*날짜*를 보고 *원본*에서 확인합니다"
+    subtitle: 이 페이지를 계속 믿을 수 있게 쓰는 법
+    steps:
+      - { icon: "📅", title: 날짜 보기, desc: "*최종 확인*이\n한 달 넘으면 의심", color: violet, ex: "페이지 위쪽" }
+      - { icon: "🔢", title: 내 버전과 비교, desc: "*내 버전이 더 높으면*\n변경 이력 확인", color: amber, ex: "claude --version" }
+      - { icon: "💵", title: 원본에서, desc: "*가격·요금제·한도*는\n공식 페이지에서", color: cyan, ex: "돈이 걸린 정보" }
+      - { icon: "🖥️", title: 내 화면 우선, desc: "*책과 화면이 다르면*\n화면이 맞음", color: emerald, ex: "책이 낡았다고 봄" }
+    note: "*이 책의 값*은 2026-12-13 스냅샷입니다"
