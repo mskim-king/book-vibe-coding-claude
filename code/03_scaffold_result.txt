@@ -1,0 +1,46 @@
+== web (웹페이지): 파일 6개 생성 ==
+  + CLAUDE.md
+  + docs/PROJECT_MAP.md
+  + .claude/settings.json
+  + .gitignore
+  + .claude/skills/page-check/SKILL.md
+  + .claude/skills/copy-style/SKILL.md
+  [OK] CLAUDE.md 7줄 (200줄 이하 권장)
+  [OK] 가져오는 파일이 실제로 있음: ['docs/PROJECT_MAP.md']
+  [OK] settings.json 올바른 JSON + .env deny
+  [OK] .env 가 Git 에서 무시됨
+  [OK] 스킬 copy-style: name·description 형식, '언제 쓰는지' 포함
+  [OK] 스킬 page-check: name·description 형식, '언제 쓰는지' 포함
+  → 6/6 통과
+
+== python (파이썬 스크립트·데이터): 파일 6개 생성 ==
+  + CLAUDE.md
+  + docs/PROJECT_MAP.md
+  + .claude/settings.json
+  + .gitignore
+  + .claude/skills/run-tests/SKILL.md
+  + .claude/skills/data-summary/SKILL.md
+  [OK] CLAUDE.md 7줄 (200줄 이하 권장)
+  [OK] 가져오는 파일이 실제로 있음: ['docs/PROJECT_MAP.md']
+  [OK] settings.json 올바른 JSON + .env deny
+  [OK] .env 가 Git 에서 무시됨
+  [OK] 스킬 data-summary: name·description 형식, '언제 쓰는지' 포함
+  [OK] 스킬 run-tests: name·description 형식, '언제 쓰는지' 포함
+  → 6/6 통과
+
+== writing (문서·글쓰기): 파일 6개 생성 ==
+  + CLAUDE.md
+  + docs/PROJECT_MAP.md
+  + .claude/settings.json
+  + .gitignore
+  + .claude/skills/proofread/SKILL.md
+  + .claude/skills/source-check/SKILL.md
+  [OK] CLAUDE.md 7줄 (200줄 이하 권장)
+  [OK] 가져오는 파일이 실제로 있음: ['docs/PROJECT_MAP.md']
+  [OK] settings.json 올바른 JSON + .env deny
+  [OK] .env 가 Git 에서 무시됨
+  [OK] 스킬 proofread: name·description 형식, '언제 쓰는지' 포함
+  [OK] 스킬 source-check: name·description 형식, '언제 쓰는지' 포함
+  → 6/6 통과
+
+이미 만든 web 폴더에 다시 실행하면 새로 만드는 파일: 0개 (덮어쓰기 없음)
