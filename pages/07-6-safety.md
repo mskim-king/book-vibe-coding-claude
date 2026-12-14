@@ -34,6 +34,10 @@
 | `dontAsk` | **질문이 필요한 호출을 모두 자동 거부**(읽기와 미리 허용된 도구는 실행) |
 | `bypassPermissions` | 질문을 건너뜀(어떤 모드도 자동 승인하지 않는 동작은 제외) |
 
+권한 모드를 그림으로 정리하면 다음과 같습니다.
+
+![권한 모드 — 카드](../assets/p07-6-cards-modes.png)
+
 문서는 `bypassPermissions`에 대해 `.git`·`.claude` 같은 보호 경로 쓰기도 건너뛴다고 설명하며 **"격리된 환경(컨테이너·VM)에서만 쓰라"**고 경고합니다. 조직은 `permissions.disableBypassPermissionsMode`·`disableAutoMode`로 막을 수 있습니다. 모드 이름과 동작은 버전에 따라 바뀌므로 `/permissions`와 최신 문서로 확인하세요(03-4 참고).
 
 ## 3. 규칙을 쓸 때
