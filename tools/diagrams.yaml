@@ -3065,3 +3065,18 @@ diagrams:
       - { icon: "📂", title: "--add-dir", desc: "*접근할 폴더*를 더함", ex: "--add-dir <폴더>", color: blue }
       - { icon: "📄", title: "--settings", desc: "*이번에 쓸* 설정 파일\n또는 JSON", ex: "--settings <파일 또는 JSON>", color: red }
     note: "모델 이름·별칭은 *자주 바뀝니다* — /model 목록과 공식 문서를 먼저 확인하세요"
+
+  - file: p04-5-cards-kinds.png
+    kicker: 04-5 · 서버 종류별 위험
+    layout: cards
+    columns: 3
+    title: "*서버 종류*마다 *위험*이 다릅니다"
+    subtitle: 이 책이 정리한 일반적인 성격 (특정 제품을 평가한 것이 아닙니다)
+    cards:
+      - { icon: "🛠️", title: 내가 만든 읽기 전용, desc: "*위험 낮음*\n코드를 내가 읽음", ex: "04-4의 서버", color: emerald }
+      - { icon: "📁", title: 파일·폴더 접근, desc: "*위험 중간*\n허용 폴더 범위 확인", ex: "쓰기 가능 여부", color: amber }
+      - { icon: "📅", title: 외부 서비스, desc: "*위험 중간~높음*\n토큰 범위 확인", ex: "캘린더·문서·이슈", color: amber }
+      - { icon: "🗄️", title: 데이터베이스, desc: "*위험 높음*\n읽기 전용 계정", ex: "공식 문서 예시", color: red }
+      - { icon: "🌐", title: 브라우저·웹 가져오기, desc: "*위험 높음*\n웹 글이 지시로 작용할 수 있음", ex: "프롬프트 주입", color: red }
+      - { icon: "🧹", title: 쓰지 않는 서버, desc: "*끄거나 지우기*", ex: "claude mcp remove", color: blue }
+    note: "*모르는 항목이 하나라도 있으면* 연결하지 말고 공식 문서부터 읽습니다"
