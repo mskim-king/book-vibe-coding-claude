@@ -3050,3 +3050,18 @@ diagrams:
       - { icon: "📏", title: ".claude/rules/", desc: "*한 영역에만 맞는 규칙*\n따로 모아 두기", ex: "규칙 파일", color: blue }
       - { icon: "🏢", title: 관리 정책, desc: "*조직*이 정한 지침\n운영체제별 위치", ex: "Linux·WSL: /etc/claude-code/CLAUDE.md", color: red }
     note: "작업 폴더와 *그 위쪽 폴더*의 파일을 모두 *이어 붙여* 읽습니다"
+
+  - file: p03-6-cards-places.png
+    kicker: 03-6 · 설정을 어디에 줄까
+    layout: cards
+    columns: 3
+    title: "*같은 설정*도 *어디에 주느냐*가 다릅니다"
+    subtitle: 모델·폴더·설정 파일을 정하는 여섯 가지 자리
+    cards:
+      - { icon: "🚩", title: "claude --model", desc: "*이번 실행에만*\n명령줄 옵션", ex: "claude --model sonnet", color: violet }
+      - { icon: "🧭", title: "/model", desc: "*Enter*는 기본값 저장\n*s*는 이번 세션만", ex: "/model", color: cyan }
+      - { icon: "🌿", title: "환경 변수", desc: "*셸에 설정*\n설정 파일의 model보다 우선", ex: "ANTHROPIC_MODEL", color: amber }
+      - { icon: "⚙️", title: "설정 파일", desc: "*파일에 저장*", ex: "settings.json의 model", color: emerald }
+      - { icon: "📂", title: "--add-dir", desc: "*접근할 폴더*를 더함", ex: "--add-dir <폴더>", color: blue }
+      - { icon: "📄", title: "--settings", desc: "*이번에 쓸* 설정 파일\n또는 JSON", ex: "--settings <파일 또는 JSON>", color: red }
+    note: "모델 이름·별칭은 *자주 바뀝니다* — /model 목록과 공식 문서를 먼저 확인하세요"
