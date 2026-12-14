@@ -2800,3 +2800,89 @@ diagrams:
       caption: 직접
     note: "*읽지 못한 것은 올리지 않습니다*"
 
+
+  # ===== 검증 체계 =====
+  - file: p02-5-comic-verify.png
+    kicker: 02-5 · 확인하기
+    layout: comic
+    columns: 2
+    title: "*다 됐다는 말*은 *증거*가 아닙니다 — 4컷"
+    subtitle: 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 🤖 ✅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*다 됐대요!* 믿어도 되죠?'}
+      caption: 완료?
+    - color: amber
+      scene: 🧪 📄
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*명령과 출력*을 보여 달라고 해요.'}
+      caption: 증거
+    - color: cyan
+      scene: 🔎 📝
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*무엇이 바뀌었는지* 같이 봐요.'}
+      caption: 변경
+    - color: emerald
+      scene: 🙋 ✅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*내가 확인*하고 승인할게요!'}
+      caption: 승인
+    note: "*실행 · 확인 명령 · 변경 내용*, 세 가지를 확인하세요"
+
+  - file: p02-5-cards-checks.png
+    kicker: 02-5 · 확인 세 가지
+    layout: cards
+    columns: 3
+    title: "*코드가 맞는지* 확인하는 세 가지"
+    subtitle: 읽을 줄 몰라도 할 수 있습니다
+    cards:
+      - { icon: "▶️", title: 실행, desc: "*직접 열어 보고 실행*", ex: "눈으로 확인", color: emerald }
+      - { icon: "🧪", title: 확인 명령, desc: "*명령과 출력*을 받기", ex: "python -m unittest -q", color: cyan }
+      - { icon: "🔍", title: 변경 보기, desc: "*무엇이 바뀌었나*", ex: "git diff", color: amber }
+    note: "*테스트 통과 ≠ 정답*입니다. 사람이 마지막으로 확인합니다"
+
+  - file: p09-4-comic-verification.png
+    kicker: 09-4 · 검증 체계
+    layout: comic
+    columns: 2
+    title: "*한 겹의 구멍*을 *다른 겹*이 막습니다 — 4컷"
+    subtitle: 팀의 검증 체계 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 🧪 🕳️
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '테스트는 *통과*했는데 틀렸어요.'}
+      caption: 구멍
+    - color: amber
+      scene: 📜 🧪
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*명세에서 따로* 만든 테스트를 더해요.'}
+      caption: 독립 테스트
+    - color: cyan
+      scene: 🔁 👀
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*쓰지 않은 쪽*이 검토해요.'}
+      caption: 다른 눈
+    - color: emerald
+      scene: 🚦 🙋
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '마지막은 *사람 승인*이에요!'}
+      caption: 승인
+    note: "*위험이 클수록 겹을 늘립니다*"
+
+  - file: p09-4-cards-layers.png
+    kicker: 09-4 · 여섯 겹
+    layout: cards
+    columns: 3
+    title: "*검증 체계*의 겹"
+    subtitle: 공식 문서와 이 책의 실행을 바탕으로 (확인 2026-12-14)
+    cards:
+      - { icon: "📜", title: 기준, desc: "*명세·완료 기준*", ex: "먼저 적기", color: emerald }
+      - { icon: "🧪", title: 자체 테스트, desc: "*AI가 만든* 테스트", ex: "통과 확인", color: cyan }
+      - { icon: "📏", title: 독립 테스트, desc: "*명세에서 따로* 만든", ex: "사람이 작성", color: amber }
+      - { icon: "🔍", title: 변경 범위, desc: "*테스트를 고쳤나*", ex: "diff·해시", color: pink }
+      - { icon: "👀", title: 다른 눈, desc: "*쓰지 않은 쪽*이 검토", ex: "/code-review", color: violet }
+      - { icon: "🚦", title: CI와 승인, desc: "*자동 관문 + 사람*", ex: "Actions·PR", color: emerald }
+    note: "*통과는 보증이 아닙니다.* 줄일 뿐입니다"

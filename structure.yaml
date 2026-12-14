@@ -42,6 +42,7 @@ chapters:
       - { slug: iterate, title: "🟢 결과 확인과 수정 반복", tags: [기본기] }
       - { slug: git,     title: "🟡 파일·폴더·Git 기초: 되돌리는 안전망", tags: [기본기, Git] }
       - { slug: github,  title: "🟡 GitHub에 올리고 협업하기", tags: [기본기, GitHub] }
+      - { slug: verify,  title: "🟢 만든 코드가 맞는지 확인하기: 실행·테스트·변경 내용", tags: [기본기, 검증] }
 
   - id: "03"
     slug: setup
@@ -120,6 +121,7 @@ chapters:
       - { slug: big,       title: "🔴 큰 프로젝트 다루기: 계획 먼저, 나눠서 진행, 검토", tags: [프로젝트] }
       - { slug: security,  title: "🔴 보안과 비밀 정보: 키 관리, 외부 도구 신뢰", tags: [보안] }
       - { slug: team,      title: "🔴 팀에서 쓰기: 규칙 공유·코드 리뷰·운영", tags: [팀] }
+      - { slug: verification, title: "🔴 검증 체계 만들기: 여러 겹으로 확인하는 법", tags: [검증, 팀] }
 
   - id: "10"
     slug: stuck
