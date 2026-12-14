@@ -64,6 +64,10 @@
 | `dontAsk` | 원래 물어봐야 할 일을 모두 자동으로 거부합니다 |
 | `bypassPermissions` | 권한 확인을 건너뜁니다 |
 
+모드 이름과 동작을 그림으로 정리하면 다음과 같습니다.
+
+![권한 모드 — 카드](../assets/p01-4-cards-modes.png)
+
 모드는 **Shift+Tab**으로 바꿉니다. 기본(default) → acceptEdits → plan 순으로 돌고, 환경에 따라 bypassPermissions와 auto가 더 나옵니다.
 
 [[TIP("초급은 default 모드로 시작하세요")]]
@@ -83,6 +87,10 @@
 | 로그인 바꾸기 | `/login` |
 | **종료** | `/exit` 또는 `Ctrl+D` 두 번 |
 | 터미널에서 **이어 하기** | `claude -c` (가장 최근 대화), `claude -r` (이전 대화 고르기) |
+
+키 조합을 그림으로 정리하면 다음과 같습니다.
+
+![멈추고 되돌리고 끝내는 키 — 카드](../assets/p01-4-cards-keys.png)
 
 입력창에 `/`를 치면 쓸 수 있는 명령과 스킬 목록이 나오고, `Tab`으로 자동 완성, `↑`로 이전 입력을 불러옵니다.
 
