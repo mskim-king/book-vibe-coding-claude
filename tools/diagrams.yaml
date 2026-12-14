@@ -3477,3 +3477,66 @@ diagrams:
       - { icon: "💵", title: 원본에서, desc: "*가격·요금제·한도*는\n공식 페이지에서", color: cyan, ex: "돈이 걸린 정보" }
       - { icon: "🖥️", title: 내 화면 우선, desc: "*책과 화면이 다르면*\n화면이 맞음", color: emerald, ex: "책이 낡았다고 봄" }
     note: "*이 책의 값*은 2026-12-13 스냅샷입니다"
+
+  - file: p04-1-cards-roles.png
+    kicker: 04-1 · 누가 누구인가
+    layout: cards
+    columns: 3
+    title: "*호스트*와 *클라이언트*와 *서버*"
+    subtitle: MCP 공식 아키텍처 문서의 세 역할
+    cards:
+      - { icon: "🖥️", title: 호스트, desc: "*MCP 클라이언트*를\n조율하는 AI 애플리케이션", ex: "Claude Code", color: violet }
+      - { icon: "🔌", title: 클라이언트, desc: "*서버와 연결*을 유지하며\n맥락을 가져옴", ex: "서버마다 하나씩", color: cyan }
+      - { icon: "🗄️", title: 서버, desc: "*클라이언트에 맥락*을\n제공하는 프로그램", ex: "내 컴퓨터 또는 원격", color: amber }
+    note: "*호스트는 서버 하나당* 클라이언트 하나를 만듭니다"
+
+  - file: p04-1-cards-when.png
+    kicker: 04-1 · 언제 MCP를 쓰나
+    layout: cards
+    columns: 2
+    title: "*연결*이 필요할 때 *MCP*를 씁니다"
+    subtitle: 상황별로 알맞은 방법 (이 책의 정리)
+    cards:
+      - { icon: "📋", title: 매번 필요한 사실, desc: "*지침*으로 둡니다", ex: "CLAUDE.md, 03-3", color: violet }
+      - { icon: "📜", title: 긴 절차, desc: "*스킬*로 만듭니다", ex: "5부", color: cyan }
+      - { icon: "🔌", title: 외부 도구·데이터 연결, desc: "*MCP*를 씁니다", ex: "기본으로 못 하는 연결", color: emerald }
+      - { icon: "⏰", title: 정해진 시점에 자동 실행, desc: "*훅*을 씁니다", ex: "7부", color: amber }
+    note: "*내 폴더의 파일*만 다루는 일은 MCP 없이도 됩니다"
+
+  - file: p04-2-cards-add.png
+    kicker: 04-2 · 추가하는 명령
+    layout: cards
+    columns: 2
+    title: "*한 줄*로 서버를 *추가*합니다"
+    subtitle: claude mcp add 의 형식 (공식 문서)
+    cards:
+      - { icon: "🌐", title: 원격(HTTP), desc: "*--transport http*\n이름과 주소", ex: "SSE는 deprecated", color: violet }
+      - { icon: "💻", title: 내 컴퓨터(stdio), desc: "*이름* -- 명령 인자\n-- 앞은 클로드 옵션", ex: "-- 뒤는 서버 실행", color: cyan }
+      - { icon: "🔧", title: 환경 변수, desc: "*-e KEY=값*\n또는 --env", ex: "이름을 먼저 쓰기", color: amber }
+      - { icon: "📍", title: 범위, desc: "*-s 또는 --scope*\nlocal·user·project", ex: "기본은 local", color: emerald }
+    note: "*--env 바로 뒤*에 이름을 두면 이름이 환경 변수로 읽힙니다"
+
+  - file: p04-3-flow-write.png
+    kicker: 04-3 · 쓰기·삭제를 맡길 때
+    layout: flow
+    title: "*계획*부터, *삭제*는 마지막에"
+    subtitle: 쓰기·삭제를 맡기고 싶을 때의 순서
+    steps:
+      - { icon: "🗒️", title: 계획만, desc: "*무엇을 어디로*\n목록만 보여 달라고", color: violet, ex: "실행하지 않음" }
+      - { icon: "👀", title: 사람이 읽고, desc: "*목록을 읽고*\n고칩니다", color: amber, ex: "사람의 확인" }
+      - { icon: "💾", title: Git으로 저장, desc: "*저장한 뒤*\n작은 범위부터", color: cyan, ex: "02-3" }
+      - { icon: "🗑️", title: 삭제는 마지막, desc: "*되살릴 방법*과\n함께", color: red, ex: "휴지통 같은 방법" }
+    note: "*잘못되면 되돌리기 어렵기* 때문에 순서를 지킵니다"
+
+  - file: p04-4-cards-safety.png
+    kicker: 04-4 · 만들 때의 안전 규칙
+    layout: cards
+    columns: 2
+    title: "*서버*를 만들 때 *지킬 것*"
+    subtitle: 안전 규칙 네 가지
+    cards:
+      - { icon: "📁", title: 범위를 코드로, desc: "*폴더·도메인·행위*를\n코드로 제한", ex: "판단에 맡기지 않음", color: violet }
+      - { icon: "👁️", title: 읽기 전용부터, desc: "*쓰기*는 확인 단계를\n둔 뒤에", ex: "처음엔 읽기만", color: cyan }
+      - { icon: "🔑", title: 비밀은 환경 변수, desc: "*코드에 적지 않고*\n환경 변수로", ex: "NOTES_ROOT처럼", color: amber }
+      - { icon: "💉", title: 주입 위험 가정, desc: "외부 글을 읽으면\n*도구 범위를 줄임*", ex: "웹·메일", color: red }
+    note: "*허용 범위*는 코드로 막는 것이 가장 중요합니다"
