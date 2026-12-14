@@ -3778,3 +3778,51 @@ diagrams:
       - { icon: "✅", title: good 구현, desc: "구현 쪽 테스트(2개) *통과*\n명세 테스트(5개)도 *통과*", ex: "둘 다 통과", color: emerald }
       - { icon: "⚠️", title: weak 구현(가상), desc: "구현 쪽 테스트 *통과*\n명세 테스트는 *실패*", ex: "1,2000을 받아들임", color: red }
     note: "*명세에서 따로 만든 테스트*로 봐야 틀린 코드가 드러납니다"
+
+  - file: p00-1-cards-promise.png
+    kicker: 00-1 · 이 책의 약속
+    layout: cards
+    columns: 3
+    title: "이 책의 *약속 다섯 가지*"
+    subtitle: 독자에게 의미하는 것
+    cards:
+      - { icon: "📅", title: 날짜를 적습니다, desc: "*공식 문서*로 확인하고\n날짜를 적습니다", ex: "📅 최종 확인", color: violet }
+      - { icon: "🙅", title: 모르면 쓰지 않음, desc: "못 본 것은 *확인하지 못함*\n짐작은 *추정*", ex: "표시로 구분", color: cyan }
+      - { icon: "🧪", title: 직접 실행한 결과만, desc: "*가상 데이터*나\n테스트용 저장소로 실행", ex: "측정한 숫자만", color: emerald }
+      - { icon: "🙋", title: 사람이 승인, desc: "발행·삭제·외부 전송은\n*사람이 확인*", ex: "되돌리기 어려운 일", color: amber }
+      - { icon: "🔒", title: 약관과 안전, desc: "*약관 우회*는 안내하지 않고\n*비밀 정보*는 쓰지 않음", ex: "키·비밀번호", color: red }
+    note: "*확인하지 못한 것*은 쓰지 않습니다"
+
+  - file: p00-1-cards-numbers.png
+    kicker: 00-1 · 번호 읽는 법
+    layout: cards
+    columns: 3
+    title: "번호는 *부-순번*으로 읽습니다"
+    subtitle: 위키독스 목차 기준
+    cards:
+      - { icon: "🔢", title: 부-순번, desc: "*03-2*는 3부의\n두 번째 페이지", ex: "03-2", color: violet }
+      - { icon: "📚", title: 부록, desc: "*다시 찾아오는 곳*\nA~J 열 개", ex: "90-1 ~ 90-10", color: amber }
+      - { icon: "🧰", title: 하네스, desc: "클로드가 일하는\n*작업 환경 전체*", ex: "3부에서 설명", color: cyan }
+    note: "*하네스*를 지금 몰라도 괜찮습니다"
+
+  - file: p00-2-flow-first.png
+    kicker: 00-2 · 완전 처음 첫 행동
+    layout: flow
+    title: "🌱 *완전 처음*의 *첫 행동 3가지*"
+    subtitle: 01-2 → 01-3 → 02-1
+    steps:
+      - { icon: "🧰", title: 준비 마치기, desc: "*01-2*를 따라\n준비를 마칩니다", color: violet, ex: "01-2" }
+      - { icon: "🌐", title: 첫 프로그램, desc: "*01-3*으로 첫\n프로그램을 만듭니다", color: cyan, ex: "01-3" }
+      - { icon: "📝", title: 다시 써 보기, desc: "*02-1의 요청 틀*로\n같은 요청을 다시", color: emerald, ex: "02-1" }
+    note: "*4부 이후*는 필요해질 때 읽습니다"
+
+  - file: p00-2-flow-work.png
+    kicker: 00-2 · 업무 자동화 첫 행동
+    layout: flow
+    title: "💼 *업무 자동화*의 *첫 행동 3가지*"
+    subtitle: 한 줄 적기 → 레시피 → 요청 틀
+    steps:
+      - { icon: "✍️", title: 일 적기, desc: "*주 1회 이상* 하는 일을\n한 줄로 적습니다", color: violet, ex: "한 줄" }
+      - { icon: "🍳", title: 레시피 따라 하기, desc: "*04-3* 레시피 중\n가장 가까운 것", color: cyan, ex: "04-3" }
+      - { icon: "📋", title: 요청 틀 고치기, desc: "*부록 B*의 요청 틀을\n내 일에 맞게", color: emerald, ex: "부록 B" }
+    note: "*결과를 사람이 확인*하는 단계를 둡니다"
