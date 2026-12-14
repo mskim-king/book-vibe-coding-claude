@@ -55,6 +55,7 @@ chapters:
       - { slug: permissions, title: "🟡 권한과 승인 모드", tags: [설정, 안전] }
       - { slug: harness,     title: "🔴 하네스 한눈에: 지침·스킬·MCP·훅·권한의 맞물림", tags: [설정, 하네스] }
       - { slug: etc,         title: "🟡 기타 설정 모음", tags: [설정] }
+      - { slug: scaffold,    title: "🟡 프로젝트 구성 만들기: 유형별 폴더·지침·스킬 한 번에 세팅", tags: [설정, 스킬], template: code }
 
   - id: "04"
     slug: mcp
@@ -88,6 +89,7 @@ chapters:
       - { slug: saving,   title: "🟡 절약 기법: 지침·범위·대화 나누기·요약", tags: [토큰] }
       - { slug: limits,   title: "🟡 모델·한도·비용 관리", tags: [토큰, 비용] }
       - { slug: measure,  title: "🔴 직접 측정: 같은 일을 방식만 바꿔 비교", tags: [토큰, 측정], template: code }
+      - { slug: reuse,    title: "🟡 같은 질문 되풀이 낭비 없애기: 한 번 적고 재사용하는 구성", tags: [토큰, 측정], template: code }
 
   - id: "07"
     slug: agents
