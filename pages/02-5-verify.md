@@ -107,6 +107,14 @@ python code/verify_demo/spec_tests.py code/verify_demo/weak
 
 팀·큰 프로젝트에서는 한 가지 확인으로 부족합니다. **여러 겹의 검증 체계**는 09-4로 가세요.
 
+<!-- crosslinks:start -->
+[[TIP("📚 시리즈 함께 보기")]]
+
+- 『깃허브 사용법 총정리』 [06-3. 🔴 AI가 만든 변경 확인하기: diff·테스트·리뷰](https://wikidocs.net/517054) — AI가 만든 변경을 diff·테스트·리뷰로 확인하는 방법을 자세히 봅니다
+
+[[/TIP]]
+<!-- crosslinks:end -->
+
 ## 근거·출처
 
 | 구분 | 출처 | 위치 | 비고 |

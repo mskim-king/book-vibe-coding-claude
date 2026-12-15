@@ -1,6 +1,8 @@
 # 시리즈 교차 링크 — 이 파일을 고치고 python generate.py 실행
-# 이 책에는 아직 교차 링크가 없습니다. 다른 책으로 가는 링크가 필요하면 아래 형식으로 추가합니다.
-#   pages:
-#     03-1-first-setup:
-#       - to: [{ book: ai, id: 496195, chapter: '05', why: 이유 }]
-pages: {}
+pages:
+  02-3-git:
+    - to: [{ book: github, id: 517035, chapter: '02', why: 실수를 되돌리는 방법을 증상별로 자세히 봅니다 }]
+  02-4-github:
+    - to: [{ book: github, id: 517797, chapter: '09', why: 바이브코딩·팀·보안 등 목적별로 먼저 챙길 깃허브 정보를 봅니다 }]
+  02-5-verify:
+    - to: [{ book: github, id: 517054, chapter: '06', why: AI가 만든 변경을 diff·테스트·리뷰로 확인하는 방법을 자세히 봅니다 }]
