@@ -35,9 +35,9 @@
 | 11. 최신 동향 | 빠르게 바뀌는 기능·가격·한도·설치 방법의 변화를 직접 확인한 것만 날짜와 함께 기록합니다. |
 | 90. 부록 | 다시 찾아오는 곳. 치트시트, 레시피, 막힘 사전, 체크리스트, 용어집, 시작 템플릿, 스킬 목록을 모았습니다. |
 
-## 「AI 시대 데이터 실무 7부작」 시리즈
+## 「AI 시대 데이터 실무 8부작」 시리즈
 
-시리즈 전체 소개: [AI 시대 데이터 실무 7부작](https://wikidocs.net/wiki/9013/)
+시리즈 전체 소개: [AI 시대 데이터 실무 8부작](https://wikidocs.net/wiki/9013/)
 
 - [AI 300% 활용법](https://wikidocs.net/book/22293)
 - [가명정보 A to Z](https://wikidocs.net/book/22299)
@@ -45,6 +45,7 @@
 - [LLM × 온톨로지 무엇을 해야할까?](https://wikidocs.net/book/22298)
 - [영화 속 AI 비서, 내 컴퓨터에 들이기](https://wikidocs.net/book/22536)
 - [깃허브 사용법 총정리: 기본 명령부터 Actions·Copilot·Codespaces까지](https://wikidocs.net/book/22610)
+- [클로드 스킬로 일 잘하기](https://wikidocs.net/book/22639)
 
 ## 저자
 
