@@ -71,6 +71,8 @@ chapters:
       - { slug: harness,     title: "🔴 하네스 한눈에: 지침·스킬·MCP·훅·권한의 맞물림", tags: [설정, 하네스] }
       - { slug: etc,         title: "🟡 기타 설정 모음", tags: [설정] }
       - { slug: scaffold,    title: "🟡 프로젝트 구성 만들기: 유형별 폴더·지침·스킬 한 번에 세팅", tags: [설정, 스킬], template: code }
+      - { slug: roadmap,     title: "🟢 첫 설정 로드맵: 무엇부터, 어디까지", tags: [설정, 로드맵] }
+      - { slug: hook-recipes, title: "🟡 훅 레시피: 알림·자동 포맷·보호 파일·압축 후 재주입", tags: [설정, 훅] }
 
   - id: "04"
     slug: mcp
@@ -93,6 +95,7 @@ chapters:
       - { slug: by-use,    title: "🟡 용도별로 스킬 고르기", tags: [스킬, 선택] }
       - { slug: design,    title: "🔴 좋은 스킬 설계: 설명 문구·범위·스크립트·자료", tags: [스킬, 설계], template: code }
       - { slug: manage,    title: "🔴 스킬 관리와 공유: 개인·프로젝트·팀, 점검·보안", tags: [스킬, 운영] }
+      - { slug: vibe-skills, title: "🟡 바이브코딩 스킬 3종: 인자·지원 파일·실전 예", tags: [스킬, 실습] }
 
   - id: "06"
     slug: tokens

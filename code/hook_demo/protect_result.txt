@@ -1,0 +1,8 @@
+OK  exit=0 기대=0  'src/app.py'  
+OK  exit=0 기대=0  'README.md'  
+OK  exit=2 기대=2  '.env'  차단: .env 는 보호 대상입니다(패턴 '.env')
+OK  exit=2 기대=2  'config/.env.local'  차단: config/.env.local 는 보호 대상입니다(패턴 '.env')
+OK  exit=2 기대=2  'package-lock.json'  차단: package-lock.json 는 보호 대상입니다(패턴 'package-lock.json')
+OK  exit=2 기대=2  '.git/config'  차단: .git/config 는 보호 대상입니다(패턴 '.git/')
+OK  exit=2 기대=2  (깨진 입력)  차단: 훅 입력을 읽지 못했습니다
+결과: 모두 통과
