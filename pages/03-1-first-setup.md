@@ -123,6 +123,8 @@ git init
 
 ## 근거·출처
 
+설정 전체를 **무엇부터 어디까지** 할지는 03-8로 가세요.
+
 | 구분 | 출처 | 위치 | 비고 |
 |---|---|---|---|
 | 공식 문서 | [Claude Code Settings](https://code.claude.com/docs/en/settings) | 설정 파일·`$schema`·`settings.local.json` 처리·엄격한 JSON | 2026-12-13 확인 |

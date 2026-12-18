@@ -1,0 +1,9 @@
+$ python code/skill_demo/vibe/publish-check/scripts/scan.py code/web_demo
+의심 0건
+(종료 코드: 0)
+
+$ python …/scan.py <가짜 값을 넣은 임시 폴더>
+index.html:1: 이메일 주소 모양
+index.html:2: 키·비밀번호 대입처럼 보이는 줄
+의심 2건
+(종료 코드: 1)

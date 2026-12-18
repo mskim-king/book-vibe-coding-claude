@@ -62,7 +62,7 @@ def check(skill_dir: Path):
 
 
 bad_total = 0
-for kind in ("good", "bad"):
+for kind in (sys.argv[1:] or ("good", "bad")):
     for d in sorted((HERE / kind).iterdir()):
         print(f"== {kind}/{d.name} ==")
         res = check(d)

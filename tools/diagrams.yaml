@@ -3908,3 +3908,127 @@ diagrams:
       - { icon: "🔍", title: 공개 전 점검, desc: "*키·개인정보*\n없는지 읽기", color: cyan, ex: "직접 확인" }
       - { icon: "🌍", title: GitHub Pages, desc: "*Settings → Pages*\n에서 공개", color: emerald, ex: "정적 파일만" }
     note: "*공개는 되돌리기 어렵습니다*. 직접 확인하고 누릅니다"
+
+  - file: p03-8-comic-roadmap.png
+    kicker: 03-8 · 설정 로드맵
+    layout: comic
+    columns: 2
+    title: "*설정*은 *한 번에* 다 하지 않아요 — 4컷"
+    subtitle: 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 😵 🧰
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '설정이 *너무 많아요*!'}
+      caption: 막막함
+    - color: amber
+      scene: 1️⃣ 📋
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*첫날은 네 가지*만 해요.'}
+      caption: 첫날
+    - color: cyan
+      scene: 📅 🔧
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*불편할 때* 하나씩 더해요.'}
+      caption: 첫 주
+    - color: emerald
+      scene: 🔎 ✅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '바꾼 뒤엔 *확인 명령*으로 볼게요!'}
+      caption: 확인
+    note: "*적은 것*과 *적용된 것*은 다릅니다. 꼭 확인하세요"
+
+  - file: p03-8-cards-stages.png
+    kicker: 03-8 · 단계
+    layout: cards
+    columns: 3
+    title: "*설정*은 *세 단계*로 나눕니다"
+    subtitle: 이 책의 권장 순서(공식 순서가 아님)
+    cards:
+      - { icon: "1️⃣", title: 첫날, desc: "*Git · CLAUDE.md*\n*deny 규칙 · 확인 명령*", ex: "03-1, 03-3, 03-4", color: emerald }
+      - { icon: "2️⃣", title: 첫 주, desc: "*훅 · 스킬* 하나씩\n불편한 것부터", ex: "03-9, 05-6", color: amber }
+      - { icon: "3️⃣", title: 그다음, desc: "*MCP · 에이전트*\n*팀 · 보안*", ex: "4부, 7부, 9부", color: purple }
+    note: "*기본 설정만으로도* 시작할 수 있습니다"
+
+  - file: p03-9-comic-hooks.png
+    kicker: 03-9 · 훅 레시피
+    layout: comic
+    columns: 2
+    title: "*훅*은 *정해진 시점*에 *반드시* 실행됩니다 — 4컷"
+    subtitle: 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 🔔 😴
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '승인 기다리는 걸 *놓쳤어요*.'}
+      caption: 놓침
+    - color: amber
+      scene: ⏰ 🔔
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*알림 훅*을 달아 두면 돼요.'}
+      caption: 알림
+    - color: cyan
+      scene: 🚧 📄
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*보호 파일*은 훅으로 막아요.'}
+      caption: 차단
+    - color: emerald
+      scene: 🧪 ✅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*임시 폴더*에서 먼저 시험할게요!'}
+      caption: 시험
+    note: "*막으려면 종료 코드 2*. 1은 막지 못합니다"
+
+  - file: p03-9-cards-recipes.png
+    kicker: 03-9 · 레시피
+    layout: cards
+    columns: 2
+    title: "*훅 레시피* 네 가지"
+    subtitle: 이벤트와 하는 일
+    cards:
+      - { icon: "🔔", title: 알림, desc: "*Notification*\n주의가 필요할 때 알림", ex: "문서 예(직접 실행 안 함)", color: amber }
+      - { icon: "🎨", title: 자동 포맷, desc: "*PostToolUse*\n수정 직후 포맷터", ex: "문서 예(직접 실행 안 함)", color: teal }
+      - { icon: "🚧", title: 보호 파일, desc: "*PreToolUse*\n.env 등 수정 차단", ex: "직접 시험 7건 통과", color: red }
+      - { icon: "🔁", title: 압축 후 재주입, desc: "*SessionStart(compact)*\n핵심 문구 다시 넣기", ex: "문서 예(직접 실행 안 함)", color: blue }
+    note: "*③ 보호 파일*만 이 책이 직접 만들어 시험했습니다"
+
+  - file: p05-6-comic-vibe-skills.png
+    kicker: 05-6 · 바이브코딩 스킬
+    layout: comic
+    columns: 2
+    title: "*반복하는 일*은 *스킬*로 바꿔요 — 4컷"
+    subtitle: 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 🔁 😮‍💨
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '매번 *같은 요청*을 써요.'}
+      caption: 반복
+    - color: amber
+      scene: 🧩 📝
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*스킬 하나*로 묶어 봐요.'}
+      caption: 스킬화
+    - color: cyan
+      scene: 🔤 ➡️
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*인자*로 대상을 넘겨요.'}
+      caption: 인자
+    - color: emerald
+      scene: 🙋 ✅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '결과는 *내가 확인*할게요!'}
+      caption: 확인
+    note: "*커밋처럼 부작용이 있는 일*은 사람만 부르게 합니다"
+
+  - file: p05-6-cards-three.png
+    kicker: 05-6 · 세 가지 예
+    layout: cards
+    columns: 3
+    title: "*바이브코딩용 스킬* 세 가지"
+    subtitle: 이 책이 만든 예(형식 점검 8/8 통과)
+    cards:
+      - { icon: "🩺", title: explain-error, desc: "*오류를 쉬운 말로*\n설명만, 수정은 제안", ex: "/explain-error 명령", color: red }
+      - { icon: "📝", title: commit-message, desc: "*스테이징 변경*으로\n커밋 초안", ex: "사람만 호출", color: amber }
+      - { icon: "🔍", title: publish-check, desc: "*공개 전*\n키·개인정보 점검", ex: "scripts/scan.py", color: teal }
+    note: "*형식 점검*은 작동을 보증하지 않습니다. 직접 호출해 확인"
