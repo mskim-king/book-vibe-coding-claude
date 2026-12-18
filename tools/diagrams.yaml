@@ -4032,3 +4032,199 @@ diagrams:
       - { icon: "📝", title: commit-message, desc: "*스테이징 변경*으로\n커밋 초안", ex: "사람만 호출", color: amber }
       - { icon: "🔍", title: publish-check, desc: "*공개 전*\n키·개인정보 점검", ex: "scripts/scan.py", color: teal }
     note: "*형식 점검*은 작동을 보증하지 않습니다. 직접 호출해 확인"
+
+  - file: ch12-comic-intro.png
+    kicker: 12부 · 실전 프로젝트
+    layout: comic
+    columns: 2
+    title: "*작은 프로젝트* 하나를 *끝까지* — 4컷"
+    subtitle: 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 📝 🎯
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '뭘 만들지 *적는* 것부터요?'}
+      caption: 명세
+    - color: amber
+      scene: 🗺️ 🤖
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*계획*을 먼저 받아요.'}
+      caption: 계획
+    - color: cyan
+      scene: 🧪 🔧
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*오류*는 읽고 고쳐요.'}
+      caption: 확인
+    - color: emerald
+      scene: 🌐 🙋
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '공개는 *내가* 결정해요!'}
+      caption: 공개
+    note: "*명세 → 계획 → 구현 → 확인 → 공개* 순서입니다"
+
+  - file: p12-1-comic-plan.png
+    kicker: 12-1 · 시작하기
+    layout: comic
+    columns: 2
+    title: "*명세*를 먼저, *코드*는 그다음 — 4컷"
+    subtitle: 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 📝 ✏️
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '원하는 걸 *번호*로 적었어요.'}
+      caption: 명세
+    - color: amber
+      scene: 🗺️ 👀
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*계획만* 먼저 받아 봐요.'}
+      caption: 계획
+    - color: cyan
+      scene: 🔍 ✅
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '명세 번호가 *다 있는지* 봐요.'}
+      caption: 점검
+    - color: emerald
+      scene: 💥 📋
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '첫 실행은 *오류*네요!'}
+      caption: 첫 실행
+    note: "*되지 않는 경우*도 명세에 적어 둡니다"
+
+  - file: p12-2-comic-build.png
+    kicker: 12-2 · 고치고 확인
+    layout: comic
+    columns: 2
+    title: "*오류*는 *넘기고*, *테스트*는 *명세에서* — 4컷"
+    subtitle: 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 🟥 📋
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '오류를 *통째로* 붙였어요.'}
+      caption: 넘기기
+    - color: amber
+      scene: 🔧 ✅
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '고친 뒤 *다시 실행*해요.'}
+      caption: 재실행
+    - color: cyan
+      scene: 🧪 📜
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '테스트는 *명세*에서 만들어요.'}
+      caption: 테스트
+    - color: emerald
+      scene: 🧮 🙋
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '합계를 *손으로* 맞춰 봤어요!'}
+      caption: 손계산
+    note: "*통과*만 믿지 말고 숫자도 한두 개 맞춰 봅니다"
+
+  - file: p12-3-comic-publish.png
+    kicker: 12-3 · 공개 전 점검
+    layout: comic
+    columns: 2
+    title: "*공개 전*에 *한 번 더* — 4컷"
+    subtitle: 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 📄 🌐
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '리포트가 *웹 페이지*가 됐어요.'}
+      caption: HTML
+    - color: amber
+      scene: 💻 👀
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '먼저 *내 컴퓨터*에서 열어요.'}
+      caption: 로컬
+    - color: cyan
+      scene: 🔍 🔑
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*키·개인정보*가 없는지 봐요.'}
+      caption: 점검
+    - color: emerald
+      scene: 🙋 🚀
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '공개는 *내가* 누를게요!'}
+      caption: 공개
+    note: "*점검 스크립트 통과*가 안전의 증명은 아닙니다"
+
+  - file: p11-2-comic-tools.png
+    kicker: 11-2 · 도구 비교
+    layout: comic
+    columns: 2
+    title: "*이름*은 달라도 *개념*은 같아요 — 4컷"
+    subtitle: 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 🧰 🧰
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '도구가 *여러 개*예요.'}
+      caption: 선택
+    - color: amber
+      scene: 📄 📄
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*지침 파일* 이름이 달라요.'}
+      caption: 이름
+    - color: cyan
+      scene: 📅 🔎
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*날짜*를 보고 확인해요.'}
+      caption: 확인
+    - color: emerald
+      scene: ✅ 🙋
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*내 상황*에 맞게 고를게요!'}
+      caption: 선택
+    note: "*순위*가 아니라 *내 상황에 맞는 질문*입니다"
+
+  - file: p12-1-flow-project.png
+    kicker: 12-1 · 흐름
+    layout: flow
+    title: "*한 프로젝트*의 *다섯 걸음*"
+    subtitle: 용돈 기입장 요약 (가상 예제)
+    steps:
+      - { icon: "📝", title: 명세, desc: "*원하는 동작*을\n번호로 적기", color: violet, ex: "SPEC.md" }
+      - { icon: "🗺️", title: 계획, desc: "*코드 전에*\n계획만 받기", color: amber, ex: "plan mode" }
+      - { icon: "🛠️", title: 구현, desc: "*계획대로*\n만들기", color: cyan, ex: "summarize.py" }
+      - { icon: "🧪", title: 확인, desc: "*실행·테스트*\n·손계산", color: emerald, ex: "unittest" }
+      - { icon: "🌐", title: 공개, desc: "*점검 후*\n내가 결정", color: teal, ex: "GitHub Pages" }
+    note: "*첫 결과가 틀려도* 정상입니다. 오류 전체를 넘깁니다"
+
+  - file: p12-2-flow-fix.png
+    kicker: 12-2 · 수정 과정
+    layout: flow
+    title: "*오류*에서 *커밋*까지"
+    subtitle: 이 프로젝트에서 실제로 거친 순서
+    steps:
+      - { icon: "🟥", title: 오류 발견, desc: "*ValueError*\n'12,500'", color: red, ex: "맨 아래 줄" }
+      - { icon: "📋", title: 넘기기, desc: "*명령·오류·기대*\n함께", color: amber, ex: "02-6" }
+      - { icon: "✅", title: 재실행, desc: "*같은 명령*\n다시 실행", color: emerald, ex: "종료 코드 0" }
+      - { icon: "🧪", title: 테스트, desc: "*명세에서*\n7개 확인", color: cyan, ex: "7개 통과" }
+      - { icon: "💾", title: 커밋, desc: "*git diff*\n읽고 저장", color: purple, ex: "git commit" }
+    note: "*테스트 파일이 바뀌지 않았는지*도 봅니다"
+
+  - file: p12-3-cards-check.png
+    kicker: 12-3 · 공개 전 점검
+    layout: cards
+    columns: 3
+    title: "*공개하기 전*에 *세 가지*"
+    subtitle: 점검 스크립트 + 내 눈
+    cards:
+      - { icon: "🔍", title: 스크립트, desc: "*키·이메일·전화*\n모양 찾기", ex: "의심 0건", color: teal }
+      - { icon: "👀", title: 내 눈, desc: "*이름·주소·계좌*\n직접 읽기", ex: "마지막 단계", color: amber }
+      - { icon: "🙋", title: 내 결정, desc: "*공개 설정*은\n사람이", ex: "Settings → Pages", color: red }
+    note: "*통과해도 안전하다는 뜻은 아닙니다*"
+
+  - file: p11-2-cards-tools.png
+    kicker: 11-2 · 개념 대응
+    layout: cards
+    columns: 2
+    title: "*이름*은 달라도 *같은 네 가지*"
+    subtitle: 도구마다 찾아볼 것
+    cards:
+      - { icon: "📄", title: 지침 파일, desc: "*프로젝트 안내문*\n파일 이름이 도구마다 다름", ex: "CLAUDE.md · AGENTS.md 등", color: amber }
+      - { icon: "🛡️", title: 권한·승인, desc: "*어디까지 맡길지*\n정하는 설정", ex: "모드 이름은 각자", color: red }
+      - { icon: "🔌", title: MCP, desc: "*외부 도구 연결*\n방식", ex: "대부분 지원", color: teal }
+      - { icon: "🧩", title: 스킬·확장, desc: "*반복 절차*를\n묶는 방법", ex: "이름·위치가 다름", color: purple }
+    note: "*공식 문서를 읽은 범위*만 적었습니다. 날짜를 확인하세요"

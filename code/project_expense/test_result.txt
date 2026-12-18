@@ -1,0 +1,12 @@
+test_bad_comma_position (test_summarize.SpecTests.test_bad_comma_position) ... ok
+test_blank_line_skipped (test_summarize.SpecTests.test_blank_line_skipped) ... ok
+test_comma_amount (test_summarize.SpecTests.test_comma_amount) ... ok
+test_html_escapes (test_summarize.SpecTests.test_html_escapes) ... ok
+test_months_split (test_summarize.SpecTests.test_months_split) ... ok
+test_not_a_number_reports_line (test_summarize.SpecTests.test_not_a_number_reports_line) ... ok
+test_zero_or_negative (test_summarize.SpecTests.test_zero_or_negative) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+OK

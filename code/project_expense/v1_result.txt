@@ -1,0 +1,10 @@
+$ python code/project_expense/summarize_v1.py code/project_expense/data/expenses.csv
+Traceback (most recent call last):
+  File "code/project_expense/summarize_v1.py", line 17, in <module>
+    for (month, category), total in sorted(summarize(sys.argv[1]).items()):
+                                           ~~~~~~~~~^^^^^^^^^^^^^
+  File "code/project_expense/summarize_v1.py", line 12, in summarize
+    totals[(month, row["category"])] += int(row["amount"])
+                                        ~~~^^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '12,500'
+(종료 코드: 1)
