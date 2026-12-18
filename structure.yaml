@@ -49,7 +49,7 @@ chapters:
   - id: "02"
     slug: basics
     title: 기본기
-    summary: 좋은 요청 쓰기, 수정 반복, 파일·폴더·Git, GitHub 협업의 기본을 익힙니다.
+    summary: 좋은 요청 쓰기, 수정 반복, 파일·폴더·Git, GitHub 협업, 오류 메시지 읽기, 웹 페이지 공개의 기본을 익힙니다.
     pages:
       - { slug: request, title: "🟢 좋은 요청 쓰기: 목표·조건·예시", tags: [기본기] }
       - { slug: iterate, title: "🟢 결과 확인과 수정 반복", tags: [기본기] }
