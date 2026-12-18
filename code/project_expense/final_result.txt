@@ -1,0 +1,22 @@
+$ python3 code/project_expense/summarize.py code/project_expense/data/expenses_bad.csv
+오류: 3번째 줄: 금액을 읽을 수 없습니다: 'abc'
+(종료 코드: 1)
+
+$ python3 code/project_expense/summarize.py code/project_expense/data/expenses.csv --html code/project_expense/site/index.html
+2026-11  교통      3,000원
+2026-11  식비     35,500원
+2026-11  취미     32,000원
+2026-12  교통      4,300원
+2026-12  기타      5,000원
+2026-12  식비     20,000원
+2026-12  취미     18,000원
+--- 월별 합계 ---
+2026-11  합계   70,500원
+2026-12  합계   47,300원
+HTML 저장: code/project_expense/site/index.html
+(종료 코드: 0)
+
+$ python3 code/skill_demo/vibe/publish-check/scripts/scan.py code/project_expense/site
+의심 0건
+(종료 코드: 0)
+

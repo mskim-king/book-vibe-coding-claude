@@ -157,6 +157,16 @@ chapters:
     summary: 빠르게 바뀌는 기능·가격·한도·설치 방법의 변화를 직접 확인한 것만 날짜와 함께 기록합니다.
     pages:
       - { slug: updates, title: "기능·가격·한도·스킬 업데이트 노트", tags: [동향] }
+      - { slug: tools, title: "🟡 다른 AI 코딩 도구와 비교: 같은 개념, 다른 이름", tags: [동향, 도구비교] }
+
+  - id: "12"
+    slug: project
+    title: 실전 프로젝트
+    summary: 작은 프로젝트 하나를 명세·계획·구현·확인·공개까지 처음부터 끝까지 따라 합니다.
+    pages:
+      - { slug: plan,    title: "🟡 시작하기: 명세·계획·첫 실행", tags: [실전, 명세], template: code }
+      - { slug: build,   title: "🟡 고치고 확인하기: 오류·테스트·변경 보기", tags: [실전, 검증], template: code }
+      - { slug: publish, title: "🟡 리포트 공개하고 마무리", tags: [실전, 공개] }
 
   - id: "90"
     slug: appendix
