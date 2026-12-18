@@ -14,6 +14,8 @@
   - [02-3. 🟡 파일·폴더·Git 기초: 되돌리는 안전망](pages/02-3-git.md)
   - [02-4. 🟡 GitHub에 올리고 협업하기](pages/02-4-github.md)
   - [02-5. 🟢 만든 코드가 맞는지 확인하기: 실행·테스트·변경 내용](pages/02-5-verify.md)
+  - [02-6. 🟢 오류 메시지 읽고 클로드에게 넘기기](pages/02-6-debug.md)
+  - [02-7. 🟡 웹 페이지 열어 보고 GitHub Pages로 공개하기](pages/02-7-web-publish.md)
 - [03. 프로젝트 세팅과 하네스](pages/03-setup.md)
   - [03-1. 🟢 프로젝트 첫 세팅: 처음 5분 체크리스트](pages/03-1-first-setup.md)
   - [03-2. 🟡 설정 파일의 구조: 범위와 우선순위](pages/03-2-files.md)

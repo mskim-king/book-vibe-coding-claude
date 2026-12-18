@@ -1,0 +1,10 @@
+$ python code/debug_demo/price_sum.py
+Traceback (most recent call last):
+  File "code/debug_demo/price_sum.py", line 13, in <module>
+    print(total(prices))
+          ~~~~~^^^^^^^^
+  File "code/debug_demo/price_sum.py", line 9, in total
+    result += int(item)
+              ~~~^^^^^^
+ValueError: invalid literal for int() with base 10: 'abc'
+(종료 코드: 1)

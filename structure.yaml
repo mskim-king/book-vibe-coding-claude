@@ -56,6 +56,8 @@ chapters:
       - { slug: git,     title: "🟡 파일·폴더·Git 기초: 되돌리는 안전망", tags: [기본기, Git] }
       - { slug: github,  title: "🟡 GitHub에 올리고 협업하기", tags: [기본기, GitHub] }
       - { slug: verify,  title: "🟢 만든 코드가 맞는지 확인하기: 실행·테스트·변경 내용", tags: [기본기, 검증] }
+      - { slug: debug,   title: "🟢 오류 메시지 읽고 클로드에게 넘기기", tags: [기본기, 디버깅] }
+      - { slug: web-publish, title: "🟡 웹 페이지 열어 보고 GitHub Pages로 공개하기", tags: [기본기, 웹페이지, 배포] }
 
   - id: "03"
     slug: setup
