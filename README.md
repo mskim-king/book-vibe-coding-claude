@@ -36,9 +36,9 @@
 | 12. 실전 프로젝트 | 작은 프로젝트 하나를 명세·계획·구현·확인·공개까지 처음부터 끝까지 따라 합니다. |
 | 90. 부록 | 다시 찾아오는 곳. 치트시트, 레시피, 막힘 사전, 체크리스트, 용어집, 시작 템플릿, 스킬 목록을 모았습니다. |
 
-## 「AI 시대 일잘러 8부작」 시리즈
+## 「AI 시대 일잘러 9부작」 시리즈
 
-시리즈 전체 소개: [AI 시대 일잘러 8부작](https://wikidocs.net/wiki/9013/)
+시리즈 전체 소개: [AI 시대 일잘러 9부작](https://wikidocs.net/wiki/9013/)
 
 - [AI 300% 활용법](https://wikidocs.net/book/22293)
 - [가명정보 A to Z](https://wikidocs.net/book/22299)
@@ -47,6 +47,7 @@
 - [영화 속 AI 비서, 내 컴퓨터에 들이기](https://wikidocs.net/book/22536)
 - [깃허브 사용법 총정리: 기본 명령부터 Actions·Copilot·Codespaces까지](https://wikidocs.net/book/22610)
 - [클로드 스킬로 일 잘하기](https://wikidocs.net/book/22639)
+- AI 에이전트에게 일 맡기기: 피클로 시작하는 안전한 첫걸음 (준비 중)
 
 ## 저자
 
