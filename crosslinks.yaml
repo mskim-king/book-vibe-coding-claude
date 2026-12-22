@@ -1,8 +1,32 @@
 # 시리즈 교차 링크 — 이 파일을 고치고 python generate.py 실행
 pages:
   02-3-git:
-    - to: [{ book: github, id: 517035, chapter: '02', why: 실수를 되돌리는 방법을 증상별로 자세히 봅니다 }]
+  - to:
+    - book: github
+      id: 517035
+      chapter: '02'
+      why: 실수를 되돌리는 방법을 증상별로 자세히 봅니다
   02-4-github:
-    - to: [{ book: github, id: 517797, chapter: '09', why: 바이브코딩·팀·보안 등 목적별로 먼저 챙길 깃허브 정보를 봅니다 }]
+  - to:
+    - book: github
+      id: 517797
+      chapter: '09'
+      why: 바이브코딩·팀·보안 등 목적별로 먼저 챙길 깃허브 정보를 봅니다
   02-5-verify:
-    - to: [{ book: github, id: 517054, chapter: '06', why: AI가 만든 변경을 diff·테스트·리뷰로 확인하는 방법을 자세히 봅니다 }]
+  - to:
+    - book: github
+      id: 517054
+      chapter: '06'
+      why: AI가 만든 변경을 diff·테스트·리뷰로 확인하는 방법을 자세히 봅니다
+  07-2-delegate:
+  - to:
+    - book: pickle
+      id: 521637
+      chapter: '01'
+      why: 일상 업무에서 맡길 일과 직접 할 일 가르기
+  07-6-safety:
+  - to:
+    - book: pickle
+      id: 521639
+      chapter: '01'
+      why: 승인 화면을 읽고 결과를 다시 확인하는 습관
