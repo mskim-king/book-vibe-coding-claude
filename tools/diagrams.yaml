@@ -4228,3 +4228,203 @@ diagrams:
       - { icon: "🔌", title: MCP, desc: "*외부 도구 연결*\n방식", ex: "대부분 지원", color: teal }
       - { icon: "🧩", title: 스킬·확장, desc: "*반복 절차*를\n묶는 방법", ex: "이름·위치가 다름", color: purple }
     note: "*공식 문서를 읽은 범위*만 적었습니다. 날짜를 확인하세요"
+
+  # ───────────── 장 한눈에 보기 ─────────────
+
+  - file: p00-0-cards-map.png
+    kicker: 00 · 한눈에
+    layout: cards
+    columns: 2
+    title: "*이 책 활용법*"
+    subtitle: "안내"
+    cards:
+      - { icon: "🤝", title: "1. 약속과 읽는 법", desc: "*난이도 표시·세 코너*", ex: "초급·중급·고급", color: cyan }
+      - { icon: "🧭", title: "2. 독자별 활용법", desc: "*어디부터 읽을까*", ex: "다섯 유형", color: amber }
+    note: "번호는 이 부의 쪽 순서입니다"
+
+  - file: p01-0-cards-map.png
+    kicker: 01 · 한눈에
+    layout: cards
+    columns: 2
+    title: "*시작하기*"
+    subtitle: "첫 걸음"
+    cards:
+      - { icon: "💡", title: "1. 바이브코딩이란", desc: "*할 수 있는 일·없는 일*", ex: "개념", color: cyan }
+      - { icon: "🧰", title: "2. 준비하기", desc: "*계정·설치·설정*", ex: "첫 설정", color: amber }
+      - { icon: "🗣️", title: "3. 첫 프로그램", desc: "*말로 만들기*", ex: "따라 하기", color: emerald }
+      - { icon: "👁️", title: "4. 화면 읽는 법", desc: "*내가 확인할 것*", ex: "확인", color: violet }
+    note: "번호는 이 부의 쪽 순서입니다"
+
+  - file: p02-0-cards-map.png
+    kicker: 02 · 한눈에
+    layout: cards
+    columns: 4
+    title: "*기본기*"
+    subtitle: "안전하게 만들기"
+    cards:
+      - { icon: "📝", title: "1. 좋은 요청", desc: "*목표·조건·예시*", ex: "요청 틀", color: cyan }
+      - { icon: "🔁", title: "2. 확인과 수정", desc: "*반복하기*", ex: "결과 보기", color: amber }
+      - { icon: "📁", title: "3. 파일·폴더·Git", desc: "*되돌리는 안전망*", ex: "기초", color: emerald }
+      - { icon: "🐙", title: "4. GitHub", desc: "*올리고 협업하기*", ex: "공유", color: violet }
+      - { icon: "🧪", title: "5. 코드 확인", desc: "*실행·테스트·변경 내역*", ex: "검증", color: red }
+      - { icon: "🚨", title: "6. 오류 메시지", desc: "*읽고 클로드에게 넘기기*", ex: "전달", color: cyan }
+      - { icon: "🌐", title: "7. 웹 페이지 공개", desc: "*GitHub Pages*", ex: "공개", color: amber }
+    note: "번호는 이 부의 쪽 순서입니다"
+
+  - file: p03-0-cards-map.png
+    kicker: 03 · 한눈에
+    layout: cards
+    columns: 3
+    title: "*프로젝트 세팅과 하네스*"
+    subtitle: "환경 만들기"
+    cards:
+      - { icon: "5️⃣", title: "1. 첫 세팅", desc: "*처음 5분 체크리스트*", ex: "세팅", color: cyan }
+      - { icon: "🗂️", title: "2. 설정 파일 구조", desc: "*범위와 우선순위*", ex: "구조", color: amber }
+      - { icon: "📜", title: "3. 지침 파일", desc: "*코드·작성 표준*", ex: "규칙", color: emerald }
+      - { icon: "🔑", title: "4. 권한과 승인", desc: "*승인 모드*", ex: "안전", color: violet }
+      - { icon: "🧵", title: "5. 하네스 한눈에", desc: "*지침·스킬·MCP·훅·권한*", ex: "맞물림", color: red }
+      - { icon: "⚙️", title: "6. 기타 설정", desc: "*모음*", ex: "설정", color: cyan }
+      - { icon: "📦", title: "7. 프로젝트 구성", desc: "*유형별 폴더·지침·스킬*", ex: "구성", color: amber }
+      - { icon: "🗺️", title: "8. 설정 로드맵", desc: "*무엇부터 어디까지*", ex: "순서", color: emerald }
+      - { icon: "🪝", title: "9. 훅 레시피", desc: "*알림·자동 포맷·보호 파일*", ex: "훅", color: violet }
+    note: "번호는 이 부의 쪽 순서입니다"
+
+  - file: p04-0-cards-map.png
+    kicker: 04 · 한눈에
+    layout: cards
+    columns: 3
+    title: "*MCP로 반복 줄이기*"
+    subtitle: "도구 연결"
+    cards:
+      - { icon: "🔌", title: "1. MCP란", desc: "*도구를 연결하는 방식*", ex: "개념", color: cyan }
+      - { icon: "🛠️", title: "2. 연결 실습", desc: "*파일·문서·외부 서비스*", ex: "실습", color: amber }
+      - { icon: "🔁", title: "3. 반복 작업 레시피", desc: "*파일 정리·보고서·정기 작업*", ex: "레시피", color: emerald }
+      - { icon: "🧩", title: "4. 나만의 MCP 도구", desc: "*만들기*", ex: "도구", color: violet }
+      - { icon: "⚖️", title: "5. 도구 고르기", desc: "*편의·위험·비용*", ex: "기준표", color: red }
+    note: "번호는 이 부의 쪽 순서입니다"
+
+  - file: p05-0-cards-map.png
+    kicker: 05 · 한눈에
+    layout: cards
+    columns: 3
+    title: "*스킬로 나만의 방식*"
+    subtitle: "스킬"
+    cards:
+      - { icon: "📘", title: "1. 스킬이란", desc: "*지침 파일·MCP와 차이*", ex: "개념", color: cyan }
+      - { icon: "🧱", title: "2. 첫 스킬", desc: "*설정과 만들기*", ex: "실습", color: amber }
+      - { icon: "🎯", title: "3. 용도별 고르기", desc: "*스킬 선택*", ex: "용도", color: emerald }
+      - { icon: "🏗️", title: "4. 좋은 스킬 설계", desc: "*설명·범위·스크립트·자료*", ex: "설계", color: violet }
+      - { icon: "🔐", title: "5. 관리와 공유", desc: "*개인·프로젝트·팀*", ex: "보안", color: red }
+      - { icon: "🎁", title: "6. 스킬 3종", desc: "*인자·지원 파일·실전 예*", ex: "예", color: cyan }
+    note: "번호는 이 부의 쪽 순서입니다"
+
+  - file: p06-0-cards-map.png
+    kicker: 06 · 한눈에
+    layout: cards
+    columns: 3
+    title: "*토큰·비용 효율*"
+    subtitle: "아껴 쓰기"
+    cards:
+      - { icon: "🔢", title: "1. 토큰은 어디에", desc: "*쓰이는 곳*", ex: "개념", color: cyan }
+      - { icon: "🔍", title: "2. 낭비 찾기", desc: "*어디서 새나*", ex: "점검", color: amber }
+      - { icon: "✂️", title: "3. 절약 기법", desc: "*지침·범위·대화 나누기*", ex: "요약", color: emerald }
+      - { icon: "💳", title: "4. 모델·한도·비용", desc: "*관리*", ex: "공식 안내", color: violet }
+      - { icon: "🧪", title: "5. 직접 측정", desc: "*방식만 바꿔 비교*", ex: "실험", color: red }
+      - { icon: "♻️", title: "6. 되풀이 낭비", desc: "*한 번 적고 재사용*", ex: "재사용", color: cyan }
+    note: "번호는 이 부의 쪽 순서입니다"
+
+  - file: p07-0-cards-map.png
+    kicker: 07 · 한눈에
+    layout: cards
+    columns: 3
+    title: "*에이전트로 자동화*"
+    subtitle: "맡기기"
+    cards:
+      - { icon: "🤖", title: "1. 에이전트란", desc: "*언제 쓰고 말지*", ex: "판단", color: cyan }
+      - { icon: "🎯", title: "2. 첫 작업", desc: "*목표·완료 기준·권한*", ex: "맡기기", color: amber }
+      - { icon: "👥", title: "3. 서브에이전트", desc: "*일을 나눠 병렬로*", ex: "분업", color: emerald }
+      - { icon: "🪝", title: "4. 훅과 자동 검사", desc: "*자동 확인*", ex: "검사", color: violet }
+      - { icon: "⏰", title: "5. 정해진 시간에", desc: "*예약·반복·알림*", ex: "스케줄", color: red }
+      - { icon: "🛡️", title: "6. 안전 장치와 비용", desc: "*제한*", ex: "비용", color: cyan }
+    note: "번호는 이 부의 쪽 순서입니다"
+
+  - file: p08-0-cards-map.png
+    kicker: 08 · 한눈에
+    layout: cards
+    columns: 3
+    title: "*나만의 AI 에이전트*"
+    subtitle: "만들기"
+    cards:
+      - { icon: "📐", title: "1. 에이전트 설계", desc: "*목표·역할·권한·승인·멈춤*", ex: "설계", color: cyan }
+      - { icon: "✍️", title: "2. 블로그 초안", desc: "*초안→점검→사람*", ex: "흐름", color: amber }
+      - { icon: "📡", title: "3. 블로그 운영", desc: "*공식 API가 있는 곳만*", ex: "자동화", color: emerald }
+      - { icon: "📚", title: "4. 위키독스 책 만들기", desc: "*에이전트*", ex: "활용", color: violet }
+      - { icon: "📑", title: "5. 문서·보고서", desc: "*회의록·주간 보고·요약*", ex: "자동화", color: red }
+      - { icon: "🩺", title: "6. 점검과 운영", desc: "*로그·평가 세트·실패 사례*", ex: "운영", color: cyan }
+    note: "번호는 이 부의 쪽 순서입니다"
+
+  - file: p09-0-cards-map.png
+    kicker: 09 · 한눈에
+    layout: cards
+    columns: 2
+    title: "*큰 프로젝트와 팀*"
+    subtitle: "확장"
+    cards:
+      - { icon: "🧭", title: "1. 큰 프로젝트", desc: "*계획 먼저·나눠서*", ex: "검증", color: cyan }
+      - { icon: "🔐", title: "2. 보안과 비밀 정보", desc: "*키 관리·외부 도구 신뢰*", ex: "보안", color: amber }
+      - { icon: "👥", title: "3. 팀에서 쓰기", desc: "*규칙 공유·코드 리뷰*", ex: "운영", color: emerald }
+      - { icon: "🧱", title: "4. 검증 체계", desc: "*여러 겹으로 확인*", ex: "체계", color: violet }
+    note: "번호는 이 부의 쪽 순서입니다"
+
+  - file: p10-0-cards-map.png
+    kicker: 10 · 한눈에
+    layout: cards
+    columns: 2
+    title: "*막힐 때*"
+    subtitle: "해결"
+    cards:
+      - { icon: "🆘", title: "1. 증상별 해결", desc: "*설치 안 됨·같은 실수*", ex: "한도", color: cyan }
+      - { icon: "✍️", title: "2. 요청 다시 쓰기", desc: "*7가지*", ex: "하면 안 되는 것", color: amber }
+    note: "번호는 이 부의 쪽 순서입니다"
+
+  - file: p11-0-cards-map.png
+    kicker: 11 · 한눈에
+    layout: cards
+    columns: 2
+    title: "*최신 동향*"
+    subtitle: "변화"
+    cards:
+      - { icon: "📰", title: "1. 업데이트 노트", desc: "*기능·가격·한도·스킬*", ex: "기록", color: cyan }
+      - { icon: "⚖️", title: "2. 다른 AI 코딩 도구", desc: "*같은 개념 다른 이름*", ex: "비교", color: amber }
+    note: "번호는 이 부의 쪽 순서입니다"
+
+  - file: p12-0-cards-map.png
+    kicker: 12 · 한눈에
+    layout: cards
+    columns: 3
+    title: "*실전 프로젝트*"
+    subtitle: "만들어 보기"
+    cards:
+      - { icon: "🚀", title: "1. 시작하기", desc: "*명세·계획·첫 실행*", ex: "준비", color: cyan }
+      - { icon: "🔧", title: "2. 고치고 확인", desc: "*오류·테스트·변경 보기*", ex: "검증", color: amber }
+      - { icon: "📤", title: "3. 공개하고 마무리", desc: "*리포트 공개*", ex: "마무리", color: emerald }
+    note: "번호는 이 부의 쪽 순서입니다"
+
+  - file: p90-0-cards-map.png
+    kicker: 90 · 한눈에
+    layout: cards
+    columns: 5
+    title: "*찾아보는 쪽*"
+    subtitle: "부록"
+    cards:
+      - { icon: "📑", title: "1. 치트시트", desc: "*명령·단축키·요청 틀*", ex: "찾기", color: cyan }
+      - { icon: "💬", title: "2. 요청 레시피", desc: "*목적별*", ex: "복사", color: amber }
+      - { icon: "🆘", title: "3. 막힘 사전", desc: "*증상→원인→해결*", ex: "오류", color: emerald }
+      - { icon: "☑️", title: "4. 체크리스트", desc: "*시작·발행·비용·보안*", ex: "점검", color: violet }
+      - { icon: "🎁", title: "5. 스킬 레시피", desc: "*모음*", ex: "스킬", color: red }
+      - { icon: "🤖", title: "6. 에이전트 설계 샘플", desc: "*모음*", ex: "설계", color: cyan }
+      - { icon: "🔤", title: "7. 용어집", desc: "*쉬운 풀이*", ex: "찾기", color: amber }
+      - { icon: "🔢", title: "8. 토큰 계산표", desc: "*추정*", ex: "비용", color: emerald }
+      - { icon: "📋", title: "9. 시작 템플릿", desc: "*복사해서 쓰기*", ex: "템플릿", color: violet }
+      - { icon: "📌", title: "10. 유용한 스킬", desc: "*확인한 것만*", ex: "목록", color: red }
+    note: "번호는 이 부의 쪽 순서입니다"
