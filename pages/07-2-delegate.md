@@ -88,7 +88,7 @@ claude -p "readonly-reviewer 서브에이전트를 사용해서 지금 바뀐 �
 <!-- crosslinks:start -->
 [[TIP("📚 시리즈 함께 보기")]]
 
-- 『AI 에이전트에게 일 맡기기』 [01-2. 맡길 일, 맡기지 말 일](https://wikidocs.net/521637) — 일상 업무에서 맡길 일과 직접 할 일 가르기
+- 『AI 에이전트에게 일 맡기기』 [AI 에이전트에게 일 맡기기 (책)](https://wikidocs.net/book/22700) — 일상 업무에서 맡길 일과 직접 할 일 가르기
 
 [[/TIP]]
 <!-- crosslinks:end -->
